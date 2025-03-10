@@ -1,0 +1,2 @@
+<app-product-paging *ngIf="isPaging" (ToDetail)="ChangePagingAndDetail($event)" (EditByCode)="SendIdToDetail($event)"></app-product-paging>
+<app-product-detail *ngIf="!isPaging" [EditByCode]="EditByCode" (ToPaging)="ChangePagingAndDetail($event)"></app-product-detail>

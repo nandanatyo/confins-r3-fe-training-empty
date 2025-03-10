@@ -19,14 +19,14 @@ export class UcTempPagingObj {
 
     constructor() {
         this.urlJson = "";
-        this.enviromentUrl = URLConstant.env.FoundationR3Url + "/v2.1";
+        this.enviromentUrl = URLConstant.env.LocalHostBE + "/v1";
         this.apiQryPaging = URLConstant.GetPagingObjectBySQL;
         this.pagingJson = "";
         this.isReady = false;
         this.addCritInput = new Array<CriteriaObj>();
         this.ddlEnvironments = new Array<EnviObj>();
         this.listEnvironments = new Array<EnvisObj>();
-        this.listEnvironments.push({ environment: "FOU", url: URLConstant.env.FoundationR3Url + "/v1" });
+        this.listEnvironments.push({ environment: "FOU", url: URLConstant.env.LocalHostBE + "/v1" });
         this.listEnvironments.push({ environment: "FOU_WEB", url: URLConstant.env.FoundationR3Web });
         this.whereValue = new Array<WhereValueObj>();
         this.fromValue = new Array<FromValueObj>();

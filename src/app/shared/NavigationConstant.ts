@@ -17,6 +17,25 @@ export class NavigationConstant {
     public static ERROR = "/" + PathConstant.LR_ERROR; //'/Error'
     public static PAGES_MODULE_SELECTION = "/" + PathConstant.LR_PAGES + "/" + PathConstant.SELECT_MODULE; //'/Pages/SelectModule'
 
+    // TEST
+    public static TEST_UCADDTOTEMP = "/" + PathConstant.LR_TEST + "/" + PathConstant.UcAddToTempTest;
+    public static TEST_UCPAGING = "/" + PathConstant.LR_TEST + "/" + PathConstant.UcPagingTest;
+    public static TEST_CustViewTest = "/" + PathConstant.LR_TEST + "/" + PathConstant.CustViewTest;
+    public static TEST_CustDetailTest = "/" + PathConstant.LR_TEST + "/" + PathConstant.CustDetailTest;
+
+    // PRODUCT
+    public static PRODUCT_PAGING = "/" + PathConstant.LR_PRODUCT + "/" + PathConstant.PAGING;
+    public static PRODUCT_VIEW = "/" + PathConstant.LR_PRODUCT + "/" + PathConstant.VIEW;
+
+    // CUSTOMER
+    public static CUSTOMER_PAGING = "/" + PathConstant.LR_CUSTOMER + "/" + PathConstant.PAGING;
+    public static CUSTOMER_DETAIL = "/" + PathConstant.LR_CUSTOMER + "/" + PathConstant.DETAIL;
+    public static CUSTOMER_VIEW = "/" + PathConstant.LR_CUSTOMER + "/" + PathConstant.VIEW;
+
+    public static CUSTOM_CUSTOMER_PAGING = "/" + PathConstant.LR_CUSTOMER + "/" + PathConstant.CUSTOM_PAGING;
+    public static CUSTOM_CUSTOMER_VIEW = "/" + PathConstant.LR_CUSTOMER + "/" + PathConstant.CUSTOM_VIEW;
+    public static CUSTOM_CUSTOMER_DETAIL = "/" + PathConstant.LR_CUSTOMER + "/" + PathConstant.CUSTOM_DETAIL;
+
     //#region Asset
     public static ASSET_CONFIG_PAGING = '..' + "/" + '..' + "/" + PathConstant.ASSET_CONFIG_PAGING; //'../../Configuration/Paging'
     public static ASSET_CONFIG_PAGING2 = "/" + PathConstant.LR_ASSET + "/" + PathConstant.ASSET_CONFIG_PAGING; //'/Asset/Configuration/Paging'

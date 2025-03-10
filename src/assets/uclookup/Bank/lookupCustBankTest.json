@@ -1,0 +1,60 @@
+{
+    "title": "Lookup - Customer Bank",
+    "sectionTitle": "Search Bank",
+    "propertyId": "RefBankId",
+    "propertyName": "BankName",
+    "querystring": {
+        "name": "SearchBankCust"
+    },
+    "component": [
+        {
+            "type" : "textbox",
+            "label" : "Bank Name",
+            "name" : "BANK_NAME",
+            "id" : "bankNameId",
+            "value" : "",
+            "placeholder" : "Input Bank Name"
+        }
+    ],
+    "headerList": [
+        {
+            "type" : "sort",
+            "position" : "left",
+            "label" : "Bank Name",
+            "name" : "BANK_NAME"
+        },
+        {
+            "type" : "sort",
+            "position" : "left",
+            "label" : "Bank Branch",
+            "name" : "BANK_BRANCH"
+        },
+        {
+            "type" : "label",
+            "position" : "center",
+            "label" : "Action"
+        }
+    ],
+    "bodyList": [
+        {
+            "type" : "text",
+            "position" : "left",
+            "property" : "BankName"
+        },
+        {
+            "type" : "text",
+            "position" : "left",
+            "property" : "BankBranch"
+        },
+        {
+            "type" : "action",
+            "position": "center",
+            "action": [
+                {
+                    "type": "select",
+                    "property": "BankName"
+                }
+            ]
+        }
+    ]
+}

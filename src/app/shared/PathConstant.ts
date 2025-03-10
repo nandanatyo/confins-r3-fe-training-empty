@@ -26,8 +26,18 @@ export class PathConstant {
     public static LR_LICENSE = "License";
     public static LR_SYS_USER = "SystemUser";
     public static LR_NOTIF_ENGINE = "NotifEngine";
+    public static LR_PRODUCT = "Product";
+    public static LR_CUSTOMER = "Customer";
+    public static LR_TEST = "Test";
     //#endregion
 
+    // TEST
+    public static UcAddToTempTest = "UcAddToTempTest";
+    public static UcPagingTest = "UcPagingTest";
+    public static CustViewTest = "CustViewTest";
+    public static CustDetailTest = "CustDetailTest";
+
+    
     //#region content-routes
     public static CR_PAGES = "Pages";
     public static CR_VIEW = "View";
@@ -68,8 +78,9 @@ export class PathConstant {
     public static GROUP = "Group";
     public static SELF_CUSTOM = "SelfCustom";
 
-    public static CUSTOM_PAGING = PathConstant.SELF_CUSTOM + "/" + "Paging";
-    public static CUSTOM_DETAIL = PathConstant.SELF_CUSTOM + "/" + "Detail";
+    public static CUSTOM_PAGING = PathConstant.SELF_CUSTOM + "/" + PathConstant.PAGING;
+    public static CUSTOM_DETAIL = PathConstant.SELF_CUSTOM + "/" + PathConstant.DETAIL;
+    public static CUSTOM_VIEW = PathConstant.SELF_CUSTOM + "/" + PathConstant.VIEW;
     //#endregion
 
     //#region System User
@@ -77,6 +88,12 @@ export class PathConstant {
     public static SELF_CUSTOM_SYSTEM_USER_DETAIL = this.SELF_CUSTOM + "/" + this.DETAIL;
     //#endregion
 
+    //#region Dashboard-Module
+    public static DASHBOARD = "Dash-Board";
+    public static DASHEMPTY = "Dash-Empty";
+    //#endregion
+
+    public static CHANGE_PASSWORD = "ChangePassword";
     //#region Asset
     public static ASSET_TYPE_PAGING = PathConstant.TYPE + "/" + PathConstant.PAGING;
     public static SELF_CUSTOM_ASSET_TYPE_PAGING = this.SELF_CUSTOM + "/" + PathConstant.TYPE + "/" + PathConstant.PAGING;
@@ -382,11 +399,7 @@ export class PathConstant {
     public static SELF_CUSTOM_BENEFICIARY_OWNER_PERSONAL_DUPLICATE_CHECK = PathConstant.SELF_CUSTOM + "/" + "BeneficiaryOwnerPersonalDuplicateChecking";
     public static SELF_CUSTOM_BENEFICIARY_OWNER_COMPANY_DUPLICATE_CHECK = PathConstant.SELF_CUSTOM + "/" + "BeneficiaryOwnerCompanyDuplicateChecking";
     //#endregion
-    
-    //#region Dashboard-Module
-    public static DASHBOARD = "Dash-Board";
-    public static DASHEMPTY = "Dash-Empty";
-    //#endregion
+
     
     //#region Document-Management-Module
     public static CABINET = "Cabinet";
@@ -510,7 +523,7 @@ export class PathConstant {
     public static ROLE_USER = "RoleUser";
     public static ROLE_FORM = "RoleForm";
     public static ROLE_FORM_ADD = PathConstant.ROLE_FORM + "/" + PathConstant.ADD;
-    public static CHANGE_PASSWORD = "ChangePassword";
+    
     public static REF_FORM = "RefForm";
     public static ROLE_MAP = "RoleMapping";
     public static FEATURE = "Feature";

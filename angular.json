@@ -88,8 +88,8 @@
 					"builder": "ngx-build-plus:dev-server",
 					"options": {
 						"browserTarget": "matngular:build",
-						"port": 4200,
-						"publicHost": "http://localhost:4200",
+						"port": 4201,
+						"publicHost": "http://localhost:4201",
 						"extraWebpackConfig": "webpack.config.js"
 					},
 					"configurations": {
@@ -126,6 +126,7 @@
 							"node_modules/@swimlane/ngx-datatable/release/assets/icons.css",
 							"node_modules/bootstrap/dist/js/bootstrap.bundle.min.js",
 							"node_modules/bootstrap-icons/font/bootstrap-icons.css",
+							"node_modules/bootstrap/dist/css/bootstrap.min.css",
 							"node_modules/font-awesome/css/font-awesome.min.css",
 							"src/assets/sass/app.scss",
 							"src/styles.css",

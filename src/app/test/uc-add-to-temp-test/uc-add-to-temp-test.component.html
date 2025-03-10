@@ -1,0 +1,7 @@
+<div class="card">
+    <lib-ucaddtotemp [tempPagingObj]="tempPagingObj" (callback)="addToTemp($event)"></lib-ucaddtotemp>
+
+    <div class="col-md-12 mt-3 text-right" *ngIf="listSelected && listSelected.length > 0">
+        <button class="btn btn-raised btn-primary" (click)="Submit()">Submit</button>
+    </div>
+</div>

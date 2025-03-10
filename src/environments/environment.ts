@@ -14,6 +14,9 @@ export const environment = {
   isPageFromService: true,
   useSafeUrl: true,
   NotificationPublicKey: "",
+  experimental: {
+    useNewDatepicker: true
+  },
 
   // Keycloak Open ID Integration
   identityProviders: {

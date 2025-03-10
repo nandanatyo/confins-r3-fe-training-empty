@@ -1,0 +1,190 @@
+{
+    "title" : "Customer Add To Temp",
+    "keyProperty": "CustFullName",
+    "keyPropCriteria": "c.CUST_FULL_NAME",
+    "querystring": {
+        "name": "SearchCustomer"
+    },
+    "component" : [
+        {
+            "type" : "textbox",
+            "label" : "Customer Full Name",
+            "name" : "C.CUST_FULL_NAME",
+            "id" : "customerFullNameId",
+            "value" : "",
+            "placeholder" : "Input Customer Full Name"
+        },
+        {
+            "type" : "dropdown",
+            "label" : "Gender",
+            "name" : "c.GENDER",
+            "id" : "genderId",
+            "value" : "",
+            "isSelectOne" : "false",
+            "ddlType": "all",
+            "items" : [
+                {
+                    "key" : "M",
+                    "value" : "Male"
+                },
+                {
+                    "key" : "F",
+                    "value" : "Female"
+                }
+            ]
+        },
+        {
+            "type" : "textbox",
+            "label" : "Id Number",
+            "name" : "c.ID_NO",
+            "id" : "idNoId",
+            "value" : "",
+            "placeholder" : "Input Id Number"
+        },
+        {
+            "type" : "datepicker",
+            "label" : "Date of Birth >=",
+            "name" : "c.DOB",
+            "id" : "dateOfBirthGteId",
+            "value" : "",
+            "restriction" : "gte"
+        },
+        {
+            "type" : "datepicker",
+            "label" : "Date of Birth <=",
+            "name" : "c.DOB",
+            "id" : "dateOfBirthLteId",
+            "value" : "",
+            "restriction" : "lte"
+        },
+        {
+            "type" : "dropdown",
+            "label" : "Is Married",
+            "name" : "c.IS_MARRIED",
+            "id" : "isMarriedId",
+            "value" : "",
+            "isSelectOne" : "false",
+            "ddlType": "all",
+            "items" : [
+                {
+                    "key" : true,
+                    "value" : "Yes"
+                },
+                {
+                    "key" : false,
+                    "value" : "No"
+                }
+            ]
+        },
+        {
+            "type" : "dropdown",
+            "label" : "Identity Type",
+            "name" : "r.IDENTITY_TYPE_CODE",
+            "id" : "identityTypeId",
+            "value" : "",
+            "isSelectOne" : "false",
+            "ddlType": "all",
+            "isFromURL" : "true",
+            "url" : "",
+            "path": "/RefIdentityType/GetAllRefIdentityType",
+            "customObjName": "ListIdentityType",
+            "customKeyName": "IdentityTypeCode",
+            "customValueName": "IdentityTypeName",
+            "itemsUrl" : [],
+            "environment": "FOU"
+        }
+    ],
+    "headerList": [
+        {
+            "type" : "sort",
+            "position" : "left",
+            "label" : "Customer Full Name",
+            "name" : "C.CUST_FULL_NAME"
+        },
+        {
+            "type" : "sort",
+            "position" : "center",
+            "label" : "Date of Birth",
+            "name" : "TO_CHAR(c.DOB, 'MM-DD-YYYY')"
+        },
+        {
+            "type" : "sort",
+            "position" : "center",
+            "label" : "Id Number",
+            "name" : "c.ID_NO"
+        },
+        {
+            "type" : "sort",
+            "position" : "left",
+            "label" : "Gender",
+            "name" : "c.GENDER"
+        },
+        {
+            "type" : "sort",
+            "position" : "left",
+            "label" : "Is Married",
+            "name" : "c.IS_MARRIED"
+        },
+        {
+            "type" : "label",
+            "position" : "center",
+            "label" : "Action"
+        }
+    ],
+    "bodyList": [
+        {
+            "type" : "link",
+            "position" : "left",
+            "property" : "CustFullName",
+            "target" : "_self",
+            "path" : "TEST_CustViewTest",
+            "param" : [
+                {
+                    "type" : "CustId",
+                    "property" : "CustId"
+                },
+                {
+                    "type" : "Mode",
+                    "property" : "View"
+                }
+            ]
+        },
+        {
+            "type" : "date",
+            "position" : "center",
+            "property" : "DOB"
+        },
+        {
+            "type" : "text",
+            "position" : "center",
+            "property" : "IdNo"
+        },
+        {
+            "type" : "text",
+            "position" : "left",
+            "property" : "Gender"
+        },
+        {
+            "type" : "text",
+            "position" : "left",
+            "property" : "IsMarried"
+        },
+        {
+            "type" : "action",
+            "position" : "center",
+            "action" : [
+                {
+                    "type" : "edit",
+                    "path" : "TEST_CustViewTest",
+                    "param" : [
+                        {
+                            "type" : "CustId",
+                            "property" : "CustId"
+                        }
+                    ],
+                    "icon" : "ft-edit-2"
+                }
+            ]
+        }
+    ]
+}

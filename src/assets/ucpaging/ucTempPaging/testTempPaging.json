@@ -1,0 +1,130 @@
+{
+    "title" : "Testing",
+    "keyProperty": "CustId",
+    "keyPropCriteria": "c.CUST_ID",
+    "querystring": {
+        "name": "SearchCustomer"
+    },
+    "component" : [
+        {
+            "type" : "textbox",
+            "label" : "Customer Name",
+            "name" : "C.CUST_FULL_NAME",
+            "id" : "customerNameId",
+            "placeholder" : "Input Full Name",
+            "datatype" : "text"
+        },
+        {
+            "type" : "dropdown",
+            "label" : "Gender",
+            "name" : "C.GENDER",
+            "id" : "genderId",
+            "ddlType": "all",
+            "isSelectOne" : "false",
+            "items" : [
+                {
+                    "key": "F",
+                    "value": "Female"
+                },
+                {
+                    "key": "M",
+                    "value": "Male"
+                }
+            ]
+        },
+        {
+            "type" : "textbox",
+            "label" : "ID Number",
+            "name" : "C.ID_NO",
+            "id" : "idNoId",
+            "placeholder" : "Input Id No",
+            "datatype" : "text"
+        },
+        {
+            "type" : "datepicker",
+            "label" : "Date of Birth",
+            "name" : "TO_CHAR( C.DOB, 'MM-DD-YYYY' )",
+            "id" : "dobId",
+            "value" : "",
+            "restriction" : "EQ",
+            "datatype" : "date"
+        },
+        {
+            "type" : "dropdown",
+            "label" : "Marriage Status",
+            "name" : "C.IS_MARRIED",
+            "id" : "marriageStatusId",
+            "isSelectOne" : "false",
+            "ddlType": "all",
+            "items" : [
+                {
+                    "key": true,
+                    "value": "Yes"
+                },
+                {
+                    "key": false,
+                    "value": "No"
+                }
+            ]
+        }
+    ],
+    "headerList" : [
+        {
+            "type" : "sort",
+            "position" : "left",
+            "label" : "Customer Name",
+            "name" : "CUST_FULL_NAME"
+        },
+        {
+            "type" : "sort",
+            "position" : "center",
+            "label" : "Date of Birth",
+            "name" : "DOB"
+        },
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "Id Number",
+            "name": "ID_NO"
+        },
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "Gender",
+            "name": "GENDER"
+        },
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "Marriage Status",
+            "name": "IS_MARRIED"
+        }
+    ],
+    "bodyList": [
+        {
+            "type": "text",
+            "position": "left",
+            "property": "CustFullName"
+        },
+        {
+            "type": "text",
+            "position": "center",
+            "property": "DOB"
+        },
+        {
+            "type": "text",
+            "position": "center",
+            "property": "IdNo"
+        },
+        {
+            "type": "text",
+            "position": "center",
+            "property": "Gender"
+        },
+        {
+            "type": "text",
+            "position": "center",
+            "property": "IsMarried"
+        }
+    ]
+}

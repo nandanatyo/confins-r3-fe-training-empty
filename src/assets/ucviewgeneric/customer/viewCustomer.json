@@ -1,0 +1,56 @@
+{
+    "title": "Customer View",
+    "subsection": [
+        {
+            "subSectionId": "CustId",
+            "subSectionTitle": "Customer Information",
+            "mainInfoPath": "/Generic/GetDataViewBySQL",
+            "querystring": {
+              "name": "ViewCustomer"
+            },
+            "mainInfo": [
+                {
+                    "type": "text",
+                    "label": "Customer Full Name",
+                    "property": "CustFullName"
+                },
+                {
+                    "type": "date",
+                    "label": "Date of birth",
+                    "property": "DOB",
+                    "dateFormat": "dd-MMM-yyyy"
+                },
+                {
+                    "type": "text",
+                    "label": "Gender",
+                    "property": "Gender"
+                },
+                {
+                    "type": "text",
+                    "label": "Marital Status",
+                    "property": "IsMarried"
+                },
+                {
+                    "type": "text",
+                    "label": "Bank Details",
+                    "property": "BankDetails"
+                },
+                {
+                    "type": "text",
+                    "label": "Bank Account Number",
+                    "property": "BankAccountNo"
+                },
+                {
+                    "type": "text",
+                    "label": "Identity Number",
+                    "property": "IdNo"
+                },
+                {
+                    "type": "text",
+                    "label": "Identity Type",
+                    "property": "RefIdentityTypeName"
+                }
+            ]
+        }
+    ]
+}

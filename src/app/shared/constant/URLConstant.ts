@@ -8,6 +8,21 @@ export class URLConstant {
         return _env || _environment;
     }
 
+    // PRODUCT
+    public static GetAllProduct = this.env.LocalHostBE + urlConstant.GetAllProduct;
+    public static GetAllCategories = this.env.LocalHostBE + urlConstant.GetAllCategories;
+    public static GetCategoryByCategoryId = this.env.LocalHostBE + urlConstant.GetCategoryByCategoryId;
+    public static GetProductByProductCode = this.env.LocalHostBE + urlConstant.GetProductByProductCode;
+
+    // CUSTOMER
+    public static AddEditCustomer = this.env.LocalHostBE + urlConstant.AddEditCustomer;
+    public static AddEditCustAndCustAddr = this.env.LocalHostBE + urlConstant.AddEditCustAndCustAddr;
+    public static GetAllIdentityTypes = this.env.LocalHostBE + urlConstant.GetAllIdentityTypes;
+    public static GetAllRefAddress = this.env.LocalHostBE + urlConstant.GetAllRefAddress;
+    public static GetListKeyValueRefAddressKeyValue = this.env.LocalHostBE + urlConstant.GetListKeyValueRefAddressKeyValue;
+    public static GetCustAndCustAddrByCustId = this.env.LocalHostBE + urlConstant.GetCustAndCustAddrByCustId;
+    public static GetCustByCustIdLocalHost = this.env.LocalHostBE + urlConstant.GetCustByCustId;
+
     // SYS CONFIG RESULT
     public static GetSysConfigResultByCode = this.env.FoundationR3Url + urlConstant.GetSysConfigResultByCode;
 

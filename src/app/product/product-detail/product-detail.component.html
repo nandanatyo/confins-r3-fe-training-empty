@@ -1,0 +1,43 @@
+<div>
+    <div class="col-md-12 mt-3">
+        <h1 *ngIf="EditByCode == ''">ADD PRODUCT</h1>
+        <h1 *ngIf="EditByCode != ''">EDIT PRODUCT</h1>
+    </div>
+
+    <div class="col-md-12 mt-3">
+        <form class="form" (ngSubmit)="AddProduct()" [formGroup]="FormProduct" #enjiform="ngForm">
+            <div class="form-group">
+                <label for="productCode">Product Code</label>
+                <input type="text" class="form-control" id="productCode" formControlName="ProductCode" [attr.disabled]="EditByCode != ''? true : null" placeholder="Enter Product Code">
+            </div>
+
+            <div class="form-group">
+                <label for="productCode">Product Name</label>
+                <input type="text" class="form-control" id="productName" formControlName="ProductName" placeholder="Enter Product Name">
+            </div>
+
+            <div class="form-group">
+                <label for="productCode">Price</label>
+                <input type="number" class="form-control" id="price" formControlName="Price" placeholder="Enter Price">
+            </div>
+
+            <div class="form-group">
+                <label for="productCode">Stock</label>
+                <input type="number" class="form-control" id="stock" formControlName="Stock" placeholder="Enter Stock">
+            </div>
+
+            <div class="form-group">
+                <label for="productCode">Sub Category</label>
+                <select class="form-control" id="subcategory" style="width: 100%;" formControlName="SubCategory">
+                    <option value="">SELECT ONE</option>
+                    <option *ngFor="let category of ListCategories" value="{{category.CategoryId}}">{{ category.CategoryName }}</option>
+                </select>
+            </div>
+
+            <div class="text-right p-3">
+                <button type="button" class="btn btn-raised btn-danger" (click)="BackToPaging()">Back</button>
+                <button type="submit" class="btn btn-raised btn-primary ml-2">Submit</button>
+            </div>
+        </form>
+    </div>
+</div>
