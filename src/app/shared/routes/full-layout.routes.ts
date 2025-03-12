@@ -44,6 +44,10 @@ export const Full_ROUTES: Routes = [
   {
     path: PathConstant.LR_TEST,
     loadChildren: () => import('app/test/test.module').then(m => m.TestModule)
+  },
+  {
+    path: PathConstant.LR_ORDER,
+    loadChildren: () => import('app/order/order.module').then(m => m.OrderModule)
   }
 
   // dynamic import remote module

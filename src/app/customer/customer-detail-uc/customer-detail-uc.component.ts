@@ -134,8 +134,8 @@ export class CustomerDetailUcComponent implements OnInit {
   UpdateValidationIdNo(ev)
   {
     this.FormCustomer.controls.IdNo.clearValidators();
-    this.FormCustomer.controls.IdNo.setValidators([Validators.required, Validators.pattern("^[0-9]+$")]);
 
+    this.FormCustomer.controls.IdNo.setValidators([Validators.required, Validators.pattern("^[0-9]+$")]);
     if (ev.selectedObj.IdentityTypeCode == CommonConstant.MrIdTypeCodeEKTP)
     {
       this.FormCustomer.controls.IdNo.addValidators([Validators.minLength(16), Validators.maxLength(16)])

@@ -22,6 +22,11 @@ export class NavigationConstant {
     public static TEST_UCPAGING = "/" + PathConstant.LR_TEST + "/" + PathConstant.UcPagingTest;
     public static TEST_CustViewTest = "/" + PathConstant.LR_TEST + "/" + PathConstant.CustViewTest;
     public static TEST_CustDetailTest = "/" + PathConstant.LR_TEST + "/" + PathConstant.CustDetailTest;
+    public static TEST_UcPaingTETest = "/" + PathConstant.LR_TEST + "/" + PathConstant.UcPagingTeTest;
+    public static TEST_CustDetailTETest = "/" + PathConstant.LR_TEST + "/" + PathConstant.CustDetailTETest;
+    public static TEST_UcViewTETest = "/" + PathConstant.LR_TEST + "/" + PathConstant.UcViewTeTest;
+    public static TEST_ProductPaging = "/" + PathConstant.LR_TEST + "/" + PathConstant.ProductPagingTest;
+    public static TEST_ProductView = "/" + PathConstant.LR_TEST + "/" + PathConstant.ProductViewTest;
 
     // PRODUCT
     public static PRODUCT_PAGING = "/" + PathConstant.LR_PRODUCT + "/" + PathConstant.PAGING;
@@ -35,6 +40,10 @@ export class NavigationConstant {
     public static CUSTOM_CUSTOMER_PAGING = "/" + PathConstant.LR_CUSTOMER + "/" + PathConstant.CUSTOM_PAGING;
     public static CUSTOM_CUSTOMER_VIEW = "/" + PathConstant.LR_CUSTOMER + "/" + PathConstant.CUSTOM_VIEW;
     public static CUSTOM_CUSTOMER_DETAIL = "/" + PathConstant.LR_CUSTOMER + "/" + PathConstant.CUSTOM_DETAIL;
+
+    //ORDER
+    public static ORDER_MANAGEMENT = "/" + PathConstant.LR_ORDER + "/" + PathConstant.PAGING;
+    public static ORDER_VIEW = "/" + PathConstant.LR_ORDER + "/" + PathConstant.VIEW;
 
     //#region Asset
     public static ASSET_CONFIG_PAGING = '..' + "/" + '..' + "/" + PathConstant.ASSET_CONFIG_PAGING; //'../../Configuration/Paging'

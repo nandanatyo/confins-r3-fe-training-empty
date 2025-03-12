@@ -5,6 +5,9 @@ import { UcAddToTempTestComponent } from './uc-add-to-temp-test/uc-add-to-temp-t
 import { UcPagingTestComponent } from './uc-paging-test/uc-paging-test.component';
 import { CustViewTestComponent } from './cust-view-test/cust-view-test.component';
 import { CustDetailTestComponent } from './cust-detail-test/cust-detail-test.component';
+import { UcTemplateComponent } from '@adins/uctemplate';
+import { UcPagingTeTestComponent } from './uc-paging-te-test/uc-paging-te-test.component';
+import { CustDetailTeTestComponent } from './cust-detail-te-test/cust-detail-te-test.component';
 
 const routes: Routes = [
   {
@@ -36,6 +39,52 @@ const routes: Routes = [
               component: CustDetailTestComponent,
               data: {
                 title: 'Customer Detail'
+              }
+            },
+            // {
+            //   path: PathConstant.UcPagingTeTest,
+            //   component: UcTemplateComponent,
+            //   data: {
+            //     title: 'Customer Paging',
+            //     page: 'Customerpagingtest_teresa'
+            //   }
+            // }
+            {
+              path: PathConstant.UcPagingTeTest,
+              component: UcPagingTeTestComponent,
+              data: {
+                title: 'Customer Paging'
+              }
+            },
+            {
+              path: PathConstant.CustDetailTETest,
+              component: CustDetailTeTestComponent,
+              data: {
+                title: 'Customer Detail'
+              }
+            },
+            {
+              path: PathConstant.UcViewTeTest,
+              component: UcTemplateComponent,
+              data: {
+                title: 'Customer View',
+                page: 'Customerviewtest_teresa'
+              }
+            },
+            {
+              path: PathConstant.ProductPagingTest,
+              component: UcTemplateComponent,
+              data: {
+                title: 'Product Paging',
+                page: 'Productpagingtest_teresa'
+              }
+            },
+            {
+              path: PathConstant.ProductViewTest,
+              component: UcTemplateComponent,
+              data: {
+                title: 'Product View',
+                page: 'Productviewtest_teresa'
               }
             }
           ]

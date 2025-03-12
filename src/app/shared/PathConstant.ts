@@ -29,14 +29,24 @@ export class PathConstant {
     public static LR_PRODUCT = "Product";
     public static LR_CUSTOMER = "Customer";
     public static LR_TEST = "Test";
+    public static LR_ORDER = "Order";
+    public static BREAD = "BREAD";
     //#endregion
+
+    // ORDER
+    // public static ORDER_PAGING = "orderpaging_Teresa";
+    // public static ORDER_VIEW = "OrderView";
 
     // TEST
     public static UcAddToTempTest = "UcAddToTempTest";
     public static UcPagingTest = "UcPagingTest";
     public static CustViewTest = "CustViewTest";
     public static CustDetailTest = "CustDetailTest";
-
+    public static UcPagingTeTest = "UcPagingTeTest";
+    public static CustDetailTETest = "CustDetailTETest";
+    public static UcViewTeTest = "UcViewTeTest";
+    public static ProductPagingTest = "ProductPaging";
+    public static ProductViewTest = "ProductView";
     
     //#region content-routes
     public static CR_PAGES = "Pages";

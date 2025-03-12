@@ -18,6 +18,9 @@ import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { UcShowErrorsModule } from '@adins/uc-show-errors';
 import { UcdropdownlistModule } from '@adins/ucdropdownlist';
 import { UclookupgenericModule } from '@adins/uclookupgeneric';
+import { UcPagingTeTestComponent } from './uc-paging-te-test/uc-paging-te-test.component';
+import { UcTemplateModule } from '@adins/uctemplate';
+import { CustDetailTeTestComponent } from './cust-detail-te-test/cust-detail-te-test.component';
 
 
 @NgModule({
@@ -26,7 +29,9 @@ import { UclookupgenericModule } from '@adins/uclookupgeneric';
     UcPagingTestComponent,
     CustViewTestComponent,
     UcAddtotempCustTestComponent,
-    CustDetailTestComponent
+    CustDetailTestComponent,
+    UcPagingTeTestComponent,
+    CustDetailTeTestComponent
   ],
   imports: [
     CommonModule,
@@ -43,7 +48,8 @@ import { UclookupgenericModule } from '@adins/uclookupgeneric';
     ReactiveFormsModule,
     UcShowErrorsModule,
     UcdropdownlistModule,
-    UclookupgenericModule
+    UclookupgenericModule,
+    UcTemplateModule
   ]
 })
 export class TestModule { }
