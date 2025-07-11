@@ -7,4 +7,8 @@ export const CONTENT_ROUTES: Routes = [
     path: PathConstant.CR_PAGES,
     loadChildren: () => import('app/pages/content-pages/content-pages.module').then(m => m.ContentPagesModule)
   },
+  {
+    path: PathConstant.PRODUCT,
+    loadChildren: () => import('app/components/product/product.module').then(m => m.ProductModule)
+  },
 ];
