@@ -1,210 +1,157 @@
 {
-    "title": "Customer",
-    "exportExcel": true,
-    "component": [
-        {
-            "type": "textbox",
-            "name": "C.CUST_NO",
-            "id": "CustNo",
-            "value": "",
-            "label": "Customer No",
-            "placeholder": "Placeholder"
-        },
-        {
-            "type": "textbox",
-            "name": "C.CUST_NAME",
-            "id": "CustName",
-            "value": "",
-            "label": "Customer Name",
-            "placeholder": "Placeholder"
-        },
-        {
-            "type": "dropdown",
-            "name": "C.MR_CUST_TYPE_CODE",
-            "id": "CustTypeCodeId",
-            "value": "",
-            "placeholder": "Placeholder",
-            "datatype": "text",
-            "isFromURL": true,
-            "ddlType": "all",
-            "url": "",
-            "path": "/RefMaster/GetListKeyValueActiveByCode",
-            "label": "Type",
-            "criteriaPropName": "RefMasterTypeCode",
-            "criteriaPropValue": "CUST_TYPE",
-            "items": [],
-            "itemsUrl": [],
-            "environment": "FOU"
-        },
-        {
-            "type": "textbox",
-            "name": "ID_NO",
-            "id": "IdNo",
-            "value": "",
-            "label": "Id No",
-            "placeholder": "Placeholder"
-        }
-    ],
-    "headerList": [
-        {
-            "type": "sort",
-            "position": "center",
-            "label": "CUSTOMER NO",
-            "name": "C.CUST_NO"
-        },
-        {
-            "type": "sort",
-            "position": "left",
-            "label": "CUSTOMER NAME",
-            "name": "C.CUST_NAME"
-        },
-        {
-            "type": "sort",
-            "position": "left",
-            "label": "TYPE",
-            "name": "C.MR_CUST_TYPE_CODE"
-        },
-        {
-            "type": "sort",
-            "position": "left",
-            "label": "ID NO",
-            "name": "C.ID_NO"
-        },
-        {
-            "type": "label",
-            "position": "center",
-            "label": "action",
-            "width": "width-10-per"
-        }
-    ],
-    "querystring": {
-        "name": "searchCustomer"
+  "title": "Customer Pagination",
+  "sectionTitle": "Customer Paging",
+  "exportExcel": false,
+  "querystring": {
+    "name": "SearchCustomer"
+  },
+  "component": [
+    {
+      "type": "textbox",
+      "label": "Search Customer Name",
+      "name": "c.CUST_FULL_NAME",
+      "id": "CustFullName",
+      "placeholder": "Input Full Name",
+      "datatype": "text"
     },
-    "bodyList": [
+    {
+      "type": "dropdown",
+      "label": "Gender",
+      "name": "c.GENDER",
+      "id": "Gender",
+      "isSelectOne": "false",
+      "value": "M",
+      "items": [
         {
-            "type": "action",
-            "position": "center",
-            "action": [
-                {
-                    "type": "switch",
-                    "case": [
-                        {
-                            "conditions": [
-                                {
-                                    "property": "MrCustTypeCode",
-                                    "value": "PERSONAL",
-                                    "restriction": "EQ"
-                                }
-                            ],
-                            "result": {
-                                "type": "link",
-                                "position": "left",
-                                "property": "CustNo",
-                                "path": "VIEW_CUST_PERSONAL_DETAIL",
-                                "target": "_blank",
-                                "param": [
-                                    {
-                                        "type": "CustId",
-                                        "property": "CustId"
-                                    }
-                                ]
-                            },
-                            "isHide": false
-                        },
-                        {
-                            "conditions": [
-                                {
-                                    "property": "MrCustTypeCode",
-                                    "value": "COMPANY",
-                                    "restriction": "EQ"
-                                }
-                            ],
-                            "result": {
-                                "type": "link",
-                                "position": "left",
-                                "property": "CustNo",
-                                "path": "VIEW_CUST_COY_DETAIL",
-                                "target": "_blank",
-                                "param": [
-                                    {
-                                        "type": "CustId",
-                                        "property": "CustId"
-                                    }
-                                ]
-                            },
-                            "isHide": false
-                        }
-                    ]
-                }
-            ]
+          "key": "M",
+          "value": "Male"
         },
         {
-            "type": "text",
-            "position": "left",
-            "property": "CustName"
-        },
-        {
-            "type": "text",
-            "position": "left",
-            "property": "MrCustTypeCode"
-        },
-        {
-            "type": "text",
-            "position": "left",
-            "property": "IdNo"
-        },
-        {
-            "type": "action",
-            "position": "center",
-            "action": [
-                {
-                    "type": "switch",
-                    "case": [
-                        {
-                            "conditions": [
-                                {
-                                    "property": "MrCustTypeCode",
-                                    "value": "PERSONAL",
-                                    "restriction": "EQ"
-                                }
-                            ],
-                            "result": {
-                                "type": "url",
-                                "path": "CUST_PERSONAL_PAGE",
-                                "icon": "ft-edit-2",
-                                "param": [
-                                    {
-                                        "type": "IdCust",
-                                        "property": "CustId"
-                                    }
-                                ]
-                            },
-                            "isHide": false
-                        },
-                        {
-                            "conditions": [
-                                {
-                                    "property": "MrCustTypeCode",
-                                    "value": "COMPANY",
-                                    "restriction": "EQ"
-                                }
-                            ],
-                            "result": {
-                                "type": "url",
-                                "path": "CUST_COY_PAGE",
-                                "icon": "ft-edit-2",
-                                "param": [
-                                    {
-                                        "type": "IdCust",
-                                        "property": "CustId"
-                                    }
-                                ]
-                            },
-                            "isHide": false
-                        }
-                    ]
-                }
-            ]
+          "key": "F",
+          "value": "Female"
         }
-    ]
+      ]
+    },
+    {
+      "type": "textbox",
+      "label": "ID Number",
+      "name": "c.ID_NO",
+      "id": "IdNo",
+      "placeholder": "Input ID Number",
+      "datatype": "text"
+    },
+    {
+      "type": "datepicker",
+      "label": "Date Of Birth",
+      "name": "c.DOB",
+      "id": "DOB",
+      "value": "",
+      "datatype": "date"
+    },
+    {
+      "type": "dropdown",
+      "label": "Is Married",
+      "name": "c.IS_MARRIED",
+      "id": "IsMarried",
+      "isSelectOne": "false",
+      "items": [
+        {
+          "key": true,
+          "value": "Yes"
+        },
+        {
+          "key": false,
+          "value": "No"
+        }
+      ]
+    }
+  ],
+  "headerList": [
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Customer Full Name",
+      "name": "CUST_FULL_NAME"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Date of Birth",
+      "name": "DOB"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Id Number",
+      "name": "ID_NO"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Gender",
+      "name": "GENDER"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Married",
+      "name": "IS_MARRIED"
+    }
+
+  ],
+  "bodyList": [
+    {
+      "type": "link",
+      "position": "center",
+      "property": "CustFullName",
+      "target": "_self",
+      "path": "/customer/customer-view",
+      "param": [
+        {
+          "type": "CustId",
+          "property": "CustId"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "DOB"
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "IdNo"
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "Gender"
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "IsMarried"
+    },
+    {
+      "type": "action",
+      "position": "center",
+      "action": [
+        {
+          "type": "edit",
+          "path": "/customer/customer-edit",
+          "param": [
+            {
+              "type": "CustId",
+              "property": "CustId"
+            },
+            {
+              "type": "param",
+              "property": "edit"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
