@@ -2,7 +2,7 @@
   "title": "Customer Pagination",
   "sectionTitle": "Search Customer Training",
   "exportExcel": false,
-  "queryString": {
+  "querystring": {
     "name": "SearchCustomer"
   },
   "component": [

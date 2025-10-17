@@ -1,0 +1,107 @@
+{
+  "title": "Customer View",
+  "subsection": [
+    {
+      "subSectionId": "CustId",
+      "subSectionTitle": "Cust View",
+      "mainInfoPath": "/Generic/GetDataViewBySQL",
+      "mainInfo": [
+        {
+          "label": "Customer Full Name",
+          "type": "text",
+          "position": "left",
+          "property": "CustFullName"
+        },
+        {
+          "label": "Date of Birth",
+          "type": "text",
+          "position": "left",
+          "property": "DOB"
+        },
+        {
+          "label": "Gender",
+          "type": "text",
+          "position": "left",
+          "property": "Gender"
+        },
+        {
+          "label": "Marital Status",
+          "type": "text",
+          "position": "left",
+          "property": "IsMarried"
+        },
+        {
+          "label": "Bank Details",
+          "type": "text",
+          "position": "left",
+          "property": "BankDetails"
+        },
+        {
+          "label": "Bank Account Number",
+          "type": "text",
+          "position": "left",
+          "property": "BankAccountNo"
+        },
+        {
+          "label": "Identity Number",
+          "type": "text",
+          "position": "left",
+          "property": "IdNo"
+        },
+        {
+          "label": "Identity Type",
+          "type": "text",
+          "position": "left",
+          "property": "IdentityDetails"
+        }
+      ],
+      "gridViews": [
+        {
+          "getData": {
+            "environment": "LocalHostBE",
+            "apiPath": "v1/Cust/GetAllCustAddrByCustId",
+            "customObjName": "RefAddrs",
+            "reqObj": [
+              {
+                "propName": "id",
+                "propValue": "CustId"
+              }
+            ]
+          },
+          "tableInput": {
+            "isSeq": false,
+            "headerList": [
+              {
+                "type": "sort",
+                "position": "left",
+                "label": "Code",
+                "name": "RefAddrCode"
+              },
+              {
+                "type": "sort",
+                "position": "left",
+                "label": "Name",
+                "name": "RefAddrName"
+              }
+            ],
+            "bodyList": [
+              {
+                "type": "text",
+                "position": "left",
+                "property": "RefAddrCode"
+              },
+              {
+                "type": "text",
+                "position": "left",
+                "property": "RefAddrName"
+              }
+            ]
+          }
+        }
+      ],
+      "querystring": {
+        "name": "ViewCustomer"
+      }
+    }
+  ]
+}
