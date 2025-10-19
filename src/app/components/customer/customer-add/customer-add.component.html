@@ -1,0 +1,114 @@
+<div class="card" style="background-color: #f8fcff;">
+  <div class="card-header header-title">
+    <h1 class="card-title">Add Customer</h1>
+  </div>
+
+  <div class="card-body py-3">
+    <form class="form form-horizontal" [formGroup]="FormCustomer" #enjiForm="ngForm" (ngSubmit)="FormCustomer.valid && AddEditCustomer()">
+
+      <lib-ucSubsection [id]="'formCustomerId'" [title]="'Customer Information'" [panel]="'CustomerInformation'"></lib-ucSubsection>
+
+      <div class="form-body p-3" id="CustomerInformation">
+        <div class="form-group row">
+          <label class="col-md-4">Customer Full Name</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="CustFullName" name="CustFullName"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormCustomer.controls.CustFullName.invalid}">
+            <lib-uc-show-errors [control]="FormCustomer.controls.CustFullName" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <!--dob-->
+        <div class="form-group row">
+          <label class="col-md-4">Date of Birth</label>
+          <div class="col-md-8">
+            <input type="date" class="form-control" formControlName="DOB" name="DOB"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormCustomer.controls.DOB.invalid}">
+            <lib-uc-show-errors [control]="FormCustomer.controls.DOB" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <!--gender-->
+        <div class="form-group row">
+          <label class="col-md-4">Gender</label>
+          <div class="col-md-8">
+            <select class="form-control" formControlName="Gender"
+                    [ngClass]="{'is-invalid' : enjiForm.submitted && FormCustomer.controls.Gender.invalid}">
+              <option value="">Select One</option>
+              <option value="F">Female</option>
+              <option value="M">Male</option>
+            </select>
+            <lib-uc-show-errors [control]="FormCustomer.controls.Gender" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <!--Identity Type-->
+        <div class="form-group row">
+          <label class="col-md-4">Identity Type</label>
+          <div class="col-md-8">
+            <select class="form-control" formControlName="RefIdentityTypeId" (change)="UpdateValidationIdNo($event)"
+                    [ngClass]="{'is-invalid' : enjiForm.submitted && FormCustomer.controls.RefIdentityTypeId.invalid}">
+              <option value="">Select One</option>
+              <option *ngFor="let item of ListIdentityTypes" value="{{item.RefIdentityTypeId}}">{{item.IdentityTypeName}}</option>
+            </select>
+            <lib-uc-show-errors [control]="FormCustomer.controls.RefIdentityTypeId" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <!--ID Number-->
+        <div class="form-group row">
+          <label class="col-md-4">Id Number</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="IdNo" name="IdNo"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormCustomer.controls.IdNo.invalid}">
+            <lib-uc-show-errors [control]="FormCustomer.controls.IdNo" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <!--marital status-->
+        <div class="form-group row">
+          <label class="col-md-4">Marital Status</label>
+          <div class="col-md-8">
+            <input type="checkbox" formControlName="IsMarried" name="IsMarried">
+          </div>
+        </div>
+
+        <!--bank name-->
+        <div class="form-group row">
+          <label class="col-md-4">Bank Name</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="BankName" name="BankName"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormCustomer.controls.BankName.invalid}">
+            <lib-uc-show-errors [control]="FormCustomer.controls.BankName" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <!--bank branch-->
+        <div class="form-group row">
+          <label class="col-md-4">Bank Branch</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="BankBranch" name="BankBranch"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormCustomer.controls.BankBranch.invalid}">
+            <lib-uc-show-errors [control]="FormCustomer.controls.BankBranch" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <!--bank account number-->
+        <div class="form-group row">
+          <label class="col-md-4">Bank Account Number</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="BankAccNo" name="BankAccNo"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormCustomer.controls.BankAccNo.invalid}">
+            <lib-uc-show-errors [control]="FormCustomer.controls.BankAccNo" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <!--action-->
+        <div class="form-action text-right pt-3">
+          <button type="button" class="btn btn-raised btn-danger mr-1" (click)="BackToPaging()">Cancel</button>
+          <button type="submit" class="btn btn-raised btn-primary">Save</button>
+        </div>
+      </div>
+    </form>
+  </div>
+</div>

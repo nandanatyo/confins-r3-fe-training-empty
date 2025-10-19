@@ -8,13 +8,17 @@ import { UcpagingModule } from '@adins/ucpaging';
 import { UcviewgenericModule } from '@adins/ucviewgeneric';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { CustomerViewComponent } from './customer-view/customer-view.component';
+import { CustomerAddComponent } from './customer-add/customer-add.component';
+import { UcSubsectionModule } from '@adins/uc-subsection';
+import { UcShowErrorsModule } from '@adins/uc-show-errors';
 
 
 
 @NgModule({
   declarations: [
     CustomerPagingComponent,
-    CustomerViewComponent
+    CustomerViewComponent,
+    CustomerAddComponent
   ],
   imports: [
     CommonModule,
@@ -23,7 +27,9 @@ import { CustomerViewComponent } from './customer-view/customer-view.component';
     UcpagingModule,
     FormsModule,
     ReactiveFormsModule,
-    UcviewgenericModule
+    UcviewgenericModule,
+    UcSubsectionModule,
+    UcShowErrorsModule
   ]
 })
 export class CustomerModule { }
