@@ -139,14 +139,14 @@
       "action": [
         {
           "type": "edit",
-          "path": "/customer/customer-edit",
+          "path": "/customer/customer-add",
           "param": [
             {
-              "type": "CusdId",
+              "type": "CustId",
               "property": "CustId"
             },
             {
-              "type": "param",
+              "type": "mode",
               "property": "edit"
             }
           ]
