@@ -10,7 +10,7 @@ import { AdInsConstant } from 'app/shared/AdInstConstant';
 import { NavigationConstant } from 'app/shared/NavigationConstant';
 import { URLConstant } from 'app/shared/constant/URLConstant';
 import { ReqAddEditCustObj } from 'app/shared/model/customer/req-add-edit-cust-obj.model';
-
+import { InputLookupObj } from 'app/shared/model/input-lookup-obj.model';
 
 @Component({
   selector: 'app-customer-add',
@@ -20,6 +20,9 @@ import { ReqAddEditCustObj } from 'app/shared/model/customer/req-add-edit-cust-o
 export class CustomerAddComponent implements OnInit {
   CustId: number = 0;
   ListIdentityTypes: any[];
+  lookupInput: InputLookupObj = new InputLookupObj();
+
+ 
 
   FormCustomer = this.fb.group({
     CustFullName: ['', Validators.required],
@@ -49,6 +52,10 @@ export class CustomerAddComponent implements OnInit {
       (response: any) => {
         this.ListIdentityTypes = response.ListIdentityType;
       })
+
+    this.lookupInput.urlJson = "./assets/uclookup/Bank/lookupBankTraining.json";
+    this.lookupInput.genericJson = "./assets/uclookup/Bank/lookupBankTraining.json";
+    this.lookupInput.pagingJson = "./assets/uclookup/Bank/lookupBankTraining.json";
 
     if (this.CustId > 0) {
       this.http.post(URLConstant.GetCustByCustIdLocalHost, { Id: this.CustId }).subscribe(
@@ -117,6 +124,14 @@ export class CustomerAddComponent implements OnInit {
     console.log(invalid)
     console.log(this.FormCustomer)
 
+  }
+
+  GetLookupBankValue(ev) {
+    console.log(ev)
+    this.FormCustomer.patchValue({
+      BankName: ev.BankName,
+      BankBranch: ev.BankBranch
+    })
   }
 }
 

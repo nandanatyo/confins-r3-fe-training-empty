@@ -11,6 +11,7 @@ import { CustomerViewComponent } from './customer-view/customer-view.component';
 import { CustomerAddComponent } from './customer-add/customer-add.component';
 import { UcSubsectionModule } from '@adins/uc-subsection';
 import { UcShowErrorsModule } from '@adins/uc-show-errors';
+import { UclookupgenericModule } from '@adins/uclookupgeneric';
 
 
 
@@ -29,7 +30,8 @@ import { UcShowErrorsModule } from '@adins/uc-show-errors';
     ReactiveFormsModule,
     UcviewgenericModule,
     UcSubsectionModule,
-    UcShowErrorsModule
+    UcShowErrorsModule,
+    UclookupgenericModule
   ]
 })
 export class CustomerModule { }
