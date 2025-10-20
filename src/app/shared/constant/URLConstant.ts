@@ -1352,9 +1352,7 @@ export class URLConstant {
 
   //Customer
   public static AddEditCustomer = this.env.LocalHostBE + urlConstant.AddEditCustomer;
-  public static AddEditCustAndCustAddr = this.env.LocalHostBE + urlConstant.AddEditCustAndCustAddr;
   public static GetAllIdentityTypes = this.env.LocalHostBE + urlConstant.GetAllIdentityTypes;
   public static GetCustByCustIdLocalHost = this.env.LocalHostBE + urlConstant.GetCustByCustId;
-  public static GetCustAndCustAddrByCustId = this.env.LocalHostBE + urlConstant.GetCustAndCustAddrByCustId;
-  public static GetListKeyValueRefAddressKeyValue = this.env.LocalHostBE + urlConstant.GetListKeyValueRefAddressKeyValue;
+
 }
