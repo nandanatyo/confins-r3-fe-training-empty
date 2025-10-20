@@ -112,6 +112,51 @@
           </div>
         </div>
 
+
+        <!--button to show form array-->
+        <div class="text-left py-3">
+          <button type="button" class="btn btn-raised btn-primary" (click)="SetFormArray()">Add Address</button>
+        </div>
+
+
+        <!--form array-->
+        <div *ngIf="GetFormAddressList.length">
+          <table class="table table-striped">
+            <thead style="background-color: #EEF8FF;">
+              <tr>
+                <th class="col-md-3">Address Type</th>
+                <th class="col-md-8">Address</th>
+                <th class="col-md-1">Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr formArrayName="AddressList" *ngFor="let item of GetFormAddressList.controls; let i = index">
+                <ng-container [formGroupName]="i">
+                  <td>
+                    <select class="form-control" formControlName="RefAddrId"
+                            [ngClass]="{'is-invalid' : enjiForm.submitted && FormCustomer.controls.AddressList['controls'][i]['controls'].RefAddrId.invalid}">
+                      <option value="">Select One</option>
+                      <option *ngFor="let addrType of ListAddrType" value="{{addrType.Key}}">{{addrType.Value}}</option>
+                    </select>
+                    <lib-uc-show-errors [control]="FormCustomer.controls.AddressList['controls'][i]['controls'].RefAddrId" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+                  </td>
+                  <td>
+                    <input type="text" class="form-control" formControlName="Address"
+                           [ngClass]="{'is-invalid': enjiForm.submitted && FormCustomer.controls.AddressList['controls'][i]['controls'].Address.invalid}">
+                    <lib-uc-show-errors [control]="FormCustomer.controls.AddressList['controls'][i]['controls'].Address" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+                  </td>
+                  <td class="align-middle">
+                    <a class="danger" (click)="DeleteFormArray(i)">
+                      <i class="ft-medium-3 ft-trash-2"></i>
+                    </a>
+                  </td>
+                </ng-container>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+
         <!--action-->
         <div class="form-action text-right pt-3">
           <button type="button" class="btn btn-raised btn-danger mr-1" (click)="BackToPaging()">Cancel</button>
