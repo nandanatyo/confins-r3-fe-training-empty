@@ -996,6 +996,7 @@
   "AddEditCustomer": "/v1/Cust/AddEditCust",
   "GetAllIdentityTypes": "/v1/RefIdentityType/GetAllRefIdentityType",
   "GetCustAndCustAddrByCustId": "/v1/Cust/GetCustAndCustAddrByCustId",
-  "GetListKeyValueRefAddressKeyValue": "/v1/RefAddr/GetListKeyValueRefAddressKeyValue"
+  "GetListKeyValueRefAddressKeyValue": "/v1/RefAddr/GetListKeyValueRefAddressKeyValue",
+  "AddEditCustAndCustAddr": "/v1/Cust/AddEditCustAndCustAddr"
 
 }

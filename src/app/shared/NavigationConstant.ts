@@ -495,7 +495,8 @@ export class NavigationConstant {
   public static CUSTOMER_MANAGEMENT_TE = PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_PAGING_TE;
   public static CUSTOMER_PAGING_TE = PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_PAGING_TE;
   public static CUSTOMER_VIEW_TE = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_VIEW_TE;
-
+  public static CUSTOMER_DETAIL_TE = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_DETAIL_TE;
 
   public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
 }
+

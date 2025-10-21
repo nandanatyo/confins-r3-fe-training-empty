@@ -27,7 +27,17 @@ const routes: Routes = [
       title: 'Customer View',
       page: 'Customerview_selflearning_rudolf'
     }
+  },
+
+  {
+    path: PathConstant.CUSTOMER_DETAIL_TE,
+    component: UcTemplateComponent,
+    data: {
+      title: 'Customer Dettail TE',
+      page: 'Customerdetail_selflearning_rudolf'
+    }
   }
+
 
 ];
 
