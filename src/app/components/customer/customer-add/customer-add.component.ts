@@ -2,7 +2,7 @@ import { Component, OnInit } from '@angular/core';
 import { CommonConstant } from 'app/shared/constant/CommonConstant';
 import { NGXToastrService } from 'app/shared/services/toastr.service';
 import { formatDate } from '@angular/common';
-import { Validators, FormBuilder } from '@angular/forms';
+import { FormArray, Validators, FormBuilder } from '@angular/forms';
 import { ActivatedRoute, Router } from '@angular/router';
 import { HttpClient } from '@angular/common/http';
 import { AdInsHelper } from 'app/shared/AdInsHelper';
@@ -21,7 +21,7 @@ export class CustomerAddComponent implements OnInit {
   CustId: number = 0;
   ListIdentityTypes: any[];
   lookupInput: InputLookupObj = new InputLookupObj();
-
+  ListAddrType: any[] = [];
  
 
   FormCustomer = this.fb.group({
@@ -33,7 +33,8 @@ export class CustomerAddComponent implements OnInit {
     IdNo: ['', Validators.required],
     Gender: ['', Validators.required],
     IsMarried: [false],
-    RefIdentityTypeId: ['', Validators.required]
+    RefIdentityTypeId: ['', Validators.required],
+    AddressList: this.fb.array([])
   })
 
 
@@ -52,6 +53,13 @@ export class CustomerAddComponent implements OnInit {
       (response: any) => {
         this.ListIdentityTypes = response.ListIdentityType;
       })
+
+    this.http.post(URLConstant.GetListKeyValueRefAddressKeyValue, {}).subscribe(
+      (response: any) => {
+        this.ListAddrType = response.ReturnObject;
+      })
+
+
 
     this.lookupInput.urlJson = "./assets/uclookup/Bank/lookupBankTraining.json";
     this.lookupInput.genericJson = "./assets/uclookup/Bank/lookupBankTraining.json";
@@ -133,5 +141,25 @@ export class CustomerAddComponent implements OnInit {
       BankBranch: ev.BankBranch
     })
   }
+
+  get GetFormAddressList(): FormArray {
+    return this.FormCustomer.get('AddressList') as FormArray;
+  }
+
+
+  SetFormArray() {
+    const addressForm = this.fb.group({
+      RefAddrId: ['', Validators.required],
+      Address: ['', Validators.required]
+    })
+    this.GetFormAddressList.push(addressForm);
+
+    console.log(this.FormCustomer)
+  }
+
+  DeleteFormArray(index) {
+    this.GetFormAddressList.removeAt(index);
+  }
+
 }
 
