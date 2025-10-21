@@ -5,6 +5,8 @@ import { CustomerPagingComponent } from './customer-paging/customer-paging.compo
 import { CustomerViewComponent } from './customer-view/customer-view.component';
 import { CustomerAddComponent } from './customer-add/customer-add.component';
 import { CustomerPagingTeComponent } from './customer-paging-te/customer-paging-te.component';
+import { UcTemplateComponent } from '@adins/uctemplate';
+
 
 const routes: Routes = [
   { path: PathConstant.CUSTOMER_PAGING, component: CustomerPagingComponent },
@@ -17,6 +19,15 @@ const routes: Routes = [
       title: 'Customer Paging TE'
     }
   },
+
+  {
+    path: PathConstant.CUSTOMER_VIEW_TE,
+    component: UcTemplateComponent,
+    data: {
+      title: 'Customer View',
+      page: 'Customerview_selflearning_rudolf'
+    }
+  }
 
 ];
 
