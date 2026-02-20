@@ -489,6 +489,8 @@ export class NavigationConstant {
 
     //#endregiom
 
+    //tambahan
+    public static CUSTOMER_MANAGEMENT = PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_PAGING;
 
     public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
 }
