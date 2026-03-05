@@ -3,6 +3,7 @@ import * as _environment from "../../../assets/config/enviConfig.json";
 
 const urlConstant = _urlConstant;
 export class URLConstant {
+   
     public static get env() {
         const _env = JSON.parse(localStorage.getItem('envi'));
         return _env || _environment;
@@ -1348,5 +1349,17 @@ export class URLConstant {
     //#endregion
 
     // MULTILANG
-    public static GetMultiLangDictionary = this.env.FoundationR3Url + urlConstant.GetMultiLangDictionary;
+  public static GetMultiLangDictionary = this.env.FoundationR3Url + urlConstant.GetMultiLangDictionary;
+
+
+  //
+
+
+  public static GetAllProduct = this.env.LocalHostBE + urlConstant.GetAllProduct;
+  public static AddProduct = this.env.LocalHostBE + urlConstant.AddProduct;
+  public static GetProductByProductCode = this.env.LocalHostBE + urlConstant.GetProductByProductCode;
+
+  // Category
+  public static GetAllCategories = this.env.LocalHostBE + urlConstant.GetAllCategories;
+  public static GetCategoryByCategoryId = this.env.LocalHostBE + urlConstant.GetAllCategoryByCategoryId;
 }

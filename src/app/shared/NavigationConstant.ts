@@ -487,8 +487,18 @@ export class NavigationConstant {
     public static CREDIT_INS_GROUP_PAGING = "/" + PathConstant.LR_VENDOR + "/" + PathConstant.VENDOR_CREDIT_INS + "/" + PathConstant.GROUP + "/" + PathConstant.PAGING;
     public static CREDIT_INS_GROUP_ADD_EDIT = "/" + PathConstant.LR_VENDOR + "/" + PathConstant.VENDOR_CREDIT_INS + "/" + PathConstant.GROUP + "/" + PathConstant.ADD_EDIT;
 
-    //#endregiom
+    //#endregion
 
+
+
+  // Product
+  public static PRODUCT_MANAGEMENT = "/" + PathConstant.PRODUCT + "/" + PathConstant.PRODUCT_PAGING;
+  public static PRODUCT_VIEW = "/" + PathConstant.PRODUCT + "/" + PathConstant.PRODUCT_VIEW;
+  public static PRODUCT_ADD = "/" + PathConstant.PRODUCT + "/" + PathConstant.PRODUCT_ADD;
+  public static PRODUCT_EDIT = "/" + PathConstant.PRODUCT + "/" + PathConstant.PRODUCT_EDIT;
+
+  //Customer
+  public static CUSTOMER_MANAGEMENT = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_PAGING;
 
     public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
 }
