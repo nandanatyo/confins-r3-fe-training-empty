@@ -1,0 +1,42 @@
+<p>product-paging works!</p>
+
+<div class="card">
+  <div class="col-md-12 mt-3">
+    <h1>PRODUCT PAGING</h1>
+  </div>
+
+  <div class="col-md-12 mt-3 text-right">
+    <button type="button" class="btn btn-raised btn-primary" (click)="GoToDetail()">Add Product</button>
+  </div>
+
+  <div class="col-md-12 mt-3">
+    <table class="table table-stripped">
+      <thead>
+        <tr>
+          <th scope="col" class="centered">Product Code</th>
+          <th scope="col" class="text-left">Product Name</th>
+          <th scope="col" class="text-right">Price</th>
+          <th scope="col" class="centered">Stock</th>
+          <th scope="col" class="text-left">Parent Category</th>
+          <th class="centered">Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let product of ListProduct">
+          <td class="text-center"><a style="color: #009DA0;" (click)="GoToView(product.ProductCode)">{{ product.ProductCode }}</a></td>
+          <td class="text-left">{{ product.ProductName }}</td>
+          <td class="text-right">{{ product.Price | currency:'Rp' }}</td>
+          <td class="text-center">{{ product.Stock }}</td>
+          <td class="text-left">{{ product.ParentCategoryName }}</td>
+          <td class="text-center">
+            <button class="btn btn-raised btn-primary" (click)="EditToDetail(product.ProductCode)">Edit</button>
+            <button class="btn btn-raised btn-danger ml-2">Delete</button>
+          </td>
+        </tr>
+        <tr *ngIf="ListProduct.length == 0">
+          <td class="text-center" colspan="7">No Data</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
