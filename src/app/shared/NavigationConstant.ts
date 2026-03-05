@@ -489,6 +489,16 @@ export class NavigationConstant {
 
     //#endregiom
 
+    //product
+    public static PRODUCT_MANAGEMENT = "/" + PathConstant.PRODUCT + "/" + PathConstant.PRODUCT_PAGING   ;
+    public static PRODUCT_PAGING = "/" + PathConstant.PRODUCT + "/" + PathConstant.PRODUCT_PAGING   ;
+    public static PRODUCT_VIEW = "/" + PathConstant.PRODUCT + "/" + PathConstant.PRODUCT_VIEW   ;
+    public static PRODUCT_ADD = "/" + PathConstant.PRODUCT + "/" + PathConstant.PRODUCT_ADD   ;
+    public static PRODUCT_EDIT = "/" + PathConstant.PRODUCT + "/" + PathConstant.PRODUCT_EDIT   ;
+
+    //customer
+    public static CUSTOMER_MANAGEMENT = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_PAGING   ;
+    public static CUSTOMER_PAGING = "/" + PathConstant.CUSTOMER_PAGING + "/" + PathConstant.CUSTOMER_PAGING   ;
 
     public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
 }
