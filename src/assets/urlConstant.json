@@ -992,5 +992,11 @@
     "AddVendorFundingCoy": "/v1/Vendor/AddFundingCompany",
     "EditVendorFundingCoy": "/v1/Vendor/EditFundingCompany",
     "GetTaxScheme": "/v1/TaxCalculation/GetTaxSchemeHByTaxKindAndNationality",
-    "GetMultiLangDictionary": "/v1/MultiLang/"
+    "GetMultiLangDictionary": "/v1/MultiLang/",
+    "GetAllProducts": "/x1/Product/GetAllProductData",
+    "GetCategoryByCategoryId": "/x1/category/GetCategoryById",
+    "GetProductByCode": "/x1/product/GetProductByCode",
+    "GetAllCategories": "/x1/category/GetAllCategories",
+    "AddProduct": "/x1/product/AddProduct",
+    "EditProduct": "/x1/product/UpdProduct"
 }
