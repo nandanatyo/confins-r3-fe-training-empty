@@ -5,7 +5,7 @@ import { ActivatedRoute, Router } from '@angular/router';
 import { URLConstant } from '../../../shared/constant/URLConstant';
 import { NavigationConstant } from '../../../shared/NavigationConstant';
 import { ResCategoryObj } from '../../../shared/model/product/ResCategoryObj';
-
+//lol
 @Component({
   selector: 'app-product-edit',
   templateUrl: './product-edit.component.html',
