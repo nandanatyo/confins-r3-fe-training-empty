@@ -1359,4 +1359,7 @@ export class URLConstant {
   //Category
   public static GetAllCategories = this.env.LocalHostBE + urlConstant.GetAllCategories;
   public static GetCategoryByCategoryId = this.env.LocalHostBE + urlConstant.GetCategoryByCategoryId;
+
+  //Customer
+  public static GetAllCust = this.env.LocalHostBE + urlConstant.GetCust;
 }

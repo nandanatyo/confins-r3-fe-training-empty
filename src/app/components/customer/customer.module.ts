@@ -3,15 +3,19 @@ import { CommonModule } from '@angular/common';
 
 import { CustomerRoutingModule } from './customer-routing.module';
 import { CustomerPagingComponent } from './customer-paging/customer-paging.component';
+import { CustomerAddComponent } from './customer-add/customer-add.component';
+import { ReactiveFormsModule } from '@angular/forms';
 
 
 @NgModule({
   declarations: [
-    CustomerPagingComponent
+    CustomerPagingComponent,
+    CustomerAddComponent
   ],
   imports: [
     CommonModule,
-    CustomerRoutingModule
+    CustomerRoutingModule,
+    ReactiveFormsModule
   ]
 })
 export class CustomerModule { }
