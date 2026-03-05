@@ -1349,4 +1349,12 @@ export class URLConstant {
 
     // MULTILANG
     public static GetMultiLangDictionary = this.env.FoundationR3Url + urlConstant.GetMultiLangDictionary;
+
+    //Product
+  public static GetAllProduct = this.env.testing + urlConstant.GetAllProduct;
+  public static GetCategoryByCategoryId = this.env.testing + urlConstant.GetCategoryByCategoryId;
+  //http://localhost:5001/x1/Category/GetAllCategories
+  public static GetAllCategories = this.env.testing + urlConstant.GetAllCategories;
+  public static AddEditProduct = this.env.testing + urlConstant.AddEditProduct;
+  public static GetProductByProductCode = this.env.testing + urlConstant.GetProductByProductCode;
 }
