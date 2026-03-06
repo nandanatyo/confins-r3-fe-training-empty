@@ -491,4 +491,8 @@ export class NavigationConstant {
 
 
     public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
+    public static ROOM_PAGING = "/" + PathConstant.ROOM + "/" + PathConstant.ROOM_PAGING; 
+    public static ROOM_ADD = "/" + PathConstant.ROOM + "/" + PathConstant.ROOM_ADD; 
+    public static ROOM_EDIT = "/" + PathConstant.ROOM + "/" + PathConstant.ROOM_EDIT; 
+    public static ROOM_DETAIL = "/" + PathConstant.ROOM + "/" + PathConstant.ROOM_DETAIL; 
 }
