@@ -1,0 +1,76 @@
+<div>
+
+  <div class="col-md-12 mt-3">
+    <form class="form" (ngSubmit)="SaveRoom()" *ngIf="!IsLoading">
+
+      <!-- Room Number -->
+      <div class="form-group">
+        <label for="roomNumber">Room Number</label>
+        <input type="text" class="form-control" id="roomNumber" [(ngModel)]="RoomForm.roomNumber" 
+               name="roomNumber" placeholder="Enter room number">
+        <small class="form-text text-danger" *ngIf="FormErrors.roomNumber">{{ FormErrors.roomNumber }}</small>
+      </div>
+
+      <!-- Room Type -->
+      <div class="form-group">
+        <label for="roomType">Room Type</label>
+        <select class="form-control" id="roomType" [(ngModel)]="RoomForm.roomTypeId" 
+                name="roomTypeId" style="width: 100%;">
+          <option value="0" disabled>SELECT ONE</option>
+          <option *ngFor="let type of RoomTypes" [value]="type.RoomTypeId">
+            {{ type.RoomTypeName }} ({{ type.RoomTypeCode }})
+          </option>
+        </select>
+        <small class="form-text text-danger" *ngIf="FormErrors.roomTypeId">{{ FormErrors.roomTypeId }}</small>
+      </div>
+
+      <!-- Price Per Night -->
+      <div class="form-group">
+        <label for="price">Price Per Night</label>
+        <input type="number" class="form-control" id="price" [(ngModel)]="RoomForm.pricePerNight" 
+               name="pricePerNight" placeholder="Enter price" min="0" step="0.01">
+        <small class="form-text text-danger" *ngIf="FormErrors.pricePerNight">{{ FormErrors.pricePerNight }}</small>
+      </div>
+
+      <!-- Max Capacity -->
+      <div class="form-group">
+        <label for="capacity">Max Capacity</label>
+        <input type="number" class="form-control" id="capacity" [(ngModel)]="RoomForm.maxCapacity" 
+               name="maxCapacity" placeholder="Enter capacity" min="0" step="1">
+        <small class="form-text text-danger" *ngIf="FormErrors.maxCapacity">{{ FormErrors.maxCapacity }}</small>
+      </div>
+
+      <!-- Connected Room -->
+      <div class="form-group">
+        <label for="connectedRoom">Connecting With</label>
+        <select class="form-control" id="connectedRoom" [(ngModel)]="RoomForm.connectedRoomId" 
+                name="connectedRoomId" style="width: 100%;">
+          <option value="0">-- None --</option>
+          <option *ngFor="let room of RoomList" [value]="room.RoomId">
+            Room {{ room.RoomNumber }}
+          </option>
+        </select>
+      </div>
+
+      <!-- Buttons -->
+      <div class="text-right p-3">
+        <button type="button" class="btn btn-raised btn-danger" (click)="BackToList()">Back</button>
+        <button type="submit" class="btn btn-raised btn-primary ml-2" [disabled]="IsSaving">
+          <span *ngIf="!IsSaving">Add Room</span>
+          <span *ngIf="IsSaving">Saving...</span>
+        </button>
+      </div>
+    </form>
+
+    <!-- Loading State -->
+    <div *ngIf="IsLoading" class="text-center p-5">
+      <p>Loading room types...</p>
+    </div>
+
+    <!-- Error -->
+    <div *ngIf="ErrorMessage" class="alert alert-danger">
+      {{ ErrorMessage }}
+    </div>
+  </div>
+
+</div>

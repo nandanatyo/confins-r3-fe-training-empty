@@ -1,0 +1,147 @@
+<div class="card">
+
+  <div class="col-md-12 mt-3">
+    <h1>ROOM PAGING</h1>
+  </div>
+
+  <div class="col-md-12 mt-3 text-right">
+    <button type="button"
+            class="btn btn-raised btn-primary"
+            (click)="GoToDetail()">
+      Add Room
+    </button>
+  </div>
+
+  <div class="col-md-12 mt-3">
+
+    <table class="table table-stripped">
+
+      <thead>
+        <tr>
+          <th class="centered">Room Number</th>
+          <th class="text-left">Room Type</th>
+          <th class="text-right">Price / Night</th>
+          <th class="centered">Capacity</th>
+          <th class="centered">Status</th>
+          <th class="centered">Actions</th>
+        </tr>
+      </thead>
+
+      <tbody>
+
+        <tr *ngFor="let room of ListRoom">
+
+          <td class="text-center">
+            <a style="color:#009DA0;"
+               (click)="GoToView(room.RoomId)">
+              {{ room.RoomNumber }}
+            </a>
+          </td>
+
+          <td class="text-left">
+            {{ room.RoomType.RoomTypeName }}
+          </td>
+
+          <td class="text-right">
+            {{ room.PricePerNight | currency:'Rp' }}
+          </td>
+
+          <td class="text-center">
+            {{ room.MaxCapacity }}
+          </td>
+
+          <td class="text-center">
+            {{ room.RoomStat }}
+          </td>
+
+          <td class="text-center">
+            <button
+              class="btn btn-raised btn-primary"
+              (click)="EditToDetail(room.RoomId)">
+              Edit
+            </button>
+
+            <button
+              class="btn btn-raised btn-danger ml-2"
+              (click)="OpenDeleteConfirm(room.RoomId, room.RoomNumber)">
+              Delete
+            </button>
+          </td>
+
+        </tr>
+
+        <tr *ngIf="ListRoom.length == 0">
+          <td class="text-center" colspan="6">
+            No Data
+          </td>
+        </tr>
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+</div>
+
+<div class="modal fade" id="deleteConfirmModal" [class.show]="showDeleteConfirm" [style.display]="showDeleteConfirm ? 'block' : 'none'" role="dialog">
+  <div class="modal-dialog modal-dialog-centered" role="document" style="max-width: 360px;">
+    <div class="modal-content" style="border-radius: 12px; border: none; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);">
+      <div class="modal-header" style="border-bottom: none; padding: 24px 24px 16px 24px; border-radius: 12px 12px 0 0;">
+        <h5 class="modal-title" style="font-weight: 600; font-size: 16px;">Delete Room</h5>
+        <button type="button" class="close" (click)="CloseDeleteConfirm()" style="opacity: 0.5;">
+          <span>&times;</span>
+        </button>
+      </div>
+      <div class="modal-body" style="padding: 16px 24px; text-align: center;">
+        <div style="margin-bottom: 16px;">
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none" style="margin: 0 auto; display: block;">
+            <circle cx="24" cy="24" r="22" fill="#FFE5E5" stroke="#FF6B6B" stroke-width="2"/>
+            <path d="M24 16V28M20 24H28" stroke="#FF6B6B" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <p style="margin: 0; font-size: 14px; color: #333; line-height: 1.5;">
+          Are you sure you want to delete<br><strong style="font-weight: 600; color: #000;">{{ deleteConfirmData?.roomNumber }}</strong>?
+        </p>
+      </div>
+      <div class="modal-footer" style="border-top: 1px solid #f0f0f0; padding: 16px 24px; gap: 8px; display: flex; justify-content: flex-end;">
+        <button type="button" class="btn" (click)="CloseDeleteConfirm()" [disabled]="IsDeleting" 
+          style="padding: 8px 16px; border-radius: 6px; border: 1px solid #ddd; background: white; color: #333; font-size: 14px; font-weight: 500; cursor: pointer; transition: all 0.3s;">
+          Cancel
+        </button>
+        <button type="button" class="btn btn-danger" (click)="ConfirmDelete()" [disabled]="IsDeleting"
+          style="padding: 8px 16px; border-radius: 6px; border: none; background: #FF6B6B; color: white; font-size: 14px; font-weight: 500; cursor: pointer; transition: all 0.3s;">
+          <span *ngIf="!IsDeleting">Delete</span>
+          <span *ngIf="IsDeleting">
+            <span style="display: inline-block; width: 12px; height: 12px; border: 2px solid white; border-top: 2px solid #FF6B6B; border-radius: 50%; animation: spin 0.8s linear infinite; margin-right: 6px; vertical-align: middle;"></span>
+            Deleting...
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal backdrop -->
+<div class="modal-backdrop fade" [class.show]="showDeleteConfirm" [style.display]="showDeleteConfirm ? 'block' : 'none'" *ngIf="showDeleteConfirm" style="background-color: rgba(0, 0, 0, 0.5);"></div>
+
+<style>
+  @keyframes spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  .modal-content button:not(:disabled) {
+    transition: all 0.3s ease !important;
+  }
+
+  .modal-content button:not(:disabled):hover {
+    transform: translateY(-2px);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  }
+
+  .btn-danger:not(:disabled):hover {
+    background-color: #ff5252 !important;
+  }
+</style>

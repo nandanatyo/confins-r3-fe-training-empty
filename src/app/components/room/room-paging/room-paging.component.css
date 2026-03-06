@@ -1,0 +1,27 @@
+.card {
+  padding: 20px;
+}
+
+.centered {
+  text-align: center;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.text-left {
+  text-align: left;
+}
+
+table {
+  width: 100%;
+}
+
+thead {
+  background-color: #f5f5f5;
+}
+
+button {
+  min-width: 70px;
+}
