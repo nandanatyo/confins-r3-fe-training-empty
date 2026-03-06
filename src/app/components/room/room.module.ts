@@ -6,13 +6,15 @@ import { RoomPagingComponent } from './room-paging/room-paging.component';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { RoomViewComponent } from './room-view/room-view.component';
 import { RoomAddComponent } from './room-add/room-add.component';
+import { RoomEditComponent } from './room-edit/room-edit.component';
 
 
 @NgModule({
   declarations: [
     RoomPagingComponent,
     RoomViewComponent,
-    RoomAddComponent
+    RoomAddComponent,
+    RoomEditComponent
   ],
   imports: [
     CommonModule,

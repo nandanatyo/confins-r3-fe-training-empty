@@ -999,6 +999,6 @@
     "GetRoomById": "/x1/Room/GetRoomById",
     "GetRoomTypeById": "/x1/Room/GetRoomTypeById",
     "AddRoom": "/x1/Room/AddRoom",
-    "UpdRoom": "/x1/Room/UpdRoom",
+    "EditRoom": "/x1/Room/UpdRoom",
     "DelRoom": "/x1/Room/DelRoom"
 }
