@@ -33,7 +33,10 @@ export const Full_ROUTES: Routes = [
     path: PathConstant.LR_INTEGRATION,
     loadChildren: () => import('app/integration/integration.module').then(m => m.IntegrationModule)
   },
-  
+  {
+    path: PathConstant.ROOM,
+    loadChildren: () => import('app/components/room/room.module').then(m => m.RoomModule)
+  }
 
   // dynamic import remote module
 

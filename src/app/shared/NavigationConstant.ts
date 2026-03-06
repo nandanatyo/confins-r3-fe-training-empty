@@ -485,7 +485,14 @@ export class NavigationConstant {
     public static CREDIT_INS_BRANCH_PAGING = "/" + PathConstant.LR_VENDOR + "/" + PathConstant.VENDOR_CREDIT_INS + "/" + PathConstant.VENDOR_BRANCH + "/" + PathConstant.PAGING;
     public static CREDIT_INS_BRANCH_ADD_EDIT = "/" + PathConstant.LR_VENDOR + "/" + PathConstant.VENDOR_CREDIT_INS + "/" + PathConstant.VENDOR_BRANCH + "/" + PathConstant.ADD_EDIT;
     public static CREDIT_INS_GROUP_PAGING = "/" + PathConstant.LR_VENDOR + "/" + PathConstant.VENDOR_CREDIT_INS + "/" + PathConstant.GROUP + "/" + PathConstant.PAGING;
-    public static CREDIT_INS_GROUP_ADD_EDIT = "/" + PathConstant.LR_VENDOR + "/" + PathConstant.VENDOR_CREDIT_INS + "/" + PathConstant.GROUP + "/" + PathConstant.ADD_EDIT;
+  public static CREDIT_INS_GROUP_ADD_EDIT = "/" + PathConstant.LR_VENDOR + "/" + PathConstant.VENDOR_CREDIT_INS + "/" + PathConstant.GROUP + "/" + PathConstant.ADD_EDIT;
+
+  // room
+  public static ROOM_PAGING = "/" + PathConstant.ROOM + "/" + PathConstant.ROOM_PAGING;
+  public static ROOM_MANAGEMENT = "/" + PathConstant.ROOM + "/" + PathConstant.ROOM_PAGING;
+  public static ROOM_ADD = "/" + PathConstant.ROOM + "/" + PathConstant.ROOM_ADD;
+  public static ROOM_EDIT = "/" + PathConstant.ROOM + "/" + PathConstant.ROOM_EDIT;
+  public static ROOM_VIEW = "/" + PathConstant.ROOM + "/" + PathConstant.ROOM_VIEW;
 
     //#endregiom
 
