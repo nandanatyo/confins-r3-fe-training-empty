@@ -992,5 +992,11 @@
     "AddVendorFundingCoy": "/v1/Vendor/AddFundingCompany",
     "EditVendorFundingCoy": "/v1/Vendor/EditFundingCompany",
     "GetTaxScheme": "/v1/TaxCalculation/GetTaxSchemeHByTaxKindAndNationality",
-    "GetMultiLangDictionary": "/v1/MultiLang/"
+    "GetMultiLangDictionary": "/v1/MultiLang/",
+    "GetAllRooms" : "/v1/Room/GetAllRooms",
+    "AddRooms" : "/v1/Room/AddRoom",
+    "EditRooms" : "/v1/Room/UpdateRoom",
+    "GetRoomByRoomNumber" : "/v1/Room/GetRoomByRoomNumber",
+    "GetRoomById" : "/v1/Room/GetRoomById",
+    "GetAllRoomTypes" : "/v1/Room/GetAllRoomTypes"
 }

@@ -1,0 +1,74 @@
+<div class="card">
+  <div class="col-md-12 mt-3">
+    <h1>Room List</h1>
+  </div>
+
+  <div class="col-md-12 mt-3 text-right">
+    <button
+      type="button"
+      class="btn btn-raised btn-primary"
+      (click)="GoToDetail()"
+    >
+      Add Room
+    </button>
+  </div>
+
+  <div class="col-md-12 mt-3">
+    <table class="table table-striped">
+      <thead>
+        <tr>
+          <th class="text-center">Room Number</th>
+          <th class="text-center">Room Type</th>
+          <th class="text-center">Price Per Night</th>
+          <th class="text-center">Max Capacity</th>
+          <th class="text-center">Status</th>
+          <th class="text-center">Actions</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let room of ListRoom">
+          <td class="text-center">
+            <a
+              style="color: #009da0; cursor: pointer"
+              (click)="GoToView(room.RoomId)"
+            >
+              {{ room.RoomNumber }}
+            </a>
+          </td>
+
+          <td class="text-center">
+            {{ room.RoomTypeName }}
+          </td>
+
+          <td class="text-center">
+            {{ room.PricePerNight | currency: "Rp" }}
+          </td>
+
+          <td class="text-center">
+            {{ room.MaxCapacity }}
+          </td>
+
+          <td class="text-center">
+            {{ room.RoomStat }}
+          </td>
+
+          <td class="text-center">
+            <button
+              class="btn btn-raised btn-primary"
+              (click)="EditToDetail(room.RoomId)"
+            >
+              Edit
+            </button>
+
+            <button class="btn btn-raised btn-danger ml-2">Delete</button>
+          </td>
+        </tr>
+
+        <tr *ngIf="ListRoom.length == 0">
+          <td class="text-center" colspan="6">No Data</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

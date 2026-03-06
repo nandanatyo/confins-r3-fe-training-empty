@@ -1,0 +1,78 @@
+<div class="col-md-12 mt-3">
+  <h1>Room Edit</h1>
+</div>
+
+<div>
+  <div class="col-md-12 mt-3">
+    <form
+      class="form"
+      (ngSubmit)="EditRoom()"
+      [formGroup]="FormRoom"
+      #enjiform="ngForm"
+    >
+      <div class="form-group">
+        <label>Room Number</label>
+        <input
+          type="text"
+          class="form-control"
+          formControlName="roomNumber"
+          placeholder="Enter Room Number"
+        />
+      </div>
+
+      <div class="form-group">
+        <label>Price</label>
+        <input
+          type="number"
+          class="form-control"
+          formControlName="pricePerNight"
+        />
+      </div>
+
+      <div class="form-group">
+        <label>Max Capacity</label>
+        <input
+          type="number"
+          class="form-control"
+          formControlName="maxCapacity"
+        />
+      </div>
+      <div class="form-group">
+        <label>Room Type</label>
+        <select class="form-control" formControlName="roomTypeId">
+          <option [ngValue]="null">SELECT ROOM TYPE</option>
+          <option
+            *ngFor="let type of ListRoomTypes"
+            [ngValue]="type.RoomTypeId"
+          >
+            {{ type.RoomTypeName }}
+          </option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Connected With</label>
+        <select class="form-control" formControlName="connectedRoomId">
+          <option [ngValue]="null">NONE</option>
+          <option *ngFor="let room of ListRooms" [ngValue]="room.RoomId">
+            {{ room.RoomNumber }}
+          </option>
+        </select>
+      </div>
+
+      <div class="text-right p-3">
+        <button
+          type="button"
+          class="btn btn-raised btn-danger"
+          (click)="BackToPaging()"
+        >
+          Back
+        </button>
+
+        <button type="submit" class="btn btn-raised btn-primary ml-2">
+          Submit
+        </button>
+      </div>
+    </form>
+  </div>
+</div>
