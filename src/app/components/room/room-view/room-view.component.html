@@ -1,1 +1,65 @@
-<p>room-view works!</p>
+<div class="container py-4">
+    <div class="d-flex align-items-center justify-content-between mb-4">
+        <div>
+            <h2 class="fw-bold text-secondary mb-0">
+                <i class="bi bi-door-open-fill me-2"></i>ROOM DETAILS
+            </h2>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-0">
+                    <li class="breadcrumb-item"><a href="#" (click)="BackToPaging()">Room List</a></li>
+                    <li class="breadcrumb-item active">View Room</li>
+                </ol>
+            </nav>
+        </div>
+        <button type="button" class="btn btn-outline-secondary shadow-sm" (click)="BackToPaging()">
+            <i class="bi bi-arrow-left me-1"></i> Kembali
+        </button>
+    </div>
+
+    <div class="row">
+        <div class="col-lg-8 mx-auto">
+            <div class="card border-0 shadow-sm">
+                <div class="card-header bg-white py-3">
+                    <h5 class="card-title mb-0 text-primary">Informasi Kamar</h5>
+                </div>
+                <div class="card-body p-0">
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item d-flex justify-content-between align-items-center py-3">
+                            <span class="text-muted"><i class="bi bi-hash me-2"></i>Room Number</span>
+                            <span class="fw-bold fs-5 text-dark">{{ RoomNumber }}</span>
+                        </li>
+                        
+                        <li class="list-group-item d-flex justify-content-between align-items-center py-3">
+                            <span class="text-muted"><i class="bi bi-tag me-2"></i>Room Type</span>
+                            <span class="badge bg-info text-dark fw-semibold px-3 py-2">{{ RoomTypeName }}</span>
+                        </li>
+
+                        <li class="list-group-item d-flex justify-content-between align-items-center py-3">
+                            <span class="text-muted"><i class="bi bi-cash-stack me-2"></i>Price per Night</span>
+                            <span class="fw-bold text-success fs-5">
+                                {{ PricePerNight | currency:'IDR':'symbol':'1.0-0' }}
+                            </span>
+                        </li>
+
+                        <li class="list-group-item d-flex justify-content-between align-items-center py-3">
+                            <span class="text-muted"><i class="bi bi-people me-2"></i>Max Capacity</span>
+                            <span class="fw-semibold">{{ MaxCapacity }} Persons</span>
+                        </li>
+
+                        <li class="list-group-item d-flex justify-content-between align-items-center py-3">
+                            <span class="text-muted"><i class="bi bi-link-45deg me-2"></i>Connecting Room</span>
+                            <span class="text-dark">
+                                {{ ConnectedRoomNumber ? ConnectedRoomNumber : '-' }}
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="card-footer bg-light text-end py-3">
+                    <button type="button" class="btn btn-raised btn-danger px-4 shadow-sm" (click)="BackToPaging()">
+                        Close
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

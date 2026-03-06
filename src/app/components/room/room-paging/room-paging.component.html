@@ -1,40 +1,81 @@
-<div class="card">
-<div class="col-md-12 mt-3">
-<h1>ROOM PAGING</h1>
-</div>
- 
-    <div class="col-md-12 mt-3 text-right">
-<button type="button" class="btn btn-raised btn-primary" (click)="GoToDetail()">Add Room</button>
-</div>
- 
-    <div class="col-md-12 mt-3">
-<table class="table table-stripped">
-<thead>
-<tr>
-<th scope="col" class="centered">Room Number</th>
-<th scope="col" class="text-left">Room Type</th>
-<th scope="col" class="text-right">Price Per Night</th>
-<th scope="col" class="centered">Max Capacity</th>
-<th scope="col" class="text-left">Status</th>
-<th class="centered">Actions</th>
-</tr>
-</thead>
-<tbody>
-<tr *ngFor="let Room of ListRoom">
-<td class="text-center"><a style="color: #009DA0;" (click)="GoToView(Room.RoomNumber)">{{ Room.RoomNumber }}</a></td>
-<td class="text-left">{{ Room.RoomTypeName }}</td>
-<td class="text-right">{{ Room.PricePerNight | currency:'Rp' }}</td>
-<td class="text-center">{{ Room.MaxCapacity }}</td>
-<td class="text-left">{{ Room.RoomStat }}</td>
-<td class="text-center">
-<button class="btn btn-raised btn-primary" (click)="EditToDetail(Room.RoomNumber)">Edit</button>
-<button class="btn btn-raised btn-danger ml-2">Delete</button>
-</td>
-</tr>
-<tr *ngIf="ListRoom.length == 0">
-<td class="text-center" colspan="7">No Data</td>
-</tr>
-</tbody>
-</table>
-</div>
+<div class="card border-0 shadow-sm rounded-3">
+    <div class="card-header bg-white py-3 d-flex justify-content-between align-items-center">
+        <h5 class="mb-0 fw-bold text-secondary">
+            <i class="bi bi-list-ul me-2"></i>ROOM LIST
+        </h5>
+        <button type="button" class="btn btn-raised btn-primary btn-sm px-3 shadow-sm" (click)="GoToDetail()">
+            <i class="bi bi-plus-lg me-1"></i> Add Room
+        </button>
+    </div>
+
+    <div class="card-body p-0">
+        <div class="table-responsive">
+            <table class="table table-hover align-middle mb-0">
+                <thead class="bg-light text-muted small text-uppercase">
+                    <tr>
+                        <th class="text-center py-3" style="width: 15%">Room Number</th>
+                        <th class="py-3">Room Type</th>
+                        <th class="text-end py-3">Price / Night</th>
+                        <th class="text-center py-3">Capacity</th>
+                        <th class="py-3">Status</th>
+                        <th class="text-center py-3">Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr *ngFor="let Room of ListRoom">
+                        <td class="text-center">
+                            <a href="javascript:void(0)" class="text-decoration-none fw-bold" style="color:#009DA0"
+                                (click)="GoToView(Room.RoomNumber)">
+                                #{{ Room.RoomNumber }}
+                            </a>
+                        </td>
+
+                        <td>
+                            <span class="fw-semibold text-dark">{{ Room.RoomTypeName }}</span>
+                        </td>
+
+                        <td class="text-end fw-bold text-dark">
+                            {{ Room.PricePerNight | currency:'IDR':'symbol':'1.0-0' }}
+                        </td>
+
+                        <td class="text-center">
+                            <span class="badge rounded-pill bg-light text-dark border">
+                                <i class="bi bi-people-fill me-1 text-muted"></i>{{ Room.MaxCapacity }}
+                            </span>
+                        </td>
+
+                        <td>
+                            <span class="badge px-3 py-2 rounded-pill" [ngClass]="{
+            'bg-success-subtle text-success': Room.RoomStat === 'AV',
+            'bg-danger-subtle text-danger': Room.RoomStat === 'NA'
+        }">
+
+                                {{ Room.RoomStat === 'AV' ? 'Available' : 'Not Available' }}
+
+                            </span>
+                        </td>
+                        <td class="text-center">
+                            <div class="btn-group" role="group">
+                                <button class="btn btn-outline-primary btn-sm" title="Edit"
+                                    (click)="EditToDetail(Room.RoomNumber)">
+                                    <i class="bi bi-pencil-square"></i>
+                                </button>
+                                <button class="btn btn-outline-danger btn-sm" title="Delete">
+                                    <i class="bi bi-trash"></i>
+                                </button>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr *ngIf="ListRoom.length == 0">
+                        <td class="text-center py-5 text-muted" colspan="6">
+                            <i class="bi bi-inbox fs-2 d-block mb-2"></i>
+                            No rooms found in the database.
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
 </div>
