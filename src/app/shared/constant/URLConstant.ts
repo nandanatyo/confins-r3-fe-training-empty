@@ -1357,4 +1357,5 @@ export class URLConstant {
   public static AddAndEditRoom = this.env.LocalHostBE + urlConstant.AddEditRoom;
   public static GetRoomByNumber = this.env.LocalHostBE + urlConstant.GetRoomTypeByRoomNumber;
   public static GetAllRoomTypes = this.env.LocalHostBE + urlConstant.GetAllRoomTypes;
+  public static DeleteRoom = this.env.LocalHostBE + urlConstant.DeleteRoom;
 }

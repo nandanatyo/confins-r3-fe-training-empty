@@ -996,5 +996,7 @@
   "AddEditRoom": "/v1/Room/AddEditRoom",
   "GetAllRooms": "/v1/Room/GetAllRooms",
   "GetRoomTypeByRoomNumber": "/v1/Room/GetRoomTypeByRoomNumber",
-  "GetAllRoomTypes": "/x1/RoomType/GetAllRoomTypes"
+  //"GetRoomByRoomNumber":  ""
+  "GetAllRoomTypes": "/x1/RoomType/GetAllRoomTypes",
+  "DeleteRoom":  "/v1/Room/DeleteRoom"
 }

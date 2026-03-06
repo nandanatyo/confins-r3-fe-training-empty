@@ -34,4 +34,33 @@ export class RoomPagingComponent implements OnInit {
   GoToView(ev: string) {
     this.router.navigate([NavigationConstant.ROOM_VIEW], { queryParams: { Code: ev } });
   }
+
+  DeleteRoom(roomNumber: string) {
+
+    if (!confirm("Are you sure you want to delete this room?")) {
+
+      return;
+
+    }
+
+    this.http.post(URLConstant.DeleteRoom, { name: roomNumber }).subscribe(
+
+      (response: any) => {
+
+        this.ListRoom = this.ListRoom.filter(x => x.RoomNumber !== roomNumber);
+
+      },
+
+      error => {
+
+        console.error(error);
+
+        alert("Failed to delete room");
+
+      }
+
+    );
+
+  }
+
 }

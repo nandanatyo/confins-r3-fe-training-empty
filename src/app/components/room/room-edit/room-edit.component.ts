@@ -52,10 +52,10 @@ export class RoomEditComponent implements OnInit {
           RoomId: response.RoomId,
           RoomNumber: response.RoomNumber,
           RoomStat: response.RoomStat,
-          RoomTypeId: response.RoomTypeId,
           PricePerNight: response.PricePerNight,
           MaxCapacity: response.MaxCapacity,
-          ConnectedRoomId: response.ConnectedRoomId
+          RoomTypeId: response.RoomTypeName,
+          ConnectedRoomId: response.ConnectedRoomName
         });
       });
   }
