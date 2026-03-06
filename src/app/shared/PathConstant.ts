@@ -821,8 +821,18 @@ export class PathConstant {
     //#region Notary
     public static NOTARY_COMPANY = "NotaryCompany";
     public static NOTARY_PERSONAL = "NotaryPersonal";
-
+    
     // staff claim
     public static STAFF_CLAIM = "staff-claim";
-    public static STAFF_CLAIM_VIEW = PathConstant.STAFF_CLAIM + "/" + PathConstant.VIEW;
+  public static STAFF_CLAIM_VIEW = PathConstant.STAFF_CLAIM + "/" + PathConstant.VIEW;
+
+
+  // Room
+  public static ROOM = "room";
+  public static ROOM_MANAGEMENT = "room-paging";
+  public static ROOM_VIEW = "room-view";
+  public static ROOM_ADD = "room-add";
+  public static ROOM_EDIT = "room-edit";
+
+
 }

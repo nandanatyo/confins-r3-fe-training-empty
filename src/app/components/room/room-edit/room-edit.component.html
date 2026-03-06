@@ -1,0 +1,49 @@
+<div>
+
+
+  <div class="col-md-12 mt-3">
+    <form class="form" (ngSubmit)="EditRoom()" [formGroup]="FormRoom">
+      <div class="form-group">
+        <label for="roomNumber">Room Number</label>
+        <input type="text" class="form-control" id="roomNumber" formControlName="RoomNumber" placeholder="Enter Room Number">
+      </div>
+
+      <div class="form-group">
+        <label for="pricePerNight">Price Per Night</label>
+        <input type="number" class="form-control" id="pricePerNight" formControlName="PricePerNight" placeholder="Enter Price Per Night">
+      </div>
+
+      <div class="form-group">
+        <label for="maxCapacity">Max Capacity</label>
+        <input type="number" class="form-control" id="maxCapacity" formControlName="MaxCapacity" placeholder="Enter Max Capacity">
+      </div>
+
+      <div class="form-group">
+        <label for="roomStat">Room Status</label>
+        <input type="text" class="form-control" id="roomStatus" formControlName="RoomStat" placeholder="Enter Room Status">
+      </div>
+
+      <div class="form-group">
+        <label for="roomNumber">Room Type</label>
+        <select class="form-control" id="roomtypename" style="width: 100%;" formControlName="RoomTypeName">
+          <option value="">SELECT ONE</option>
+          <option *ngFor="let roomtype of ListRoomTypes" value="{{roomtype.RoomTypeId}}">{{ roomtype.RoomTypeName }}</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="roomNumber">Connected Room</label>
+        <select class="form-control" id="roomtypename" style="width: 100%;" formControlName="ConnectedRoomNumber">
+          <option value="">SELECT ONE</option>
+          <option *ngFor="let room of ListRoom" value="{{room.RoomId}}">{{ room.RoomNumber }}</option>
+        </select>
+      </div>
+
+      <div class="text-right p-3">
+        <button type="button" class="btn btn-raised btn-danger" (click)="BackToPaging()">Back</button>
+        <button type="submit" class="btn btn-raised btn-primary ml-2">Submit</button>
+      </div>
+    </form>
+  </div>
+</div>
+
