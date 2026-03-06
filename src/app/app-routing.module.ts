@@ -9,6 +9,7 @@ import { CONTENT_ROUTES } from "app/shared/routes/content-layout.routes";
 
 import { AuthGuard } from 'app/shared/auth/auth-guard.service';
 import { NotFoundComponent } from './not-found-page/not-found.component';
+import { NavigationConstant } from './shared/NavigationConstant';
 
 const appRoutes: Routes = [
   
