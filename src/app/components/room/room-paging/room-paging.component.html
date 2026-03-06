@@ -1,1 +1,42 @@
 <p>room-paging works!</p>
+
+<div class="card">
+  <div class="col-md-12 mt-3">
+    <h1>PRODUCT PAGING</h1>
+  </div>
+
+  <div class="col-md-12 mt-3 text-right">
+    <button type="button" class="btn btn-raised btn-primary" (click)="GoToAdd()">Add Room</button>
+  </div>
+
+  <div class="col-md-12 mt-3">
+    <table class="table table-stripped">
+      <thead>
+        <tr>
+          <th scope="col" class="centered">Room Number</th>
+          <th scope="col" class="text-left">Room Type</th>
+          <th scope="col" class="text-right">Price per Night</th>
+          <th scope="col" class="centered">Max Capacity</th>
+          <th scope="col" class="text-left">Status</th>
+          <th class="centered">Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let room of ListRoom">
+          <td class="text-center"><a style="color: #009DA0;" (click)="GoToView(room.RoomNumber)">{{ room.RoomNumber }}</a></td>
+          <td class="text-left">{{ room.RoomTypeName }}</td>
+          <td class="text-right">{{ room.PricePerNight | currency:'Rp' }}</td>
+          <td class="text-center">{{ room.MaxCapacity }}</td>
+          <td class="text-left">{{ room.RoomStat }}</td>
+          <td class="text-center">
+            <button class="btn btn-raised btn-primary" (click)="EditToDetail(room.RoomNumber)">Edit</button>
+            <button class="btn btn-raised btn-danger ml-2">Delete</button>
+          </td>
+        </tr>
+        <tr *ngIf="ListRoom.length == 0">
+          <td class="text-center" colspan="7">No Data</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
