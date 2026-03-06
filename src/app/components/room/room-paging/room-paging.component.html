@@ -30,7 +30,7 @@
           <td class="text-left">{{ room.RoomStat }}</td>
           <td class="text-center">
             <button class="btn btn-raised btn-primary" (click)="EditToDetail(room.RoomNumber)">Edit</button>
-            <button class="btn btn-raised btn-danger ml-2">Delete</button>
+            <button class="btn btn-raised btn-danger ml-2" (click)="DeleteRoom(room.RoomNumber)">Delete</button>
           </td>
         </tr>
         <tr *ngIf="ListRoom.length == 0">

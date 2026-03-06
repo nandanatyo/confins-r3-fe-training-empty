@@ -40,4 +40,18 @@ export class RoomPagingComponent implements OnInit {
     );
   }
 
+  DeleteRoom(ev: string){
+    this.http.post(URLConstant.DeleteRoom, { Code: ev }).subscribe(
+      (response: any) => {
+        this.ListRoom = response.RoomList;
+      })
+    this.refreshData();
+  }
+
+  refreshData(): void{
+    this.http.post(URLConstant.GetAllRoom, {}).subscribe(
+      (response: any) => {
+        this.ListRoom = response.RoomList;
+      })
+  }
 }

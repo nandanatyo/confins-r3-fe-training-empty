@@ -995,8 +995,11 @@
     "GetMultiLangDictionary": "/v1/MultiLang/",
     "GetAllRoom": "x1/Room/GetAllRoom",
     "GetRoomById": "x1/Room/GetRoomById",
+    "GetRoomByCode": "x1/Room/GetRoomByCode",
     "AddRoom": "x1/Room/AddRoom",
     "EditRoom": "x1/Room/EditRoom",
-    "GetAllRoomType": "x1/Room/GetAllRoomType",
-    "GetRoomTypeById": "x1/Room/GetRoomTypeById"
+    "DeleteRoom": "x1/Room/DeleteRoom",
+    "GetAllRoomType": "x1/RoomType/GetAllRoomType",
+    "GetRoomTypeById": "x1/RoomType/GetRoomTypeById",
+    "GetFreeConnectedRoom": "x1/Room/GetFreeConnectedRoom"
 }

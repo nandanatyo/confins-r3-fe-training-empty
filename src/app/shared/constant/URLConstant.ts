@@ -1353,8 +1353,11 @@ export class URLConstant {
     //Room
     public static GetAllRoom = this.env.LocalHostBE + urlConstant.GetAllRoom;
     public static GetRoomById = this.env.LocalHostBE + urlConstant.GetRoomById;
+    public static GetRoomByCode = this.env.LocalHostBE + urlConstant.GetRoomByCode;
     public static AddRoom = this.env.LocalHostBE + urlConstant.AddRoom;
     public static EditRoom = this.env.LocalHostBE + urlConstant.EditRoom;
+    public static DeleteRoom = this.env.LocalHostBE + urlConstant.DeleteRoom;
+    public static GetFreeConnectedRoom = this.env.LocalHostBE + urlConstant.GetFreeConnectedRoom;
 
     //Room Type
     public static GetAllRoomType = this.env.LocalHostBE + urlConstant.GetAllRoomType;
