@@ -3,28 +3,7 @@ import { HttpClient } from '@angular/common/http';
 import { Router } from '@angular/router';
 import { URLConstant } from 'app/shared/constant/URLConstant';
 import { NavigationConstant } from 'app/shared/NavigationConstant';
-
-interface RoomType {
-  RoomTypeId: number;
-  RoomTypeCode: string;
-  RoomTypeName: string;
-  IsActive: string;
-}
-
-interface RoomOption {
-  RoomId: number;
-  RoomNumber: string;
-}
-
-interface AddRoomRequest {
-  roomId: number;
-  roomNumber: string;
-  roomStat: string;
-  roomTypeId: number;
-  pricePerNight: number;
-  maxCapacity: number;
-  connectedRoomId: number;
-}
+import { ResRoomObj, RoomType } from 'app/shared/model/room/ResRoomObj';
 
 @Component({
   selector: 'app-room-add',
@@ -42,7 +21,8 @@ export class RoomAddComponent implements OnInit {
   };
 
   RoomTypes: RoomType[] = [];
-  RoomList: RoomOption[] = [];
+  RoomList: ResRoomObj[] = [];
+
   IsLoading: boolean = false;
   IsSaving: boolean = false;
   ErrorMessage: string = '';
@@ -66,9 +46,12 @@ export class RoomAddComponent implements OnInit {
 
   LoadRoomTypes(): void {
     this.IsLoading = true;
+
     this.http.post(URLConstant.GetAllRoomType, {}).subscribe(
       (response: any) => {
+
         this.RoomTypes = response.RoomTypeList || [];
+
         this.IsLoading = false;
       },
       (error) => {
@@ -79,9 +62,12 @@ export class RoomAddComponent implements OnInit {
   }
 
   LoadRoomList(): void {
+
     this.http.post(URLConstant.GetAllListRoom, {}).subscribe(
       (response: any) => {
+
         this.RoomList = response.RoomList || [];
+
       },
       (error) => {
         console.error('Error loading room list:', error);
@@ -90,6 +76,7 @@ export class RoomAddComponent implements OnInit {
   }
 
   ValidateForm(): boolean {
+
     this.FormErrors = {
       roomNumber: '',
       roomTypeId: '',
@@ -123,6 +110,7 @@ export class RoomAddComponent implements OnInit {
   }
 
   SaveRoom(): void {
+
     if (!this.ValidateForm()) {
       this.ErrorMessage = 'Please fill all mandatory fields correctly';
       return;
@@ -131,7 +119,7 @@ export class RoomAddComponent implements OnInit {
     this.IsSaving = true;
     this.ErrorMessage = '';
 
-    const request: AddRoomRequest = {
+    const request = {
       roomId: 0,
       roomNumber: this.RoomForm.roomNumber,
       roomStat: 'AV',
@@ -143,20 +131,27 @@ export class RoomAddComponent implements OnInit {
 
     this.http.post(URLConstant.AddRoom, request).subscribe(
       (response: any) => {
+
         console.log('Room added successfully:', response);
+
         this.IsSaving = false;
+
         this.BackToList();
       },
       (error) => {
+
         console.error('Error adding room:', error);
+
         this.IsSaving = false;
-        this.ErrorMessage = error.error?.message || 'Failed to add room. Please try again.';
+
+        this.ErrorMessage =
+          error.error?.message || 'Failed to add room. Please try again.';
       }
     );
   }
 
   BackToList(): void {
-    this.router.navigate([NavigationConstant.ROOM_PAGING], {});
+    this.router.navigate([NavigationConstant.ROOM_PAGING]);
   }
 
 }

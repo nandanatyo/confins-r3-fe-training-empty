@@ -3,28 +3,7 @@ import { HttpClient } from '@angular/common/http';
 import { Router, ActivatedRoute } from '@angular/router';
 import { URLConstant } from 'app/shared/constant/URLConstant';
 import { NavigationConstant } from 'app/shared/NavigationConstant';
-
-interface RoomType {
-  RoomTypeId: number;
-  RoomTypeCode: string;
-  RoomTypeName: string;
-  IsActive: string;
-}
-
-interface RoomOption {
-  RoomId: number;
-  RoomNumber: string;
-}
-
-interface EditRoomRequest {
-  roomId: number;
-  roomNumber: string;
-  roomStat: string;
-  roomTypeId: number;
-  pricePerNight: number;
-  maxCapacity: number;
-  connectedRoomId: number;
-}
+import { ResRoomObj, RoomType } from 'app/shared/model/room/ResRoomObj';
 
 @Component({
   selector: 'app-room-edit',
@@ -44,7 +23,8 @@ export class RoomEditComponent implements OnInit {
   };
 
   RoomTypes: RoomType[] = [];
-  RoomList: RoomOption[] = [];
+  RoomList: ResRoomObj[] = [];
+
   IsLoading: boolean = false;
   IsSaving: boolean = false;
   ErrorMessage: string = '';
@@ -63,45 +43,78 @@ export class RoomEditComponent implements OnInit {
   ) { }
 
   ngOnInit(): void {
+
     this.activatedRoute.queryParams.subscribe(params => {
+
       if (params['Id']) {
+
         this.RoomForm.roomId = params['Id'];
+
         this.LoadRoomTypes();
         this.LoadRoomList();
         this.LoadRoomDetail();
+
       }
+
     });
+
   }
 
   LoadRoomTypes(): void {
+
     this.IsLoading = true;
+
     this.http.post(URLConstant.GetAllRoomType, {}).subscribe(
+
       (response: any) => {
+
         this.RoomTypes = response.RoomTypeList || [];
+
         this.IsLoading = false;
+
       },
+
       (error) => {
+
         console.error('Error loading room types:', error);
+
         this.IsLoading = false;
+
       }
+
     );
+
   }
 
   LoadRoomList(): void {
+
     this.http.post(URLConstant.GetAllListRoom, {}).subscribe(
+
       (response: any) => {
-        this.RoomList = (response.RoomList || []).filter((room: any) => room.RoomId !== this.RoomForm.roomId);
+
+        this.RoomList = (response.RoomList || [])
+          .filter((room: ResRoomObj) => room.RoomId !== this.RoomForm.roomId);
+
       },
+
       (error) => {
+
         console.error('Error loading room list:', error);
+
       }
+
     );
+
   }
 
   LoadRoomDetail(): void {
+
     this.http.post(URLConstant.GetRoomByRoomId, { id: this.RoomForm.roomId }).subscribe(
+
       (response: any) => {
+
         this.RoomForm = {
+
           roomId: response.RoomId,
           roomNumber: response.RoomNumber,
           roomStat: response.RoomStat,
@@ -109,18 +122,29 @@ export class RoomEditComponent implements OnInit {
           pricePerNight: response.PricePerNight,
           maxCapacity: response.MaxCapacity,
           connectedRoomId: response.ConnectedRoomId || 0
+
         };
+
         this.IsLoading = false;
+
       },
+
       (error) => {
+
         console.error('Error loading room detail:', error);
+
         this.IsLoading = false;
+
         this.ErrorMessage = 'Failed to load room details';
+
       }
+
     );
+
   }
 
   ValidateForm(): boolean {
+
     this.FormErrors = {
       roomNumber: '',
       roomTypeId: '',
@@ -131,38 +155,52 @@ export class RoomEditComponent implements OnInit {
     let isValid = true;
 
     if (!this.RoomForm.roomNumber || this.RoomForm.roomNumber.trim() === '') {
+
       this.FormErrors.roomNumber = 'Room number is required';
       isValid = false;
+
     }
 
     if (!this.RoomForm.roomTypeId || this.RoomForm.roomTypeId === 0) {
+
       this.FormErrors.roomTypeId = 'Room type is required';
       isValid = false;
+
     }
 
     if (!this.RoomForm.pricePerNight || this.RoomForm.pricePerNight <= 0) {
+
       this.FormErrors.pricePerNight = 'Price must be greater than 0';
       isValid = false;
+
     }
 
     if (!this.RoomForm.maxCapacity || this.RoomForm.maxCapacity <= 0) {
+
       this.FormErrors.maxCapacity = 'Capacity must be greater than 0';
       isValid = false;
+
     }
 
     return isValid;
+
   }
 
   UpdateRoom(): void {
+
     if (!this.ValidateForm()) {
+
       this.ErrorMessage = 'Please fill all mandatory fields correctly';
       return;
+
     }
 
     this.IsSaving = true;
+
     this.ErrorMessage = '';
 
-    const request: EditRoomRequest = {
+    const request = {
+
       roomId: this.RoomForm.roomId,
       roomNumber: this.RoomForm.roomNumber,
       roomStat: this.RoomForm.roomStat,
@@ -170,24 +208,40 @@ export class RoomEditComponent implements OnInit {
       pricePerNight: this.RoomForm.pricePerNight,
       maxCapacity: this.RoomForm.maxCapacity,
       connectedRoomId: this.RoomForm.connectedRoomId || 0
+
     };
 
     this.http.post(URLConstant.EditRoom, request).subscribe(
+
       (response: any) => {
+
         console.log('Room updated successfully:', response);
+
         this.IsSaving = false;
+
         this.BackToList();
+
       },
+
       (error) => {
+
         console.error('Error updating room:', error);
+
         this.IsSaving = false;
-        this.ErrorMessage = error.error?.message || 'Failed to update room. Please try again.';
+
+        this.ErrorMessage =
+          error.error?.message || 'Failed to update room. Please try again.';
+
       }
+
     );
+
   }
 
   BackToList(): void {
-    this.router.navigate([NavigationConstant.ROOM_PAGING], {});
+
+    this.router.navigate([NavigationConstant.ROOM_PAGING]);
+
   }
 
 }
