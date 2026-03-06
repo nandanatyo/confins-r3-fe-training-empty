@@ -67,9 +67,6 @@ export class RoomPagingComponent implements OnInit {
             })
           }
         )
-      },
-      (error) => {
-        alert(error.error?.Message || "Failed to delete room");
       }
     )
   }

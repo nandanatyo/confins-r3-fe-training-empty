@@ -35,11 +35,15 @@ export class RoomViewComponent implements OnInit {
         this.PricePerNight = response.PricePerNight;
         this.MaxCapacity = response.MaxCapacity;
 
-        this.http.post(URLConstant.GetRoomByRoomId, { Id: response.ConnectedRoomId }).subscribe(
-          (response: any) => {
-            this.ConnectingWith = response.RoomNumber;
-          }
-        )
+        if (response.ConnectedRoomId != null) {
+          this.http.post(URLConstant.GetRoomByRoomId, { Id: response.ConnectedRoomId }).subscribe(
+            (response: any) => {
+              this.ConnectingWith = response.RoomNumber;
+            }
+          )
+        } else {
+          this.ConnectingWith = null;
+        }
 
         this.http.post(URLConstant.GetRoomTypeByRoomTypeId, { Id: response.RoomTypeId }).subscribe(
           (response: any) => {
