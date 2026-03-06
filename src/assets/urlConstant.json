@@ -1,4 +1,9 @@
 {
+    "GetProductByProductCode": "v1/Product/GetProductByProductCode",
+    "AddProduct": "v1/Product/action",
+    "GetAllCategory": "v1/Category/GetAllCategory",
+    "GetAllProduct":"v1/Product/GetAllProductsPost",
+    "GetCategoryByCategoryId": "v1/Category/GetCategoryByCategoryId",
     "GetListActiveRefMasterWithMappingCodeAll": "/v1/RefMaster/GetListActiveRefMasterWithMappingCodeAll",
     "LoginByRoleV2": "/v2/Authenticate/LoginByRole",
     "GetSysConfigResultByCode": "/v1/SysConfigResult/GetSysConfigResultByCode",

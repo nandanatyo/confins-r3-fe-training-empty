@@ -3,6 +3,15 @@ import { PathConstant } from "./PathConstant";
 
 export class NavigationConstant {
 
+    //Product
+    public static PRODUCT_PAGING = "/" + PathConstant.PRODUCT + "/" + PathConstant.PRODUCT_PAGING; //'/Product/Product-Paging'
+    public static PRODUCT_VIEW = "/" + PathConstant.PRODUCT + "/" + PathConstant.PRODUCT_VIEW; //'/Product/Product-View'
+    public static PRODUCT_ADD = "/" + PathConstant.PRODUCT + "/" + PathConstant.PRODUCT_ADD; //'/Product/Product-Add'
+    public static PRODUCT_EDIT = "/" + PathConstant.PRODUCT + "/" + PathConstant.PRODUCT_EDIT; //'/Product/Product-Edit'
+
+    //Customer
+    public static CUSTOMER_PAGING = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_PAGING; //'/Customer/Customer-Paging'
+
     public static DASHEMPTY = "/" + PathConstant.LR_DASHBOARD + "/" + PathConstant.DASHEMPTY; //'/Dashboard/Dash-Empty'
     public static DASHBOARD = "/" + PathConstant.LR_DASHBOARD + "/" + PathConstant.DASHBOARD; //'/Dashboard/Dash-Board'
     public static BACK_TO_PAGING = '..' + "/" + PathConstant.PAGING; //'../Paging'

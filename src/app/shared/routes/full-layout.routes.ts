@@ -5,6 +5,14 @@ import { UcTemplateComponent } from '@adins/uctemplate';
 //Route for content layout with sidebar, navbar and footer.
 export const Full_ROUTES: Routes = [
   {
+    path: PathConstant.PRODUCT,
+    loadChildren: () => import('app/components/product/product.module').then(m => m.ProductModule)
+  },
+  {
+    path: PathConstant.CUSTOMER,
+    loadChildren: () => import('app/components/customer/customer.module').then(m => m.CustomerModule)
+  },
+  {
     path: 'BREAD/:page',
     component: UcTemplateComponent
   },
