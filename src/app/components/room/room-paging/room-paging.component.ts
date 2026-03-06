@@ -19,6 +19,7 @@ export class RoomPagingComponent implements OnInit {
     this.http.post(URLConstant.GetAllRooms, {}).subscribe(
       (response: any) => {
         this.ListRoom = response.ResRoomList;
+        console.log(this.ListRoom);
         this.ListRoom.forEach(x => {
           this.getRoomType(x);
         });

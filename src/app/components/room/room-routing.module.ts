@@ -2,9 +2,11 @@ import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
 import { PathConstant } from 'app/shared/PathConstant';
 import { RoomPagingComponent } from './room-paging/room-paging.component';
+import { RoomViewComponent } from './room-view/room-view.component';
 
 const routes: Routes = [
-  {path: PathConstant.ROOM_PAGING, component: RoomPagingComponent}
+  {path: PathConstant.ROOM_PAGING, component: RoomPagingComponent},
+  {path: PathConstant.ROOM_VIEW, component: RoomViewComponent},
 ];
 
 @NgModule({
