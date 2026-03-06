@@ -2,7 +2,7 @@ import { HttpClient } from "@angular/common/http";
 import { Injectable } from "@angular/core";
 import { CommonConstant } from "../constant/CommonConstant";
 import { GeneralSettingObj } from "../model/general-setting-obj.model";
-import { URLConstant } from "../constant/URLConstant";
+import { URLConstant } from "../constant/URLConstant.1";
 
 @Injectable()
 export class AddressService{

@@ -2,7 +2,7 @@ import { Injectable } from "@angular/core";
 import { HttpClient } from "@angular/common/http";
 import { Observable } from "rxjs";
 import { CommonConstant } from "app/shared/constant/CommonConstant";
-import { URLConstant } from "../constant/URLConstant";
+import { URLConstant } from "../constant/URLConstant.1";
 
 @Injectable({
     providedIn: 'root'

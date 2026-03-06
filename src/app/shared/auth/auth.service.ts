@@ -1,7 +1,7 @@
 import { Router } from '@angular/router';
 import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
-import { URLConstant } from '../constant/URLConstant';
+import { URLConstant } from "../constant/URLConstant.1";
 
 interface myData{
   success: boolean,

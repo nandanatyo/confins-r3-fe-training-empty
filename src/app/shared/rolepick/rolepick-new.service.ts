@@ -10,7 +10,7 @@ import { CookieService } from 'ngx-cookie';
 import { formatDate } from '@angular/common';
 import { NavigationConstant } from '../NavigationConstant';
 import { AdInsConstant } from '../AdInstConstant';
-import { URLConstant } from '../constant/URLConstant';
+import { URLConstant } from "../constant/URLConstant.1";
 
 @Injectable()
 export class RolePickNewService {

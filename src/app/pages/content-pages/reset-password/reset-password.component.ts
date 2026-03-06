@@ -8,7 +8,7 @@ import { NavigationConstant } from 'app/shared/NavigationConstant';
 import { CustomPatternObj } from 'app/shared/model/library-obj/custom-pattern-obj.model';
 import { ExceptionConstant } from 'app/shared/constant/ExceptionConstant';
 import { AdInsConstant } from 'app/shared/AdInstConstant';
-import { URLConstant } from 'app/shared/constant/URLConstant';
+import { URLConstant } from "app/shared/constant/URLConstant.1";
 
 
 

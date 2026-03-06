@@ -1,7 +1,7 @@
 import { Injectable } from '@angular/core';
 import { AuthService } from '@adins/integration';
 import { environment } from 'environments/environment';
-import { URLConstant } from '../constant/URLConstant';
+import { URLConstant } from "../constant/URLConstant.1";
 
 @Injectable({
   providedIn: 'root'

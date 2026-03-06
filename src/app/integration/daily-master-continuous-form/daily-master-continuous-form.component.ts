@@ -6,7 +6,7 @@ import { ActivatedRoute, Router } from '@angular/router';
 import { NGXToastrService } from 'app/shared/services/toastr.service';
 import { AdInsConstant } from 'app/shared/AdInstConstant';
 import { CommonConstant } from 'app/shared/constant/CommonConstant';
-import { URLConstant } from 'app/shared/constant/URLConstant';
+import { URLConstant } from "app/shared/constant/URLConstant.1";
 import { RequestDateObj } from 'app/shared/model/integration/request-date-obj.model';
 
 @Component({

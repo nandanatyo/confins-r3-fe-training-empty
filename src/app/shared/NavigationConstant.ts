@@ -490,5 +490,15 @@ export class NavigationConstant {
     //#endregiom
 
 
-    public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
+  public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
+
+  //customer
+  public static ROOM_MANAGEMENT = "/" + PathConstant.ROOM + "/" +
+    PathConstant.ROOM_PAGING;
+  public static ROOM_VIEW = "/" + PathConstant.ROOM + "/" +
+    PathConstant.ROOM_PAGING;
+  public static ROOM_EDIT = "/" + PathConstant.ROOM + "/" +
+    PathConstant.ROOM_PAGING;
+  public static ROOM_ADD = "/" + PathConstant.ROOM + "/" +
+    PathConstant.ROOM_PAGING;
 }

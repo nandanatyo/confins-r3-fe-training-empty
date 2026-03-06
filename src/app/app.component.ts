@@ -9,7 +9,7 @@ import { NavigationConstant } from './shared/NavigationConstant';
 import Swal from 'sweetalert2';
 import { NgxRouterService } from '@adins/fe-core';
 import { environment } from 'environments/environment';
-import { URLConstant } from './shared/constant/URLConstant';
+import { URLConstant } from "./shared/constant/URLConstant";
 
 @Component({
     selector: 'app-root',

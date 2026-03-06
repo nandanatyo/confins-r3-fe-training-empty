@@ -1,4 +1,4 @@
-import { URLConstant } from '../constant/URLConstant';
+import { URLConstant } from "../constant/URLConstant.1";
 import { InputFieldObj } from './input-field-obj.model';
 import { UcAddressObj } from './uc-address-obj.model';
 

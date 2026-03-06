@@ -3,7 +3,7 @@ import { Injectable } from '@angular/core';
 import { CookieService } from 'ngx-cookie';
 import { AdInsHelper } from '../AdInsHelper';
 import { environment } from 'environments/environment';
-import { URLConstant } from '../constant/URLConstant';
+import { URLConstant } from "../constant/URLConstant.1";
 import { NavigationConstant } from '../NavigationConstant';
 
 @Injectable({

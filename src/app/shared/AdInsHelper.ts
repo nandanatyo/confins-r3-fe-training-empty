@@ -6,7 +6,7 @@ import { Router } from "@angular/router";
 import { CookieOptions, CookieService } from "ngx-cookie";
 import * as CryptoJS from 'crypto-js';
 import { NgxRouterService } from "@adins/fe-core";
-import { URLConstant } from "./constant/URLConstant";
+import { URLConstant } from "./constant/URLConstant.1";
 
 export class AdInsHelper {
 

@@ -1,4 +1,4 @@
-import { URLConstant } from "../constant/URLConstant";
+import { URLConstant } from "../constant/URLConstant.1";
 import { NavigationConstant } from "../NavigationConstant";
 import { CriteriaObj } from "./criteria-obj.model";
 import { IntegrationObj } from "./library/integration-obj.model";

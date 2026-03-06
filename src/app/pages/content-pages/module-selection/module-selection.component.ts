@@ -1,5 +1,5 @@
 import { Component, OnInit } from '@angular/core';
-import { URLConstant } from 'app/shared/constant/URLConstant';
+import { URLConstant } from "app/shared/constant/URLConstant.1";
 import { UcModuleSelectionObj } from 'app/shared/model/library/uc-module-selection-obj.model';
 
 @Component({

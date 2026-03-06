@@ -7,7 +7,7 @@ import { TranslateService } from '@ngx-translate/core';
 import { AdInsHelper } from 'app/shared/AdInsHelper';
 import { AdInsConstant } from 'app/shared/AdInstConstant';
 import { CommonConstant } from 'app/shared/constant/CommonConstant';
-import { URLConstant } from 'app/shared/constant/URLConstant';
+import { URLConstant } from "app/shared/constant/URLConstant.1";
 import { StorageService } from 'app/shared/services/StorageService';
 import { environment } from 'environments/environment';
 import { CookieService } from 'ngx-cookie';

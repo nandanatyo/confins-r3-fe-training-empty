@@ -9,7 +9,7 @@ import { CustomPatternObj } from 'app/shared/model/library-obj/custom-pattern-ob
 import { ExceptionConstant } from 'app/shared/constant/ExceptionConstant';
 import { AdInsHelper } from 'app/shared/AdInsHelper';
 import { CookieService } from 'ngx-cookie';
-import { URLConstant } from 'app/shared/constant/URLConstant';
+import { URLConstant } from "app/shared/constant/URLConstant.1";
 import { NgxRouterService } from '@adins/fe-core';
 
 @Component({

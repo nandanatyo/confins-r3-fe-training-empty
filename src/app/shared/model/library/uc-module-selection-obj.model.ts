@@ -1,4 +1,4 @@
-import { URLConstant } from "app/shared/constant/URLConstant";
+import { URLConstant } from "app/shared/constant/URLConstant.1";
 import { NavigationConstant } from "app/shared/NavigationConstant";
 
 export class UcModuleSelectionObj {

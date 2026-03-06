@@ -1,7 +1,7 @@
 import { HttpClient } from "@angular/common/http";
 import { Injectable } from "@angular/core";
 import { CookieService } from "ngx-cookie";
-import { URLConstant } from "../constant/URLConstant";
+import { URLConstant } from "../constant/URLConstant.1";
 import { NavigationConstant } from "../NavigationConstant";
 import { AdInsHelper } from "../AdInsHelper";
 

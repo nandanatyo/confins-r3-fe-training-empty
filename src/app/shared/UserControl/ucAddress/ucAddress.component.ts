@@ -3,7 +3,7 @@ import { DecimalPipe } from '@angular/common';
 import { ControlContainer, NgForm } from '@angular/forms';
 import { environment } from 'environments/environment';
 import { InputLookupObj } from 'app/shared/model/input-lookup-obj.model';
-import { URLConstant } from 'app/shared/constant/URLConstant';
+import { URLConstant } from "app/shared/constant/URLConstant.1";
 @Component({
   selector: 'app-ucAddress',
   templateUrl: './ucAddress.component.html',

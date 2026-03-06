@@ -2,7 +2,7 @@ import { environment } from "environments/environment";
 import { CookieService } from "ngx-cookie";
 import { AdInsHelper } from "../AdInsHelper";
 import { CommonConstant } from "../constant/CommonConstant";
-import { URLConstant } from "../constant/URLConstant";
+import { URLConstant } from "../constant/URLConstant.1";
 
 export class UcNotificationObj {
     Username: string;

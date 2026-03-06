@@ -5,7 +5,7 @@ import * as _moment from 'moment';
 import { CookieService } from "ngx-cookie";
 import { AdInsHelper } from "../AdInsHelper";
 //import * as Module from '../../form-template';
-import { URLConstant } from '../constant/URLConstant';
+import { URLConstant } from "../constant/URLConstant.1";
 import { NavigationConstant } from '../NavigationConstant';
 
 @Injectable({

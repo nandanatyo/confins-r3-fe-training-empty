@@ -14,7 +14,7 @@ import { UcDropdownSearchConstant, UcDropdownSearchObj } from '../model/library/
 import { FormBuilder, Validators } from '@angular/forms';
 import { ExceptionConstant } from '../constant/ExceptionConstant';
 import { RefOfficeObj } from '../model/ref-office-obj.model';
-import { URLConstant } from '../constant/URLConstant';
+import { URLConstant } from "../constant/URLConstant.1";
 
 @Component({
   selector: 'app-rolepick',

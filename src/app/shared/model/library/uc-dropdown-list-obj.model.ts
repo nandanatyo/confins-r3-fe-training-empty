@@ -1,5 +1,5 @@
 import { CommonConstant } from "app/shared/constant/CommonConstant";
-import { URLConstant } from "app/shared/constant/URLConstant";
+import { URLConstant } from "app/shared/constant/URLConstant.1";
 
 export class UcDropdownListObj {
 

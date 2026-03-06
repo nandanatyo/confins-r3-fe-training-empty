@@ -21,7 +21,7 @@ import { UcNotificationObj } from '../model/uc-notification-obj.model';
 import { ConfinsAuthService } from '../auth/confins-auth.service';
 import { MatDialog, MatDialogConfig } from '@angular/material/dialog';
 import { UcloginhistComponent } from '@adins/ucloginhist';
-import { URLConstant } from '../constant/URLConstant';
+import { URLConstant } from "../constant/URLConstant.1";
 import { NgxRouterService } from '@adins/fe-core';
 
 @Component({

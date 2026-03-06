@@ -1,4 +1,4 @@
-import { URLConstant } from "../constant/URLConstant"
+import { URLConstant } from "../constant/URLConstant.1";
 
 export class InputLookupObj {
     urlJson: string;

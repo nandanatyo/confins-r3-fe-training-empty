@@ -12,7 +12,7 @@ import { NavigationConstant } from 'app/shared/NavigationConstant';
 import { NGXToastrService } from 'app/shared/services/toastr.service';
 import { formatDate } from '@angular/common';
 import { ExceptionConstant } from 'app/shared/constant/ExceptionConstant';
-import { URLConstant } from 'app/shared/constant/URLConstant';
+import { URLConstant } from "app/shared/constant/URLConstant.1";
 import { NgxRouterService } from '@adins/fe-core';
 import { ConfinsAuthService } from 'app/shared/auth/confins-auth.service';
 

@@ -1,5 +1,5 @@
 import { CriteriaObj } from "./criteria-obj.model";
-import { URLConstant } from "../constant/URLConstant";
+import { URLConstant } from "../constant/URLConstant.1";
 
 export class InputSearchObj {
     _url: string;
