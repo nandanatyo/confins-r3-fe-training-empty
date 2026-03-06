@@ -994,6 +994,8 @@
     "GetTaxScheme": "/v1/TaxCalculation/GetTaxSchemeHByTaxKindAndNationality",
     "GetMultiLangDictionary": "/v1/MultiLang/",
     "GetAllRooms": "/x1/Room/GetAllRooms",
+    "GetRoomByNumber": "/x1/Room/GetRoomByNumber",
+    "GetRoomById": "/x1/Room/GetRoomById",
     "GetRoomTypeById": "/x1/Room/GetRoomTypeById",
     "AddRoom": "/x1/Room/AddRoom",
     "UpdRoom": "/x1/Room/UpdRoom",
