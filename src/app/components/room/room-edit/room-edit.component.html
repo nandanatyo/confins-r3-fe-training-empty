@@ -1,0 +1,103 @@
+product-edit html
+<div>
+  <div class="col-md-12 mt-3">
+    <form class="form" (ngSubmit)="EditRoom()" [formGroup]="FormRoom">
+      <div class="form-group">
+        <label for="productCode">Room Number</label>
+        <input
+          type="text"
+          class="form-control"
+          id="roomNumber"
+          formControlName="RoomNumber"
+          placeholder="Enter Room Number"
+          readonly
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="productCode">Price</label>
+        <input
+          type="number"
+          class="form-control"
+          id="price"
+          formControlName="Price"
+          placeholder="Enter Price"
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="productCode">Max Capacity</label>
+        <input
+          type="number"
+          class="form-control"
+          id="maxCapacity"
+          formControlName="MaxCapacity"
+          placeholder="Enter Max Capacity"
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="productCode">Room Type</label>
+        <select
+          class="form-control"
+          id="roomType"
+          style="width: 100%"
+          formControlName="RoomType"
+        >
+          <option value="">SELECT ONE</option>
+          <option
+            *ngFor="let roomType of ListRoomTypes"
+            value="{{ roomType.RoomTypeId }}"
+          >
+            {{ roomType.RoomTypeName }}
+          </option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="productCode">Room Status</label>
+        <select
+          class="form-control"
+          id="roomStat"
+          style="width: 100%"
+          formControlName="RoomStat"
+        >
+          <option value="">SELECT ONE</option>
+          <option value="AV">AV</option>
+          <option value="NA">NA</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="productCode">Connecting With</label>
+        <select
+          class="form-control"
+          id="connectedRoom"
+          style="width: 100%"
+          formControlName="ConnectedRoom"
+        >
+          <option value="">SELECT ONE</option>
+          <option
+            *ngFor="let connectedRoom of ListRoom"
+            value="{{ connectedRoom.ConnectedRoomId }}"
+          >
+            {{ connectedRoom.ConnectedRoomId }}
+          </option>
+        </select>
+      </div>
+
+      <div class="text-right p-3">
+        <button
+          type="button"
+          class="btn btn-raised btn-danger"
+          (click)="BackToPaging()"
+        >
+          Back
+        </button>
+        <button type="submit" class="btn btn-raised btn-primary ml-2">
+          Submit
+        </button>
+      </div>
+    </form>
+  </div>
+</div>

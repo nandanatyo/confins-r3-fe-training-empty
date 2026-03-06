@@ -46,6 +46,6 @@
   "contractDocR3Web": "https://r3web-server.ad-ins.com/CONTRACT_DOC",
   "FoundationR3Url_svc": "https://r3app-server.ad-ins.com/FOUNDATION_CORE_DEV",
   "ApprovalR3Url_svc": "https://r3app-server.ad-ins.com/Approval_R3_BE_SPRINGBOOT",
-  "LocalHostBE": "http://localhost:5001/",
+  "localHostBE": "http://localhost:5001/",
   "KeycloakUrl": "https://confinsr3.com:8443"
 }
