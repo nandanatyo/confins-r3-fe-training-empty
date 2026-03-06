@@ -21,36 +21,45 @@ export class RoomEditComponent implements OnInit {
     RoomStat: ['', Validators.required],
     PricePerNight: [0, Validators.required],
     MaxCapacity: [0, Validators.required],
-    ConnectedRoomId: ['', Validators.required],
+    ConnectedRoomId: [''],
     RoomTypeCode: ['', Validators.required]
   });
 
   constructor(private fb: FormBuilder, private http: HttpClient, private router: Router, private route: ActivatedRoute) { }
 
   ngOnInit(): void {
-    this.http.post(URLConstant.GetAllRoomTypes, {}).subscribe(
-      (response: any) => {
-        this.ListRoomTypes = response.ResRoomTypeList;
-      }
-    )
-    this.http.post(URLConstant.GetAllRooms, {}).subscribe(
-      (response: any) => {
-        this.ListRooms = response.ResRoomList;
-      }
-    )
 
     this.route.queryParams.subscribe(params => {
       const roomNumber = params['code'];
 
-      if (roomNumber) {
-        this.getRoomDetail(roomNumber);
-      }
+      this.http.post(URLConstant.GetAllRoomTypes, {}).subscribe(
+        (response: any) => {
+
+          this.ListRoomTypes = response.ResRoomTypeList;
+
+          if (roomNumber) {
+            this.getRoomDetail(roomNumber);
+          }
+
+        }
+      );
     });
+
+    this.http.post(URLConstant.GetAllRooms, {}).subscribe(
+      (response: any) => {
+        this.ListRooms = response.ResRoomList;
+      }
+    );
+
   }
 
   getRoomDetail(roomNumber: string): void {
     this.http.post(URLConstant.GetRoomByNumber, { Code: roomNumber }).subscribe(
       (response: any) => {
+        const roomType = this.ListRoomTypes.find(
+          x => x.RoomTypeId === response.RoomTypeId
+        );
+
         this.FormRoom.patchValue({
           RoomId: response.RoomId,
           RoomNumber: response.RoomNumber,
@@ -58,7 +67,7 @@ export class RoomEditComponent implements OnInit {
           PricePerNight: response.PricePerNight,
           MaxCapacity: response.MaxCapacity,
           ConnectedRoomId: response.ConnectedRoomId,
-          RoomTypeCode: response.RoomTypeCode
+          RoomTypeCode: roomType?.RoomTypeCode
         });
       });
   }
@@ -71,7 +80,6 @@ export class RoomEditComponent implements OnInit {
 
     const roomData =
     {
-      RoomId: this.FormRoom.value.RoomId,
       RoomNumber: this.FormRoom.value.RoomNumber,
       RoomStat: this.FormRoom.value.RoomStat,
       PricePerNight: this.FormRoom.value.PricePerNight,

@@ -21,7 +21,7 @@ export class RoomAddComponent implements OnInit {
     RoomStat: ['', Validators.required],
     PricePerNight: [0, Validators.required],
     MaxCapacity: [0, Validators.required],
-    ConnectedRoomId: ['', Validators.required],
+    ConnectedRoomId: [''],
     RoomTypeCode: ['', Validators.required]
   });
 
