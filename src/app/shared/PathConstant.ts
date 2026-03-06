@@ -1,3 +1,5 @@
+import { URLConstant } from "./constant/URLConstant";
+
 export class PathConstant {
     // Notes: data yang di CombinePath itu arti ny ada lebih dari 1 Const dan ada /
 
@@ -827,5 +829,9 @@ export class PathConstant {
   public static STAFF_CLAIM_VIEW = PathConstant.STAFF_CLAIM + "/" + PathConstant.VIEW;
 
   //room
+  public static ROOM = "room";
   public static ROOM_PAGING = "room-paging";
+  public static ROOM_VIEW = "room-view";
+  public static ROOM_EDIT = "room-edit";
+  public static ROOM_ADD = "room-add";
 }

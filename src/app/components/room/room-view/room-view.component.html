@@ -1,1 +1,60 @@
-<p>room-view works!</p>
+<div>
+  <div class="col-md-12 mt-3">
+    <h1>VIEW ROOM</h1>
+  </div>
+
+  <div class="col-md-12 mt-3">
+    <div class="card">
+      <div class="card-body">
+        <div class="row mb-3">
+          <div class="col-md-4">
+            <strong>Room Number:</strong>
+          </div>
+          <div class="col-md-8">
+            {{ RoomNumber }}
+          </div>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col-md-4">
+            <strong>Price:</strong>
+          </div>
+          <div class="col-md-8">
+            {{ PricePerNight | currency:'Rp':'symbol':'1.0-0' }}
+          </div>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col-md-4">
+            <strong>MaxCapacity:</strong>
+          </div>
+          <div class="col-md-8">
+            {{ MaxCapacity }}
+          </div>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col-md-4">
+            <strong>Room Type:</strong>
+          </div>
+          <div class="col-md-8">
+            {{ RoomTypeId }}
+          </div>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col-md-4">
+            <strong>Connecting with:</strong>
+          </div>
+          <div class="col-md-8">
+            {{ ConnectedRoomId }}
+          </div>
+        </div>
+
+        <div class="text-right p-3">
+          <button type="button" class="btn btn-raised btn-danger" (click)="BackToPaging()">Back</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
