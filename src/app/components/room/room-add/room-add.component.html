@@ -1,1 +1,42 @@
-<p>room-add works!</p>
+<div>
+  <div class="col-md-12 mt-3">
+    <form class="form" (ngSubmit)="AddRoom()" [formGroup]="FormRoom" #enjiform="ngForm">
+      <div class="form-group">
+        <label for="roomNumber">Room Number</label>
+        <input type="text" class="form-control" id="roomNumber" formControlName="RoomNumber" placeholder="Enter Room Number">
+      </div>
+
+      <div class="form-group">
+        <label for="price">Price</label>
+        <input type="number" class="form-control" id="price" formControlName="Price" placeholder="Enter Price">
+      </div>
+
+      <div class="form-group">
+        <label for="maxCapacity">Max Capacity</label>
+        <input type="number" class="form-control" id="maxCapacity" formControlName="MaxCapacity" placeholder="Enter Max Capacity">
+      </div>
+
+      <div class="form-group">
+        <label for="roomType">Room Type</label>
+        <select class="form-control" id="roomType" style="width: 100%;" formControlName="RoomType">
+          <option value="">Select One</option>
+          <option *ngFor="let type of ListRoomType" value="{{type.RoomTypeId}}">{{ type.RoomTypeName }}</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="connectingWith">Connecting With</label>
+        <select class="form-control" id="connectingWith" style="width: 100%;" formControlName="ConnectingWith">
+          <option value="">Select One</option>
+          <option [ngValue]="null">No Connection</option>
+          <option *ngFor="let room of ListRoom" value="{{room.RoomId}}">{{ room.RoomNumber }}</option>
+        </select>
+      </div>
+
+      <div class="text-right p-3">
+        <button type="button" class="btn btn-raised btn-danger" (click)="BackToPaging()">Back</button>
+        <button type="submit" class="btn btn-raised btn-primary ml-2">Submit</button>
+      </div>
+    </form>
+  </div>
+</div>

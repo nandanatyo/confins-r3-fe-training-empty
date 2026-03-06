@@ -1348,5 +1348,14 @@ export class URLConstant {
     //#endregion
 
     // MULTILANG
-    public static GetMultiLangDictionary = this.env.FoundationR3Url + urlConstant.GetMultiLangDictionary;
+  public static GetMultiLangDictionary = this.env.FoundationR3Url + urlConstant.GetMultiLangDictionary;
+
+  // Room
+  public static GetAllRooms = this.env.LocalHostBE + urlConstant.GetAllRooms;
+  public static GetRoomTypeByRoomTypeId = this.env.LocalHostBE + urlConstant.GetRoomTypeByRoomTypeId;
+  public static GetAllRoomTypes = this.env.LocalHostBE + urlConstant.GetAllRoomTypes;
+  public static AddEditRoom = this.env.LocalHostBE + urlConstant.AddEditRoom;
+  public static GetRoomByRoomNumber = this.env.LocalHostBE + urlConstant.GetRoomByRoomNumber;
+  public static GetRoomByRoomId = this.env.LocalHostBE + urlConstant.GetRoomByRoomId;
+  public static DeleteRoom = this.env.LocalHostBE + urlConstant.DeleteRoom;
 }

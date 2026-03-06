@@ -5,7 +5,8 @@ import { RoomRoutingModule } from './room-routing.module';
 import { RoomPagingComponent } from './room-paging/room-paging.component';
 import { RoomAddComponent } from './room-add/room-add.component';
 import { RoomEditComponent } from './room-edit/room-edit.component';
-import { RoomDeleteComponent } from './room-delete/room-delete.component';
+import { ReactiveFormsModule } from '@angular/forms';
+import { RoomViewComponent } from './room-view/room-view.component';
 
 
 @NgModule({
@@ -13,11 +14,12 @@ import { RoomDeleteComponent } from './room-delete/room-delete.component';
     RoomPagingComponent,
     RoomAddComponent,
     RoomEditComponent,
-    RoomDeleteComponent
+    RoomViewComponent
   ],
   imports: [
     CommonModule,
-    RoomRoutingModule
+    RoomRoutingModule,
+    ReactiveFormsModule
   ]
 })
 export class RoomModule { }

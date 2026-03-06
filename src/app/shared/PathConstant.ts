@@ -832,5 +832,6 @@ export class PathConstant {
   public static ROOM_ADD = "room-add";
   public static ROOM_EDIT = "room-edit";
   public static ROOM_DELETE = "room-delete";
-  public static ROOM_MANAGEMENT = "room-management";
+  public static ROOM_MANAGEMENT = "room-paging";
+  public static ROOM_VIEW = "room-view";
 }
