@@ -21,7 +21,7 @@ export class RoomAddComponent implements OnInit {
     RoomStat: ['', Validators.required],
     PricePerNight: [0, Validators.required],
     MaxCapacity: [0, Validators.required],
-    ConntectedRoomId: [0, Validators.required],
+    ConnectedRoomId: ['', Validators.required],
     RoomTypeCode: ['', Validators.required]
   });
 
@@ -30,12 +30,12 @@ export class RoomAddComponent implements OnInit {
   ngOnInit(): void {
     this.http.post(URLConstant.GetAllRoomTypes, {}).subscribe(
       (response: any) => {
-        this.ListRoomTypes = response.ResRoomList;
+        this.ListRoomTypes = response.ResRoomTypeList;
       }
     )
     this.http.post(URLConstant.GetAllRooms, {}).subscribe(
       (response: any) => {
-        this.ListRooms = response.ResRoomTypeList;
+        this.ListRooms = response.ResRoomList;
       }
     )
   }
@@ -52,7 +52,7 @@ export class RoomAddComponent implements OnInit {
       RoomStat: this.FormRoom.value.RoomStat,
       PricePerNight: this.FormRoom.value.PricePerNight,
       MaxCapacity: this.FormRoom.value.MaxCapacity,
-      ConntectedRoomId: this.FormRoom.value.ConntectedRoomId,
+      ConnectedRoomId: Number(this.FormRoom.value.ConnectedRoomId) || 0,
       RoomTypeCode: this.FormRoom.value.RoomTypeCode
     };
 
