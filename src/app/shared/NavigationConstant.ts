@@ -2,7 +2,11 @@ import { environment } from "environments/environment";
 import { PathConstant } from "./PathConstant";
 
 export class NavigationConstant {
-
+    public static ROOM_MANAGEMENT = "/" + PathConstant.ROOM + "/" + PathConstant.ROOM_PAGING;
+    public static ROOM_PAGING = "/" + PathConstant.ROOM + "/" + PathConstant.ROOM_PAGING;
+    public static ROOM_ADD = "/" + PathConstant.ROOM + "/" + PathConstant.ROOM_ADD;
+    public static ROOM_EDIT = "/" + PathConstant.ROOM + "/" + PathConstant.ROOM_EDIT;
+    public static ROOM_VIEW = "/" + PathConstant.ROOM + "/" + PathConstant.ROOM_VIEW;
     public static DASHEMPTY = "/" + PathConstant.LR_DASHBOARD + "/" + PathConstant.DASHEMPTY; //'/Dashboard/Dash-Empty'
     public static DASHBOARD = "/" + PathConstant.LR_DASHBOARD + "/" + PathConstant.DASHBOARD; //'/Dashboard/Dash-Board'
     public static BACK_TO_PAGING = '..' + "/" + PathConstant.PAGING; //'../Paging'
@@ -55,7 +59,7 @@ export class NavigationConstant {
     public static CUSTOM_ASSET_MASTER_PAGING = "/" + PathConstant.LR_ASSET + "/" + PathConstant.CUSTOM_ASSET_MASTER_PAGING; //'/Asset/SelfCustom/AssetMaster/Paging'
     public static CUSTOM_ASSET_MASTER_UPLOAD = "/" + PathConstant.LR_ASSET + "/" + PathConstant.CUSTOM_ASSET_MASTER_UPLOAD; //'/Asset/SelfCustom/AssetMaster/Upload'
     public static CUSTOM_ASSET_MASTER_RVW_UPLOAD_PAGING = "/" + PathConstant.LR_ASSET + "/" + PathConstant.CUSTOM_ASSET_MASTER_RVW_UPLOAD_PAGING; //'/Asset/SelfCustom/AssetMaster/ReviewUploadPaging'
-    
+
     //#endregion
 
     //#region Common Setting
@@ -165,7 +169,7 @@ export class NavigationConstant {
     public static SELF_CUSTOM_VIEW_PEFINDO = "/" + PathConstant.CR_VIEW + "/" + PathConstant.SELF_CUSTOM_VIEW_PEFINDO; //View/SelfCustomPefindo'
     public static VIEW_CUST_ADDR = NavigationConstant.VIEW_CUST + "/" + PathConstant.VIEW_CUST_ADDR; //'/View/Customer/Address'
     public static VIEW_CUST_GRP = NavigationConstant.VIEW_CUST + "/" + PathConstant.VIEW_CUST_GRP; //'/View/Customer/CustomerGroup'
-    public static VIEW_CUST_PERSONAL_DETAIL = NavigationConstant.VIEW_CUST + "/" +PathConstant.VIEW_CUST_PERSONAL_DETAIL; //'/View/Customer/PersonalDetail'
+    public static VIEW_CUST_PERSONAL_DETAIL = NavigationConstant.VIEW_CUST + "/" + PathConstant.VIEW_CUST_PERSONAL_DETAIL; //'/View/Customer/PersonalDetail'
     public static VIEW_CUST_PERSONAL_CONTACT_PERSON = NavigationConstant.VIEW_CUST + "/" + PathConstant.VIEW_CUST_PERSONAL_CONTACT_PERSON; //'/View/Customer/PersonalContactPerson'
     public static VIEW_CUST_PERSONAL_JOB_DATA = NavigationConstant.VIEW_CUST + "/" + PathConstant.VIEW_CUST_PERSONAL_JOB_DATA; //'/View/Customer/PersonalJobData'
     public static VIEW_CUST_PERSONAL_JOB_DATA_NON_PROF = NavigationConstant.VIEW_CUST + "/" + PathConstant.VIEW_CUST_PERSONAL_JOB_DATA_NON_PROF; //'/View/Customer/PersonalJobDataNonProf'
@@ -186,15 +190,15 @@ export class NavigationConstant {
     public static VIEW_CUST_OTH_INFO = NavigationConstant.VIEW_CUST + "/" + PathConstant.VIEW_CUST_OTH_INFO; //'/View/Customer/CustOthInfo'
     public static VIEW_CUST_EXPOSURE = "/" + PathConstant.CR_VIEW + "/" + PathConstant.VIEW_CUST_EXPOSURE; //'/View/CustExposureView'
     public static VIEW_NOTIF_TEMPLATE = "/" + PathConstant.CR_VIEW + "/" + PathConstant.VIEW_NOTIF_TEMPLATE; //'/View/ViewNotifTemplate'
-    public static VIEW_CUST_ASLI_RI = NavigationConstant.VIEW_CUST +"/" + PathConstant.VIEW_CUST_ASLI_RI; //'/View/Customer/CustAsliRi'
-    public static VIEW_CUST_CBAS_SLIK = NavigationConstant.VIEW_CUST +"/" + PathConstant.VIEW_CUST_CBAS_SLIK; //'/View/Customer/CustCbasSlik'
+    public static VIEW_CUST_ASLI_RI = NavigationConstant.VIEW_CUST + "/" + PathConstant.VIEW_CUST_ASLI_RI; //'/View/Customer/CustAsliRi'
+    public static VIEW_CUST_CBAS_SLIK = NavigationConstant.VIEW_CUST + "/" + PathConstant.VIEW_CUST_CBAS_SLIK; //'/View/Customer/CustCbasSlik'
     public static CUSTOM_VIEW_CUST_OTH_INFO = NavigationConstant.VIEW_CUST + "/" + PathConstant.CUSTOM_VIEW_CUST_OTH_INFO; //'/View/Customer/CustOthInfo'
     public static CUSTOM_VIEW_NEG_CUST = "/" + PathConstant.CR_VIEW + "/" + PathConstant.CUSTOM_VIEW_NEG_CUST;
     public static SELF_CUSTOM_VIEW_CUST_PERSONAL_DETAIL = NavigationConstant.SELF_CUSTOM_VIEW_CUST + "/" + PathConstant.SELF_CUSTOM_VIEW_CUST_PERSONAL_DETAIL; //'/View/SelfCustomCustomer/SelfCustom/PersonalDetail'
     public static SELF_CUSTOM_VIEW_CUST_EXPOSURE = NavigationConstant.SELF_CUSTOM_VIEW_CUST + "/" + PathConstant.SELF_CUSTOM_VIEW_CUST_EXPOSURE; //'/View/SelfCustomCustomer/SelfCustom/CustExposureView'
     public static SELF_CUSTOM_VIEW_CUST_COY_DETAIL = NavigationConstant.SELF_CUSTOM_VIEW_CUST + "/" + PathConstant.SELF_CUSTOM_VIEW_CUST_COY_DETAIL;
 
-    public static CUSTOM_CUST_NEG_PERSONAL_DETAIL = PathConstant.LR_CUST +"/" + PathConstant.SELF_CUSTOM + PathConstant.CUST_NEG + PathConstant.PERSONAL + "/" + PathConstant.DETAIL;
+    public static CUSTOM_CUST_NEG_PERSONAL_DETAIL = PathConstant.LR_CUST + "/" + PathConstant.SELF_CUSTOM + PathConstant.CUST_NEG + PathConstant.PERSONAL + "/" + PathConstant.DETAIL;
     public static VIEW_CUSTOM_CUST_NEG_PERSONAL = NavigationConstant.VIEW_NEG_CUST + "/" + PathConstant.VIEW_PERSONAL;
     public static VIEW_CUSTOM_CUST_NEG_COMPANY = NavigationConstant.VIEW_NEG_CUST + "/" + PathConstant.VIEW_COMPANY;
     public static CUSTOM_CUST_NEG_RVW_UPLOAD_PAGING = "/" + PathConstant.LR_CUST + "/" + PathConstant.CUSTOM_CUST_NEG_RVW_UPLOAD_PAGING; //'/Customer/NegativeCustomer/ReviewUploadPaging'
@@ -434,8 +438,8 @@ export class NavigationConstant {
 
     //#region License
     public static LICENSE_PAGING = "/" + PathConstant.LR_LICENSE + "/" + PathConstant.PAGING;
-    public static UPLOAD_LICENSE = "/"+ PathConstant.LR_LICENSE + "/" + PathConstant.UPLOAD_LICENSE;
-    public static DETAIL_LICENSE = "/"+ PathConstant.LR_LICENSE + "/" + PathConstant.DETAIL_LICENSE;
+    public static UPLOAD_LICENSE = "/" + PathConstant.LR_LICENSE + "/" + PathConstant.UPLOAD_LICENSE;
+    public static DETAIL_LICENSE = "/" + PathConstant.LR_LICENSE + "/" + PathConstant.DETAIL_LICENSE;
     //#endregion
 
     //#region PEFINDO View
@@ -460,17 +464,17 @@ export class NavigationConstant {
 
     //#region System User
     public static SYS_USER = "/" + PathConstant.LR_SYS_USER; //'SystemUser/
-    public static SYS_USER_PAGING =  "/" + PathConstant.LR_SYS_USER + "/" + PathConstant.PAGING;
-    public static SYS_USER_DETAIL =  "/" + PathConstant.LR_SYS_USER + "/" + PathConstant.DETAIL;
+    public static SYS_USER_PAGING = "/" + PathConstant.LR_SYS_USER + "/" + PathConstant.PAGING;
+    public static SYS_USER_DETAIL = "/" + PathConstant.LR_SYS_USER + "/" + PathConstant.DETAIL;
     public static SYS_DETAIL = "/" + PathConstant.LR_SYS_USER + "/" + PathConstant.DETAIL; //'/Employee/Detail'
     //#endregion
 
     //#region Notif Engine
-    public static NOTIF_ENGINE_TEMPLATE_PAGING =  "/" + PathConstant.LR_NOTIF_ENGINE + "/" + PathConstant.NOTIF_TEMPLATE + "/" + PathConstant.PAGING;
+    public static NOTIF_ENGINE_TEMPLATE_PAGING = "/" + PathConstant.LR_NOTIF_ENGINE + "/" + PathConstant.NOTIF_TEMPLATE + "/" + PathConstant.PAGING;
     public static NOTIF_ENGINE_TEMPLATE_ADD_EDIT = "/" + PathConstant.LR_NOTIF_ENGINE + "/" + PathConstant.NOTIF_TEMPLATE + "/" + PathConstant.ADD_EDIT;
-    public static NOTIF_ENGINE_TEMPLATE_ATTR_PAGING =  "/" + PathConstant.LR_NOTIF_ENGINE + "/" + PathConstant.NOTIF_ATTR_TEMPLATE + "/" + PathConstant.PAGING;
+    public static NOTIF_ENGINE_TEMPLATE_ATTR_PAGING = "/" + PathConstant.LR_NOTIF_ENGINE + "/" + PathConstant.NOTIF_ATTR_TEMPLATE + "/" + PathConstant.PAGING;
     public static NOTIF_ENGINE_TEMPLATE_ATTR_ADD_EDIT = "/" + PathConstant.LR_NOTIF_ENGINE + "/" + PathConstant.NOTIF_ATTR_TEMPLATE + "/" + PathConstant.ADD_EDIT;
-    public static NOTIF_ENGINE_BROADCAST_PAGING =  "/" + PathConstant.LR_NOTIF_ENGINE + "/" + PathConstant.NOTIF_BROADCAST + "/" + PathConstant.PAGING;
+    public static NOTIF_ENGINE_BROADCAST_PAGING = "/" + PathConstant.LR_NOTIF_ENGINE + "/" + PathConstant.NOTIF_BROADCAST + "/" + PathConstant.PAGING;
     public static NOTIF_ENGINE_BROADCAST_ADD_EDIT = "/" + PathConstant.LR_NOTIF_ENGINE + "/" + PathConstant.NOTIF_BROADCAST + "/" + PathConstant.ADD_EDIT;
     public static NOTIF_ENGINE_NOTIF_SOURCE_PAGING = "/" + PathConstant.LR_NOTIF_ENGINE + "/" + PathConstant.NOTIF_SOURCE + "/" + PathConstant.PAGING;
     public static NOTIF_ENGINE_NOTIF_SOURCE_ADD_EDIT = "/" + PathConstant.LR_NOTIF_ENGINE + "/" + PathConstant.NOTIF_SOURCE + "/" + PathConstant.ADD_EDIT;

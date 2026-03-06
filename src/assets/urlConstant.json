@@ -1,4 +1,10 @@
 {
+    "GetAllRoom": "v1/Room/GetAllRoom",
+    "GetRoomById": "v1/Room/GetRoomById",
+    "AddRoom": "v1/Room/AddRoom",
+    "EditRoom": "v1/Room/EditRoom",
+    "DeleteRoom": "v1/Room/DeleteRoom",
+    "GetAllRoomType": "v1/RoomType/GetAllRoomType",
     "GetListActiveRefMasterWithMappingCodeAll": "/v1/RefMaster/GetListActiveRefMasterWithMappingCodeAll",
     "LoginByRoleV2": "/v2/Authenticate/LoginByRole",
     "GetSysConfigResultByCode": "/v1/SysConfigResult/GetSysConfigResultByCode",

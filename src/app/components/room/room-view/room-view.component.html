@@ -1,0 +1,67 @@
+<div>
+    <div class="col-md-12 mt-3">
+        <h1>VIEW ROOM</h1>
+    </div>
+
+    <div class="col-md-12 mt-3">
+        <div class="card">
+            <div class="card-body">
+
+                <!-- ROOM NUMBER -->
+                <div class="row mb-3">
+                    <div class="col-md-4"><strong>Room Number</strong></div>
+                    <div class="col-md-8">{{RoomNumber}}</div>
+                </div>
+
+                <!-- PRICE -->
+                <div class="row mb-3">
+                    <div class="col-md-4"><strong>Price Per Night</strong></div>
+                    <div class="col-md-8">
+                        {{PricePerNight | currency:'Rp':'symbol':'1.0-0'}}
+                    </div>
+                </div>
+
+                <!-- MAX CAPACITY -->
+                <div class="row mb-3">
+                    <div class="col-md-4"><strong>Max Capacity</strong></div>
+                    <div class="col-md-8">{{MaxCapacity}}</div>
+                </div>
+
+                <!-- ROOM TYPE -->
+                <div class="row mb-3">
+                    <div class="col-md-4"><strong>Room Type</strong></div>
+                    <div class="col-md-8">{{RoomTypeName}}</div>
+                </div>
+
+                <!-- STATUS -->
+                <div class="row mb-3">
+                    <div class="col-md-4"><strong>Status</strong></div>
+                    <div class="col-md-8">
+
+                        <span *ngIf="RoomStat == 'AV'" class="badge badge-success">
+                            Available
+                        </span>
+
+                        <span *ngIf="RoomStat == 'NA'" class="badge badge-danger">
+                            Not Available
+                        </span>
+                    </div>
+                </div>
+
+                <!-- CONNECTED ROOM -->
+                <div class="row mb-3">
+                    <div class="col-md-4"><strong>Connected With</strong></div>
+                    <div class="col-md-8">
+                        {{ConnectedRoomNumber ? ConnectedRoomNumber : '-'}}
+                    </div>
+                </div>
+
+                <div class="text-right p-3">
+                    <button class="btn btn-raised btn-danger" (click)="BackToPaging()">
+                        Back
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

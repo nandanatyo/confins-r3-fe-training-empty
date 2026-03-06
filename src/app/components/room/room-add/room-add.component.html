@@ -1,0 +1,78 @@
+<div>
+
+    <div class="col-md-12 mt-3">
+
+        <form class="form" (ngSubmit)="AddRoom()" [formGroup]="FormRoom">
+
+            <!-- ROOM NUMBER -->
+            <div class="form-group">
+                <label>Room Number</label>
+                <input type="text" class="form-control" formControlName="RoomNumber">
+            </div>
+
+
+            <!-- PRICE -->
+            <div class="form-group">
+                <label>Price Per Night</label>
+                <input type="number" class="form-control" formControlName="PricePerNight">
+            </div>
+
+
+            <!-- MAX CAPACITY -->
+            <div class="form-group">
+                <label>Max Capacity</label>
+                <input type="number" class="form-control" formControlName="MaxCapacity">
+            </div>
+
+
+            <!-- ROOM TYPE -->
+            <div class="form-group">
+                <label>Room Type</label>
+                <select class="form-control" formControlName="RoomTypeId">
+                    <option value="">SELECT ONE</option>
+                    <option *ngFor="let type of ListRoomType" [value]="type.RoomTypeId">
+                        {{type.RoomTypeName}}
+                    </option>
+                </select>
+            </div>
+
+
+            <!-- STATUS -->
+            <div class="form-group">
+                <label>Status</label>
+                <select class="form-control" formControlName="RoomStat">
+
+                    <option value="">SELECT ONE</option>
+                    <option value="AV">Available</option>
+                    <option value="NA">Not Available</option>
+
+                </select>
+            </div>
+
+
+            <!-- CONNECTED ROOM -->
+            <div class="form-group">
+                <label>Connected With</label>
+                <select class="form-control" formControlName="ConnectedRoomId">
+
+                    <option value="">NONE</option>
+                    <option *ngFor="let room of ListRoom" [value]="room.RoomId">
+
+                        {{room.RoomNumber}}
+                    </option>
+                </select>
+            </div>
+
+
+            <!-- BUTTON -->
+            <div class="text-right p-3">
+                <button type="button" class="btn btn-raised btn-danger" (click)="BackToPaging()">
+                    Back
+                </button>
+                <button type="submit" class="btn btn-raised btn-primary ml-2">
+                    Submit
+                </button>
+            </div>
+        </form>
+    </div>
+</div>

@@ -1,5 +1,10 @@
 export class PathConstant {
     // Notes: data yang di CombinePath itu arti ny ada lebih dari 1 Const dan ada /
+    public static ROOM = "room";
+    public static ROOM_PAGING = "paging";
+    public static ROOM_ADD = "add";
+    public static ROOM_EDIT = "edit";
+    public static ROOM_VIEW = "view";
 
     // layout-routes
     //#region layout-routes

@@ -5,6 +5,11 @@ import { UcTemplateComponent } from '@adins/uctemplate';
 //Route for content layout with sidebar, navbar and footer.
 export const Full_ROUTES: Routes = [
   {
+    path: PathConstant.ROOM,
+    loadChildren: () =>
+      import('../../components/room/room.module').then(m => m.RoomModule)
+  },
+  {
     path: 'BREAD/:page',
     component: UcTemplateComponent
   },
@@ -20,7 +25,7 @@ export const Full_ROUTES: Routes = [
     path: PathConstant.LR_COMPNT,
     loadChildren: () => import('app/components/ui-components.module').then(m => m.UIComponentsModule)
   },
-  
+
   {
     path: PathConstant.LR_PAGES,
     loadChildren: () => import('app/pages/full-pages/full-pages.module').then(m => m.FullPagesModule)
@@ -33,7 +38,7 @@ export const Full_ROUTES: Routes = [
     path: PathConstant.LR_INTEGRATION,
     loadChildren: () => import('app/integration/integration.module').then(m => m.IntegrationModule)
   },
-  
+
 
   // dynamic import remote module
 
