@@ -499,5 +499,10 @@ export class NavigationConstant {
   public static CUSTOMER_MANAGEMENT = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_PAGING
   public static CUSTOMER_PAGING = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_PAGING
 
+  // Product UC
+  public static PRODUCT_UC_MANAGEMENT = "/" + PathConstant.PRODUCT_UC + "/" + PathConstant.PRODUCT_UC_PAGING
+  public static PRODUCT_UC_PAGING = "/" + PathConstant.PRODUCT_UC + "/" + PathConstant.PRODUCT_UC_PAGING
+  public static PRODUCT_UC_VIEW = "/" + PathConstant.PRODUCT_UC + "/" + PathConstant.PRODUCT_UC_VIEW
+
     public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
 }

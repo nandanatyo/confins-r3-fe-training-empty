@@ -13,6 +13,10 @@ export const ROUTES: RouteInfo[] = [
     Path: NavigationConstant.PRODUCT_PAGING, Title: 'Product Management',
     Icon: 'ft-user', Class: '', Badge: '', BadgeClass: '',
     IsExternalLink: false, Submenu: [], Params: []
+  }, {
+    Path: NavigationConstant.PRODUCT_UC_PAGING, Title: 'Product UC Management',
+    Icon: 'ft-user', Class: '', Badge: '', BadgeClass: '',
+    IsExternalLink: false, Submenu: [], Params: []
   },
 
 ];
