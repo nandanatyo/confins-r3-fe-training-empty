@@ -492,7 +492,15 @@ export class NavigationConstant {
     public static PRODUCT_ADD = "/" + PathConstant.PRODUCT + "/" + PathConstant.PRODUCT_ADD;
     public static PRODUCT_EDIT = "/" + PathConstant.PRODUCT + "/" + PathConstant.PRODUCT_EDIT;
     public static PRODUCT_VIEW = "/" + PathConstant.PRODUCT + "/" + PathConstant.PRODUCT_VIEW;
+
+    //Customer
     public static CUSTOMER = "/" + PathConstant.CUSTOMER;
+    public static CUSTOMER_PAGING = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_PAGING;
+
+    //UC Product
+    public static UC_PRODUCT = "/" + PathConstant.UC_PRODUCT;
+    public static UC_PRODUCT_PAGING = "/" + PathConstant.UC_PRODUCT + "/" + PathConstant.UC_PRODUCT_PAGING;
+    public static UC_PRODUCT_VIEW = "/" + PathConstant.UC_PRODUCT + "/" + PathConstant.UC_PRODUCT_VIEW;
     //#endregiom
 
 

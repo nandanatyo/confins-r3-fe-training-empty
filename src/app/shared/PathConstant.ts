@@ -835,4 +835,11 @@ export class PathConstant {
 
     //Customer
     public static CUSTOMER = "customer";
+    public static CUSTOMER_PAGING = "customer-paging";
+    public static CUSTOMER_VIEW = "customer-view";
+
+    //UC Product
+    public static UC_PRODUCT = "uc-product";
+    public static UC_PRODUCT_PAGING = "uc-product-paging";
+    public static UC_PRODUCT_VIEW = "uc-product-view";
 }
