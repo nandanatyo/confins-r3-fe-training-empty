@@ -1362,4 +1362,7 @@ export class URLConstant {
 
   //Customer
   public static GetAllCust = this.env.LocalHostBE + urlConstant.GetCust;
+
+  //Ref identity Type
+  public static GetAllRefIdentityType = this.env.LocalHostBE + urlConstant.GetAllRefIdentityType;
 }

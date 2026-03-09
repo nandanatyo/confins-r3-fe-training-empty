@@ -999,5 +999,6 @@
   "AddProduct": "x1/Product/AddProduct",
   "EditProduct": "x1/Product/EditProduct",
   "GetProductCode": "x1/Product/GetProductByCode",
-  "GetCust" : "x1/Cust/GetListCustAndCustAddr"
+  "GetCust" : "x1/Cust/GetListCustAndCustAddr",
+  "GetAllRefIdentityType": "v1/RefIdentityType/GetAllRefIdentityType"
 }
