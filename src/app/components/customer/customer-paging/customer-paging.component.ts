@@ -1,6 +1,8 @@
 import { Component, OnInit } from '@angular/core';
 import { UcPagingObj } from '../../../shared/model/uc-paging-obj.model';
 import { Router } from '@angular/router';
+import { NavigationConstant } from '../../../shared/NavigationConstant';
+import { AdInsHelper } from '../../../shared/AdInsHelper';
 
 @Component({
   selector: 'app-customer-paging',
@@ -18,7 +20,7 @@ export class CustomerPagingComponent implements OnInit {
   }
 
   Add(): void {
-
+    AdInsHelper.RedirectUrl(this.router, [NavigationConstant.CUSTOMER_ADD])
   }
 
 }

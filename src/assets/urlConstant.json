@@ -998,5 +998,10 @@
   "GetAllCategories": "x1/Category/GetAllCategories",
   "AddProduct": "x1/Product/AddProduct",
   "GetProductByProductCode": "x1/Product/GetProductByCode",
-  "DeleteProduct": "x1/Product/DeleteProduct"
+  "DeleteProduct": "x1/Product/DeleteProduct",
+  "AddCustomer": "x1/Cust/AddCustAndCustAddr",
+  "EditCustomer": "x1/Cust/EditCust",
+  "GetAllIdentityType": "x1/RefIdentityType/GetAllRefIdentityType",
+  "GetListKeyValueRefAddressKeyValue": "x1/RefAddress/GetListKeyValueRefAddressKeyValue",
+  "GetCustByCustIdLocalHost":  "x1/Cust/GetAllCustDataByCustId"
 }

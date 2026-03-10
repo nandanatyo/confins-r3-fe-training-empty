@@ -1,0 +1,68 @@
+{
+  "title": "Lookup Bank Training",
+  "sectionTitle": "Search",
+  "component": [
+    {
+      "type": "textbox",
+      "name": "bank_Name",
+      "id": "BankName",
+      "value": "",
+      "label": "Bank Name",
+      "placeholder":  "Search for Bank"
+    },
+    {
+      "type": "textbox",
+      "name": "bank_Branch",
+      "id": "BankBranch",
+      "value": "",
+      "label": "Bank Branch",
+      "placeholder":  "Search for Bank"
+    }
+  ],
+  "headerList": [
+    {
+      "type": "text",
+      "position": "left",
+      "label": "Bank Name",
+      "name":  "BANK_NAME"
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "label": "Bank Branch",
+      "name": "BANK_BRANCH"
+    },
+    {
+      "type": "label",
+      "position": "center",
+      "label":  "Select"
+    }
+  ],
+  "bodyList": [
+    {
+      "type": "text",
+      "position": "left",
+      "property": "BankName"
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "BankBranch"
+    },
+    {
+      "type": "action",
+      "position": "center",
+      "action": [
+        {
+          "type": "select",
+          "property":  "RefBankId"
+        }
+      ]
+    }
+  ],
+  "querystring": {
+    "name": "SearchBankCust"
+  },
+  "propertyId": "BankName",
+  "propertyName":  "BankName"
+}

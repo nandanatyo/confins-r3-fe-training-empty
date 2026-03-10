@@ -143,7 +143,7 @@
       "action": [
         {
           "type": "edit",
-          "path": "/customer/customer-add",
+          "path": "/customer/customer-edit",
           "param": [
             {
               "type": "CustId",
