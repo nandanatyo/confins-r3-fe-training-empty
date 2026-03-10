@@ -13,7 +13,7 @@ import { ProductEditComponent } from './product-edit/product-edit.component';
     ProductPagingComponent,
     ProductViewComponent,
     ProductAddComponent,
-    ProductEditComponent
+    ProductEditComponent,
   ],
   imports: [
     CommonModule,

@@ -1,0 +1,126 @@
+{
+  "title": "Product Pagination",
+  "sectionTitle": "Search Product Training",
+  "exportExcel": false,
+  "querystring": {
+    "name": "SearchProduct"
+  },
+  "component": [
+    {
+      "type": "textbox",
+      "label": "Product Name",
+      "name": "p.PRODUCT_NAME",
+      "id": "ProductNameId",
+      "placeholder": "Enter Product Name",
+      "datatype": "text"
+    },
+    {
+      "type": "textbox",
+      "label": "Product Code",
+      "name": "p.PRODUCT_CODE",
+      "id": "ProductCodeId",
+      "placeholder": "Enter Product Code",
+      "datatype": "text"
+    },
+    {
+      "type": "textbox",
+      "label": "Category",
+      "name": "pc.CATEGORY_NAME",
+      "id": "CategoryNameId",
+      "placeholder": "Enter Category",
+      "datatype": "text"
+    }
+  ],
+  "headerList": [
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Product Code",
+      "name": "p.PRODUCT_CODE"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Product Name",
+      "name": "p.PRODUCT_NAME"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Category",
+      "name": "pc.CATEGORY_NAME"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Price",
+      "name": "p.PRICE"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Stock",
+      "name": "p.STOCK"
+    },
+    {
+      "type": "label",
+      "position": "center",
+      "label": "Action"
+    }
+  ],
+  "bodyList": [
+    {
+      "type": "link",
+      "position": "center",
+      "property": "ProductCode",
+      "target": "_self",
+      "path": "/product-uc/product-uc-view",
+      "param": [
+        {
+          "type": "ProductCode",
+          "property": "ProductCode"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "ProductName"
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "Category"
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "Price"
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "Stock"
+    },
+    {
+      "type": "action",
+      "position": "center",
+      "action": [
+        {
+          "type": "edit",
+          "path": "/product/product-add",
+          "param": [
+            {
+              "type": "ProductId",
+              "property": "ProductId"
+            },
+            {
+              "type": "mode",
+              "property": "edit"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -41,6 +41,10 @@ export const Full_ROUTES: Routes = [
     path: PathConstant.CUSTOMER,
     loadChildren: () => import('app/components/customer/customer.module').then(m => m.CustomerModule)
   },
+  {
+    path: PathConstant.PRODUCT_UC,
+    loadChildren: () => import('app/components/product-uc/product-uc.module').then(m => m.ProductUcModule)
+  },
   
   
 
