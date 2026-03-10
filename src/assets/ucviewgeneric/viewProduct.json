@@ -1,0 +1,78 @@
+{
+  "title": "Product View",
+  "subsection": [
+    {
+      "subSectionId": "ProductCode",
+      "subSectionTitle": "Product View",
+      "mainInfoPath": "/Generic/GetDataViewBySQL",
+      "mainInfo": [
+        {
+          "label": "Product Code",
+          "type": "text",
+          "position": "left",
+          "property": "ProductCode"
+        },
+        {
+          "label": "Product Name",
+          "type": "text",
+          "position": "left",
+          "property": "ProductName"
+        },
+        {
+          "label": "Stock",
+          "type": "text",
+          "position": "left",
+          "property": "Stock"
+        },
+        {
+          "label": "Price",
+          "type": "text",
+          "position": "left",
+          "property": "Price"
+        },
+        {
+          "label": "Category Name",
+          "type": "text",
+          "position": "left",
+          "property": "Category"
+        }
+      ],
+      "gridViews": [
+        {
+          "getData": {
+            "environment": "LocalHostBE",
+            "apiPath": "x1/Product/GetProductByProductCode",
+            "customObjName": "CategoryName",
+            "reqObj": [
+              {
+                "propName": "code",
+                "propValue": "ProductCode"
+              }
+            ]
+          },
+          "tableInput": {
+            "isSeq": false,
+            "headerList": [
+              {
+                "type": "sort",
+                "position": "left",
+                "label": "Name",
+                "name": "CategoryName"
+              }
+            ],
+            "bodyList": [
+              {
+                "type": "text",
+                "position": "left",
+                "property": "CategoryName"
+              }
+            ]
+          }
+        }
+      ],
+      "querystring": {
+        "name": "ViewProduct"
+      }
+    }
+  ]
+}

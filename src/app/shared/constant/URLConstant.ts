@@ -1352,9 +1352,7 @@ export class URLConstant {
   public static GetMultiLangDictionary = this.env.FoundationR3Url + urlConstant.GetMultiLangDictionary;
 
 
-  //
-
-
+  // Product
   public static GetAllProduct = this.env.LocalHostBE + urlConstant.GetAllProduct;
   public static AddProduct = this.env.LocalHostBE + urlConstant.AddProduct;
   public static GetProductByProductCode = this.env.LocalHostBE + urlConstant.GetProductByProductCode;
@@ -1362,4 +1360,11 @@ export class URLConstant {
   // Category
   public static GetAllCategories = this.env.LocalHostBE + urlConstant.GetAllCategories;
   public static GetCategoryByCategoryId = this.env.LocalHostBE + urlConstant.GetAllCategoryByCategoryId;
+
+  // Customer
+  public static AddEditCustomer = this.env.LocalHostBE + urlConstant.AddEditCustomer;
+  public static GetAllIdentityType = this.env.LocalHostBE + urlConstant.GetAllIdentityType;
+  public static GetAllCust = this.env.LocalHostBE + urlConstant.GetCustData;
+  public static GetListKeyValueRefAddressKeyValue = this.env.LocalHostBE + urlConstant.GetListKeyValueRefAddressKeyValue;
+  public static GetCustByCustIdLocal = this.env.LocalHostBE + urlConstant.GetCustByCustIdLocal;
 }

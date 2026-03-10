@@ -7,6 +7,7 @@ import { MatchHeightModule } from "../shared/directives/match-height.directive";
 import { TagInputModule } from 'ngx-chips';
 import { UiSwitchModule } from 'ngx-ui-switch';
 import { AdInsSharedModule } from './adins-module/adins-shared.module';
+import { ProductViewComponent } from './product-uc/product-view/product-view.component';
 
 @NgModule({
     imports: [
@@ -21,6 +22,6 @@ import { AdInsSharedModule } from './adins-module/adins-shared.module';
         UiSwitchModule
     ],
     declarations: [
-    ]
+  ]
 })
 export class UIComponentsModule { }
