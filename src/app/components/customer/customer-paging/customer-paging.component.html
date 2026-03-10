@@ -1,1 +1,10 @@
-<p>customer-paging works!</p>
+<div class="card" style="background-color: whitesmoke">
+  <div class="d-flex justify-content-between alignt-items-center m-3">
+    <h1>Customer Paging</h1>
+    <button class="btn btn-raised" (click)="Add()">Add Customer</button>
+  </div>
+  <!--paging section-->
+  <div>
+    <lib-ucpaging [searchObj]="inputPagingObj"> </lib-ucpaging>
+  </div>
+</div>

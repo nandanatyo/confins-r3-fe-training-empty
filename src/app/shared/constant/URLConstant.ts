@@ -8,6 +8,12 @@ export class URLConstant {
         return _env || _environment;
     }
 
+    // CUSTOMER
+    public static AddEditCustomer = this.env.LocalHostBE + urlConstant.AddEditCustomer;
+    public static GetAllIdentityTypes = this.env.LocalHostBE + urlConstant.GetAllIdentityType;
+    public static GetCustByCustIdLocalHost = this.env.LocalHostBE + urlConstant.GetCustByIdWithAddres;
+    public static GetListKeyValueRefAddressKeyValue = this.env.LocalHostBE + urlConstant.GetListKeyValueRefAddressKeyValue 
+
     // CATEGORY
     public static GetAllCategory = this.env.LocalHostBE + urlConstant.GetAllCategory;
 

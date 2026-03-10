@@ -1,4 +1,8 @@
 {
+    "GetListKeyValueRefAddressKeyValue":"/v1/RefAddr/GetListKeyValueRefAddressKeyValue",
+    "GetAllIdentityType":"/v1/RefIdentityType/GetAllRefIdentityType",
+    "AddEditCustomer":"/v1/Cust/action",
+    "GetCustByIdWithAddres" : "/v1/Cust/GetAllCustDataByCustId",
     "GetProductByProductCode": "v1/Product/GetProductByProductCode",
     "AddProduct": "v1/Product/action",
     "GetAllCategory": "v1/Category/GetAllCategory",

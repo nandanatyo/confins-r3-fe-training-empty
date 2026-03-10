@@ -1,5 +1,11 @@
 export class PathConstant {
     // Notes: data yang di CombinePath itu arti ny ada lebih dari 1 Const dan ada /
+    // Product uc
+    public static PRODUCT_UC = "product-uc";
+    public static PRODUCT_UC_PAGING = "product-uc-paging";
+    public static PRODUCT_UC_VIEW = "product-uc-view";
+    
+
     // Product
     public static PRODUCT_PAGING = "product-paging";
     public static PRODUCT = "product";
@@ -10,6 +16,8 @@ export class PathConstant {
     // Customer
     public static CUSTOMER_PAGING = "customer-paging";
     public static CUSTOMER = "customer";
+    public static CUSTOMER_VIEW = "customer-view";
+    public static CUSTOMER_ADD = "customer-add";
 
     // layout-routes
     //#region layout-routes

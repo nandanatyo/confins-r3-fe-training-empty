@@ -3,6 +3,10 @@ import { PathConstant } from "./PathConstant";
 
 export class NavigationConstant {
 
+    //Product UC
+    public static PRODUCT_UC_PAGING = "/" + PathConstant.PRODUCT_UC + "/" + PathConstant.PRODUCT_UC_PAGING; //'/Product-UC/Product-UC-Paging'
+    public static PRODUCT_UC_VIEW = "/" + PathConstant.PRODUCT_UC + "/" + PathConstant.PRODUCT_UC_VIEW; //'/Product-UC/Product-UC-View'
+
     //Product
     public static PRODUCT_PAGING = "/" + PathConstant.PRODUCT + "/" + PathConstant.PRODUCT_PAGING; //'/Product/Product-Paging'
     public static PRODUCT_VIEW = "/" + PathConstant.PRODUCT + "/" + PathConstant.PRODUCT_VIEW; //'/Product/Product-View'
@@ -11,7 +15,9 @@ export class NavigationConstant {
 
     //Customer
     public static CUSTOMER_PAGING = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_PAGING; //'/Customer/Customer-Paging'
-
+    public static CUSTOMER_VIEW = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_VIEW; //'/Customer/Customer-View'
+    public static CUSTOMER_ADD = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_ADD; //'/Customer/Customer-Add'
+    
     public static DASHEMPTY = "/" + PathConstant.LR_DASHBOARD + "/" + PathConstant.DASHEMPTY; //'/Dashboard/Dash-Empty'
     public static DASHBOARD = "/" + PathConstant.LR_DASHBOARD + "/" + PathConstant.DASHBOARD; //'/Dashboard/Dash-Board'
     public static BACK_TO_PAGING = '..' + "/" + PathConstant.PAGING; //'../Paging'

@@ -1,20 +1,20 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { CustomerPagingComponent } from './customer-paging.component';
+import { ProductUcViewComponent } from './product-uc-view.component';
 
-describe('CustomerPagingComponent', () => {
-  let component: CustomerPagingComponent;
-  let fixture: ComponentFixture<CustomerPagingComponent>;
+describe('ProductUcViewComponent', () => {
+  let component: ProductUcViewComponent;
+  let fixture: ComponentFixture<ProductUcViewComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [ CustomerPagingComponent ]
+      declarations: [ ProductUcViewComponent ]
     })
     .compileComponents();
   });
 
   beforeEach(() => {
-    fixture = TestBed.createComponent(CustomerPagingComponent);
+    fixture = TestBed.createComponent(ProductUcViewComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });
