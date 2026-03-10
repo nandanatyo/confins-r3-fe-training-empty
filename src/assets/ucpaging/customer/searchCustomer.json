@@ -76,7 +76,7 @@
             "isSelectOne": "false",
             "isFormURL": "true",
             "url": "",
-            "path": "/RefIdentityType/GetAllRefIdentityTypes",
+            "path": "/x1/RefIdentityType/GetAllRefIdentityTypes",
             "customObjName": "IdentityTypeList",
             "customerKeyName": "RefIdentityTypeCode",
             "customerKeyValue": "RefIdentityTypeName",

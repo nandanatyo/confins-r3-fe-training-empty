@@ -496,6 +496,8 @@ export class NavigationConstant {
     //Customer
     public static CUSTOMER = "/" + PathConstant.CUSTOMER;
     public static CUSTOMER_PAGING = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_PAGING;
+    public static CUSTOMER_VIEW = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_VIEW;
+    public static CUSTOMER_ADD = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_ADD;
 
     //UC Product
     public static UC_PRODUCT = "/" + PathConstant.UC_PRODUCT;

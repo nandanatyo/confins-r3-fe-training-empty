@@ -1,6 +1,8 @@
 import { Router } from '@angular/router';
 import { UcPagingObj } from 'app/shared/model/uc-paging-obj.model';
 import { Component, OnInit } from '@angular/core';
+import { AdInsHelper } from 'app/shared/AdInsHelper';
+import { NavigationConstant } from 'app/shared/NavigationConstant';
 
 @Component({
   selector: 'app-customer-paging',
@@ -8,7 +10,7 @@ import { Component, OnInit } from '@angular/core';
   styleUrls: ['./customer-paging.component.css']
 })
 export class CustomerPagingComponent implements OnInit {
-  inputPagingObj : UcPagingObj = new UcPagingObj();
+  inputPagingObj: UcPagingObj = new UcPagingObj();
 
   constructor(private router: Router) { }
 
@@ -17,8 +19,8 @@ export class CustomerPagingComponent implements OnInit {
     this.inputPagingObj.pagingJson = "./assets/ucpaging/customer/searchCustomer.json"
   }
 
-  Add(){
-
+  Add() {
+    AdInsHelper.RedirectUrl(this.router, [NavigationConstant.CUSTOMER_ADD])
   };
 
 }
