@@ -75,8 +75,22 @@ export class CustomerEditComponent implements OnInit {
             Gender: response.Gender,
             IsMarried: response.IsMarried,
             RefIdentityTypeId: response.RefIdentityTypeId,
-            ListCustAddrs: response.CustAddrs
           })
+          // biar ga harus milih Bank baru tiap edit
+          this.lookupInput.nameSelect = response.BankName
+
+          const addressFormArray = this.FormCustomer.get('AddressList') as FormArray;
+          addressFormArray.clear();
+
+          if (response.CustAddrs && response.CustAddrs.length > 0) {
+            response.CustAddrs.forEach((addr: any) => {
+              const addressGroup = this.fb.group({
+                RefAddrId: [addr.RefAddrId],
+                Address: [addr.Address]
+              });
+              addressFormArray.push(addressGroup);
+            });
+          }
         })
     }
   }

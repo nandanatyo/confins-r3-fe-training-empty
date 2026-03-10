@@ -1000,7 +1000,7 @@
   "GetProductByProductCode": "x1/Product/GetProductByCode",
   "DeleteProduct": "x1/Product/DeleteProduct",
   "AddCustomer": "x1/Cust/AddCustAndCustAddr",
-  "EditCustomer": "x1/Cust/EditCust",
+  "EditCustomer": "x1/Cust/EditCustAndCustAddr",
   "GetAllIdentityType": "x1/RefIdentityType/GetAllRefIdentityType",
   "GetListKeyValueRefAddressKeyValue": "x1/RefAddress/GetListKeyValueRefAddressKeyValue",
   "GetCustByCustIdLocalHost":  "x1/Cust/GetAllCustDataByCustId"
