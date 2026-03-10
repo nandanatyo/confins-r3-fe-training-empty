@@ -1356,4 +1356,10 @@ export class URLConstant {
   public static GetAllCategories = this.env.LocalHostBE + urlConstant.GetAllCategories;
   public static AddEditProduct = this.env.LocalHostBE + urlConstant.AddEditProduct;
   public static GetProductByProductCode = this.env.LocalHostBE + urlConstant.GetProductByProductCode;
+
+  // Customer
+  public static AddEditCustomer = this.env.LocalHostBE + urlConstant.AddEditCustomer;
+  public static GetAllIdentityTypes = this.env.LocalHostBE + urlConstant.GetAllIdentityTypes;
+  public static GetCustAndCustAddrByCustId = this.env.LocalHostBE + urlConstant.GetCustDataByCustId;
+  public static GetListKeyValueRefAddressKeyValue = this.env.LocalHostBE + urlConstant.GetListKeyValueRefAddressKeyValue;
 }
