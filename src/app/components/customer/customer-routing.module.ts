@@ -3,6 +3,7 @@ import { RouterModule, Routes } from '@angular/router';
 import { PathConstant } from '../../shared/PathConstant';
 import { CustomerPagingComponent } from './customer-paging/customer-paging.component';
 import { CustomerViewComponent } from './customer-view/customer-view.component';
+import { CustomerAddComponent } from './customer-add/customer-add.component';
 
 const routes: Routes = [
   {
@@ -10,6 +11,9 @@ const routes: Routes = [
   },
   {
   path: PathConstant.CUSTOMER_VIEW, component: CustomerViewComponent,
+  },
+  {
+    path: PathConstant.CUSTOMER_ADD, component: CustomerAddComponent,
   },
 ];
 

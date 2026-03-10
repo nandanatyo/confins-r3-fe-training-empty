@@ -1,5 +1,6 @@
 import * as _urlConstant from "../../../assets/urlConstant.json";
 import * as _environment from "../../../assets/config/enviConfig.json";
+import { url } from "inspector";
 
 const urlConstant = _urlConstant;
 export class URLConstant {
@@ -1362,7 +1363,12 @@ export class URLConstant {
 
   //Customer
   public static GetAllCust = this.env.LocalHostBE + urlConstant.GetCust;
+  public static AddEditCustomer = this.env.LocalHostBE + urlConstant.AddEditCustomer;
+  public static GetCustByCustIdLocalHost = this.env.LocalHostBE + urlConstant.GetCustByCustIdLocalHost;
 
   //Ref identity Type
-  public static GetAllRefIdentityType = this.env.LocalHostBE + urlConstant.GetAllRefIdentityType;
+  public static GetAllIdentityTypes = this.env.LocalHostBE + urlConstant.GetAllIdentityType;
+
+  //Ref Addr
+  public static GetListKeyValueRefAddressKeyValue = this.env.LocalHostBE + urlConstant.GetListKeyValueRefAddressKeyValue;
 }

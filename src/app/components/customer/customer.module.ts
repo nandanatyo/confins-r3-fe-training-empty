@@ -3,23 +3,36 @@ import { CommonModule } from '@angular/common';
 
 import { CustomerRoutingModule } from './customer-routing.module';
 import { CustomerPagingComponent } from './customer-paging/customer-paging.component';
-import { ReactiveFormsModule } from '@angular/forms';
+import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { UcpagingModule } from '@adins/ucpaging';
 import { CustomerViewComponent } from './customer-view/customer-view.component';
 import { UcviewgenericModule } from '@adins/ucviewgeneric';
+import { CustomerAddComponent } from './customer-add/customer-add.component';
+import { UcformModule } from '@adins/ucform';
+import { UcSubsectionModule } from '@adins/uc-subsection';
+import { UcShowErrorsModule } from '@adins/uc-show-errors';
+import { UclookupgenericModule } from '@adins/uclookupgeneric';
+import { UcTemplateModule } from '@adins/uctemplate';
 
 
 @NgModule({
   declarations: [
     CustomerPagingComponent,
-    CustomerViewComponent
+    CustomerViewComponent,
+    CustomerAddComponent
   ],
   imports: [
     CommonModule,
     CustomerRoutingModule,
-    ReactiveFormsModule,
     UcpagingModule,
-    UcviewgenericModule
+    UcformModule,
+    FormsModule,
+    ReactiveFormsModule,
+    UcviewgenericModule,
+    UcSubsectionModule,
+    UcShowErrorsModule,
+    UclookupgenericModule,
+    UcTemplateModule
   ]
 })
 export class CustomerModule { }
