@@ -37,6 +37,10 @@ export const Full_ROUTES: Routes = [
     path: PathConstant.ROOM,
     loadChildren: () => import('app/components/room/room.module').then(m => m.RoomModule)
   },
+    {
+    path: PathConstant.GUEST,
+    loadChildren: () => import('app/components/guest/guest.module').then(m => m.GuestModule)
+  },
   
 
   // dynamic import remote module

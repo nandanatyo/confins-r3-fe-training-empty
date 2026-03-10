@@ -497,4 +497,9 @@ export class NavigationConstant {
     public static ROOM_ADD = "/" + PathConstant.ROOM + "/" + PathConstant.ROOM_ADD;
     public static ROOM_EDIT = "/" + PathConstant.ROOM + "/" + PathConstant.ROOM_EDIT;
     public static ROOM_VIEW = "/" + PathConstant.ROOM + "/" + PathConstant.ROOM_VIEW;
+
+
+    //#region GUEST
+    public static GUEST_PAGING = "/" + PathConstant.GUEST + "/" + PathConstant.GUEST_PAGING;
+    //#endregion
 }

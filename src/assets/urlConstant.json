@@ -993,6 +993,7 @@
     "EditVendorFundingCoy": "/v1/Vendor/EditFundingCompany",
     "GetTaxScheme": "/v1/TaxCalculation/GetTaxSchemeHByTaxKindAndNationality",
     "GetMultiLangDictionary": "/v1/MultiLang/",
+    
     "GetAllRoom": "/x1/Room/GetAllRoom",
     "GetRoomByRoomNumber": "/x1/Room/GetRoomByRoomNumber",
     "AddRoom" : "/x1/Room/AddRoom",

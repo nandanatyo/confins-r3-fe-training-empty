@@ -1342,7 +1342,7 @@ export class URLConstant {
     //OCR 
     public static GetOCRKTPData = this.env.FoundationR3Url + urlConstant.GetOCRKTPData;
     public static GetOCRNPWPData = this.env.FoundationR3Url + urlConstant.GetOCRNPWPData;
-    
+      
     //#region IDENTITY PROVIDER
     public static GetIdentityProviders = this.env.FoundationR3Url + urlConstant.GetIdentityProviders;
     //#endregion
@@ -1357,4 +1357,7 @@ export class URLConstant {
     public static GetRoomByRoomNumber = this.env.localHostBE + urlConstant.GetRoomByRoomNumber;
     public static AddRoom = this.env.localHostBE + urlConstant.AddRoom;
     public static EditRoom = this.env.localHostBE + urlConstant.EditRoom;
+
+    //GUEST
+    public static 
 }
