@@ -495,11 +495,14 @@ export class NavigationConstant {
     public static PRODUCT_VIEW = "/" + PathConstant.PRODUCT + "/" + PathConstant.PRODUCT_VIEW;
     public static PRODUCT_ADD = "/" + PathConstant.PRODUCT + "/" + PathConstant.PRODUCT_ADD;
     public static PRODUCT_EDIT = "/" + PathConstant.PRODUCT + "/" + PathConstant.PRODUCT_EDIT;
+    public static PRODUCT_UC_PAGING = "/" + PathConstant.PRODUCT_UC + "/" + PathConstant.PRODUCT_UC_PAGING;
+    public static PRODUCT_UC_VIEW = "/" + PathConstant.PRODUCT_UC + "/" + PathConstant.PRODUCT_UC_VIEW;
     //#endregion
 
     //#region CUSTOMER
     public static CUSTOMER_MANAGEMENT = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_PAGING;
-    public static CUSTOMER_PAGING = "/" + PathConstant.PRODUCT + "/" + PathConstant.PRODUCT_PAGING;
+    public static CUSTOMER_PAGING = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_PAGING;
+    public static CUSTOMER_VIEW = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_VIEW;
     //#endregion
 
 

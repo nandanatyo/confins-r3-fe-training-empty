@@ -16,6 +16,17 @@ export const ROUTES: RouteInfo[] = [
     Params: [],
   },
   {
+    Path: NavigationConstant.PRODUCT_UC_PAGING,
+    Title: "Product Management (UC)",
+    Icon: "ft-user",
+    Class: "",
+    Badge: "",
+    BadgeClass: "",
+    IsExternalLink: false,
+    Submenu: [],
+    Params: [],
+  },
+  {
     Path: NavigationConstant.CUSTOMER_MANAGEMENT,
     Title: "Customer Management",
     Icon: "ft-user",

@@ -1,0 +1,124 @@
+{
+  "title": "Product Pagination",
+  "sectionTitle": "Search Product",
+  "exportExcel": false,
+  "querystring": {
+    "name": "SearchProduct"
+  },
+  "component": [
+    {
+      "type": "textbox",
+      "name": "p.PRODUCT_CODE",
+      "id": "ProductCode",
+      "label": "Product Code",
+      "placeholder": "Enter Product Code",
+      "datatype": "text"
+    },
+    {
+      "type": "textbox",
+      "name": "p.PRODUCT_NAME",
+      "id": "ProductName",
+      "label": "Product Name",
+      "placeholder": "Enter Product Name",
+      "datatype": "text"
+    },
+    {
+      "type": "textbox",
+      "name": "p.PRICE",
+      "id": "Price",
+      "label": "Product Price",
+      "placeholder": "Enter Product Price",
+      "datatype": "decimal"
+    },
+    {
+      "type": "textbox",
+      "name": "p.STOCK",
+      "id": "Stock",
+      "label": "Product Stock",
+      "placeholder": "Enter Product Stock",
+      "datatype": "decimal"
+    }
+  ],
+  "headerList": [
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Product Code",
+      "name": "PRODUCT_CODE"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Product Name",
+      "name": "PRODUCT_NAME"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Price",
+      "name": "PRICE"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Stock",
+      "name": "STOCK"
+    },
+    {
+      "type": "label",
+      "position": "center",
+      "label": "Action"
+    }
+  ],
+  "bodyList": [
+    {
+      "type": "link",
+      "postion": "center",
+      "property": "ProductCode",
+      "target": "_self",
+      "path": "/product-uc/product-uc-view",
+      "param": [
+        {
+          "type": "ProductCode",
+          "property": "ProductCode"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "postion": "center",
+      "property": "ProductName"
+    },
+    {
+      "type": "text",
+      "postion": "right",
+      "property": "Price"
+    },
+    {
+      "type": "text",
+      "postion": "right",
+      "property": "Stock"
+    },
+    {
+      "type": "action",
+      "postion": "center",
+      "actions": [
+        {
+          "type": "edit",
+          "path": "/product/product-uc-edit",
+          "param": [
+            {
+              "type": "ProductCode",
+              "property": "ProductCode"
+            }
+          ]
+        },
+        {
+          "type": "mode",
+          "property": "Edit"
+        }
+      ],
+      "icon": "ft-edit-2"
+    }
+  ]
+}
