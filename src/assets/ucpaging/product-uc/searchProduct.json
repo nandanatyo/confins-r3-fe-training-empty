@@ -101,7 +101,7 @@
       "position": "left",
       "property": "ProductCode",
       "target": "_self",
-      "path": "/product-uc/product-uc-view",
+      "path": "/product-uc/product-uc-  view",
       "param": [
         {
           "type": "ProductCode",

@@ -1,4 +1,7 @@
+import { ReqListCustAddrObj } from "./req-list-cust-addr-obj.model";
+
 export class ReqAddEditCustObj {
+
   CustId: number;
   CustFullName: string;
   Dob: Date;
@@ -9,6 +12,8 @@ export class ReqAddEditCustObj {
   Gender: string;
   IsMarried: boolean;
   RefIdentityTypeId: number;
+
+  ListCustAddr: ReqListCustAddrObj;
 
   constructor() {
     this.CustId = 0;
@@ -21,5 +26,7 @@ export class ReqAddEditCustObj {
     this.Gender = "";
     this.IsMarried = false;
     this.RefIdentityTypeId = 0;
+
+    this.ListCustAddr = new ReqListCustAddrObj();
   }
 }

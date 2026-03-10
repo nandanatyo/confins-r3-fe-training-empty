@@ -1,22 +1,22 @@
 {
-  "title": "Lookup Bank - Training",
+  "title": "Look Up Bank - Training",
   "sectionTitle": "Search",
   "component": [
     {
       "type": "textbox",
-      "name": "bank_Name",
+      "name": "BANK_NAME",
       "id": "BankName",
       "value": "",
       "label": "Bank Name",
-      "placeholder": "Insert Bank Name"
+      "placeholder": "Enter Bank Name"
     },
     {
       "type": "textbox",
-      "name": "bank_Branch",
+      "name": "BANK_BRANCH",
       "id": "BankBranch",
       "value": "",
       "label": "Bank Branch",
-      "placeholder": "Insert Bank Branch"
+      "placeholder": "Enter Bank Branch"
     }
   ],
   "headerList": [
@@ -35,7 +35,7 @@
     {
       "type": "label",
       "position": "center",
-      "label": "Select",
+      "label": "Select"
     }
   ],
   "bodyList": [
@@ -60,10 +60,9 @@
       ]
     }
   ],
- 
-  "queryString": {
-  "name": "SearchBankCust"
+  "querystring": {
+    "name": "SearchBankCust"
   },
-  "propertyId": "BankName",
+  "propertyId": "RefBankId",
   "propertyName": "BankName"
 }
