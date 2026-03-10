@@ -23,6 +23,8 @@ import { ProductPagingComponent } from './product/product-paging/product-paging.
     ],
     declarations: [
     //   ProductPagingComponent
-    ]
+    
+    // CustomerViewComponent
+  ]
 })
 export class UIComponentsModule { }

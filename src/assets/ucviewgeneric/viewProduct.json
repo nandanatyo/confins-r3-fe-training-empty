@@ -1,0 +1,105 @@
+{
+  "title": "Product View",
+  "subsection": [
+    {
+      "subsectionId": "ProductId",
+      "subsectionTitle": "Product Information",
+      "mainInfoPath": "/Generic/GetDataViewBySQL",
+      "mainInfo": [
+        {
+          "label": "Product Code",
+          "type": "text",
+          "position": "left",
+          "property": "ProductCode"
+        },
+        {
+          "label": "Product Name",
+          "type": "text",
+          "position": "left",
+          "property": "ProductName"
+        },
+        {
+          "label": "Price",
+          "type": "text",
+          "position": "left",
+          "property": "Price"
+        },
+        {
+          "label": "Stock",
+          "type": "text",
+          "position": "left",
+          "property": "Stock"
+        }
+      ],
+      "gridViews": [
+        {
+          "getData": {
+            "environment": "LocalHostBE",
+            "apiPath": "v1/Product/GetProductGridById",
+            "customObjName": "ListProductsObj",
+            "reqObj": [
+              {
+                "propName": "id",
+                "propValue": "ProductId"
+              }
+            ]
+          },
+          "tableInput": {
+            "isSeq": false,
+            "headerList": [
+              {
+                "type": "sort",
+                "position": "left",
+                "label": "Product Code",
+                "name": "ProductCode"
+              },
+              {
+                "type": "sort",
+                "position": "left",
+                "label": "Product Name",
+                "name": "ProductName"
+              },
+              {
+                "type": "sort",
+                "position": "left",
+                "label": "Price",
+                "name": "Price"
+              },
+              {
+                "type": "sort",
+                "position": "left",
+                "label": "Stock",
+                "name": "Stock"
+              }
+            ],
+            "bodyList": [
+              {
+                "type": "text",
+                "position": "left",
+                "property": "ProductCode"
+              },
+              {
+                "type": "text",
+                "position": "left",
+                "property": "ProductName"
+              },
+              {
+                "type": "text",
+                "position": "left",
+                "property": "Price"
+              },
+              {
+                "type": "text",
+                "position": "left",
+                "property": "Stock"
+              }
+            ]
+          }
+        }
+      ],
+      "querystring": {
+        "name": "ViewProduct"
+      }
+    }
+  ]
+}
