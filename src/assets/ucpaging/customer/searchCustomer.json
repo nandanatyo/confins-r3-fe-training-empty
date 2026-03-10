@@ -1,0 +1,165 @@
+{
+    "title":"Customer Paging",
+    "sectionTitle": "Customer Paging",
+    "exportExcel": "false",
+    "querystring": {
+        "name": "SearchCustomer"
+    },
+    "component":[
+        {
+            "type": "textbox",
+            "label": "Customer Name",
+            "name": "c.CUST_FULL_NAME",
+            "id": "customerNameId",
+            "placeholder": "Input Full Name",
+            "datatype" : "text"
+        },
+        {
+            "type": "dropdown",
+            "label": "Gender",
+            "name": "c.GENDER",
+            "id": "genderId",
+            "ddlType": "all",
+            "isSelectOne": "false",
+            "items": [
+                {
+                    "key": "F",
+                    "value": "Female"
+                },
+                {
+                    "key": "M",
+                    "value": "Male"
+                }
+            ]
+        },
+        {
+            "type": "textbox",
+            "label": "ID Number",
+            "name": "c.ID_NO",
+            "id": "idNoId",
+            "placeholder": "Input ID Number",
+            "datatype" : "text"
+        },
+        {
+            "type": "datepicker",
+            "label": "Date of Birth",
+            "name": "TO_CHAR(c.DOB,'MM-DD-YYYY')",
+            "id": "dobId",
+            "value": "",
+            "restriction": "EQ",
+            "datatype" : "date"
+        },
+        {
+            "type": "dropdown",
+            "label": "Marriage Status",
+            "name": "c.IS_MARRIED",
+            "id": "marriageStatusId",
+            "ddlType": "all",
+            "isSelectOne": "false",
+            "items": [
+                {
+                    "key": "true",
+                    "value": "Yes"
+                },
+                {
+                    "key": "false",
+                    "value": "No"
+                }
+            ]
+        }
+    ],
+    "headerList": [
+        {
+            "type" : "sort",
+            "position": "left",
+            "label": "Customer Name",
+            "name":"c.CUST_FULL_NAME"
+        },
+        {
+            "type" : "sort",
+            "position": "center",
+            "label": "Date of Birth",
+            "name":"c.DOB"
+        },
+        {
+            "type" : "sort",
+            "position": "center",
+            "label": "ID Number",
+            "name":"c.ID_NO"
+        },
+        {
+            "type" : "sort",
+            "position": "center",
+            "label": "Gender",
+            "name":"c.GENDER"
+        },
+                {
+            "type" : "sort",
+            "position": "center",
+            "label": "Marriage Status",
+            "name":"c.IS_MARRIED"
+        },
+        {
+            "type" : "label",
+            "position": "center",
+            "label": "Action"
+        }
+
+    ],
+    "bodyList": [
+        {
+            "type": "link",
+            "position": "left",
+            "property" : "CustFullName",
+            "target": "_self",
+            "path": "/customer/customer-view",
+            "param": [
+                {
+                    "type": "CustId",
+                    "property": "CustId"
+                }
+            ]
+        },
+        {
+            "type": "text",
+            "position":"center",
+            "property": "DOB"
+        },
+        {
+            "type": "text",
+            "position":"center",
+            "property": "IdNo"
+        },
+        {
+            "type": "text",
+            "position":"center",
+            "property": "Gender"
+        },
+        {
+            "type": "text",
+            "position":"center",
+            "property": "IsMarried"
+        },
+        {
+            "type": "action",
+            "position":"center",
+            "action": [
+                {
+                    "type" : "edit",
+                    "path": "/customer/customer-add",
+                    "param":[
+                        {
+                            "type": "CustId",
+                            "property" : "CustId"
+                        },
+                        {
+                            "type":"mode",
+                            "property": "edit"
+                        }
+                    ],
+                    "icon": "ft-edit-2"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,120 @@
+{
+    "title":"Product Paging",
+    "sectionTitle": "Product Paging",
+    "exportExcel": "false",
+    "querystring": {
+        "name": "SearchProduct"
+    },
+    "component":[
+        {
+            "type": "textbox",
+            "label": "Product Name",
+            "name": "p.PRODUCT_NAME",
+            "id": "productName",
+            "placeholder": "Input Product Name",
+            "datatype" : "text"
+        },
+        {
+            "type": "textbox",
+            "label": "Product Code",
+            "name": "p.PRODUCT_CODE",
+            "id": "productCode",
+            "placeholder": "Input Product Code",
+            "datatype" : "text"
+        }
+    ],
+    "headerList": [
+        {
+            "type" : "sort",
+            "position": "left",
+            "label": "Product Name",
+            "name":"p.PRODUCT_NAME"
+        },
+        {
+            "type" : "sort",
+            "position": "center",
+            "label": "Stock",
+            "name":"p.STOCK"
+        },
+        {
+            "type" : "sort",
+            "position": "right",
+            "label": "Price",
+            "name":"p.PRICE"
+        },
+        {
+            "type" : "sort",
+            "position": "center",
+            "label": "Sub Category",
+            "name":"c.CATEGORY_NAME"
+        },
+        {
+            "type" : "sort",
+            "position": "center",
+            "label": "Category",
+            "name":"pc.CATEGORY_NAME"
+        },
+        {
+            "type" : "label",
+            "position": "center",
+            "label": "Action"
+        }
+
+    ],
+    "bodyList": [
+        {
+            "type": "link",
+            "position": "left",
+            "property" : "ProductName",
+            "target": "_self",
+            "path": "/product/product-view",
+            "param": [
+                {
+                    "type": "ProductCode",
+                    "property": "ProductCode"
+                }
+            ]
+        },
+        {
+            "type": "text",
+            "position":"center",
+            "property": "Stock"
+        },
+        {
+            "type": "decimal",
+            "position":"right",
+            "property": "Price"
+        },
+        {
+            "type": "text",
+            "position":"center",
+            "property": "SubCategory"
+        },
+        {
+            "type": "text",
+            "position":"center",
+            "property": "Category"
+        },
+        {
+            "type": "action",
+            "position":"center",
+            "action": [
+                {
+                    "type" : "edit",
+                    "path": "/product/product-view",
+                    "param":[
+                        {
+                            "type": "ProductCode",
+                            "property" : "ProductCode"
+                        },
+                        {
+                            "type":"mode",
+                            "property": "Edit"
+                        }
+                    ],
+                    "icon": "ft-edit-2"
+                }
+            ]
+        }
+    ]
+}

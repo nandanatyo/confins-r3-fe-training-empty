@@ -1,0 +1,89 @@
+{
+    "title": "Product View",
+    "subsection": [
+        {
+            "subSectionId": "ProductCode",
+            "subSectionTitle": "Product View",
+            "mainInfoPath": "/Generic/GetDataViewBySQL",
+            "mainInfo": [
+                {
+                    "label": "Product Name",
+                    "type": "text",
+                    "position": "left",
+                    "property": "ProductName"
+                },
+                {
+                    "label": "Stock",
+                    "type": "text",
+                    "position": "left",
+                    "property": "Stock"
+                },
+                {
+                    "label": "Price",
+                    "type": "text",
+                    "position": "left",
+                    "property": "Price"
+                },
+                {
+                    "label": "Sub-Category",
+                    "type": "text",
+                    "position": "left",
+                    "property": "SubCategory"
+                },
+                {
+                    "label": "Category",
+                    "type": "text",
+                    "position": "left",
+                    "property": "Category"
+                }
+            ],
+            "gridViews":[
+                {
+                    "getData": {
+                        "environment": "LocalHostBE",
+                        "apiPath": "/v1/Cust/GetProductByProductCode",
+                        "customObjName": "CustAddrs",
+                        "reqObj": [
+                            {
+                            "propName": "id",
+                            "propValue": "CustId"
+                            }
+                        ]
+                    },
+                    "tableInput": {
+                        "isSeq": false,
+                        "headerList": [
+                            {
+                            "type": "sort",
+                            "position": "left",
+                            "label": "Code",
+                            "name": "RefAddrCode"
+                            },
+                            {
+                            "type": "sort",
+                            "position": "left",
+                            "label": "Name",
+                            "name": "RefAddrName"
+                            }
+                        ],
+                        "bodyList": [
+                            {
+                            "type": "text",
+                            "position": "left",
+                            "property": "RefAddrCode"
+                            },
+                            {
+                            "type": "text",
+                            "position": "left",
+                            "property": "RefAddrName"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "querystring": {
+                "name": "ViewProduct"
+            }
+        }
+    ]
+}
