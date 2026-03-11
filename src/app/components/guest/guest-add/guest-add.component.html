@@ -1,0 +1,106 @@
+<div class="card" style="background-color: #f8fcff;">
+  <div class="card-header header-title">
+    <h1 class="card-title">Add Customer</h1>
+  </div>
+
+  <div class="card-body py-3">
+    <form class="form form-horizontal" [formGroup]="FormGuest" #enjiForm="ngForm" (ngSubmit)="FormGuest.valid && AddEditGuest()">
+
+      <lib-ucSubsection [id]="'formGuestId'" [title]="'Guest Information'" [panel]="'GuestInformation'"></lib-ucSubsection>
+
+      <div class="form-body p-3" id="GuestInformation">
+        <div class="form-group row">
+          <label class="col-md-4">Full Name</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="FullName" name="FullName"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormGuest.controls.FullName.invalid}">
+            <lib-uc-show-errors [control]="FormGuest.controls.FullName" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <div class="form-group row">
+          <label class="col-md-4">ID Number</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="IdNo" name="IdNo"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormGuest.controls.IdNo.invalid}">
+            <lib-uc-show-errors [control]="FormGuest.controls.IdNo" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <div class="form-group row">
+          <label class="col-md-4">Email</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="Email" name="Email"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormGuest.controls.Email.invalid}">
+            <lib-uc-show-errors [control]="FormGuest.controls.Email" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <div class="form-group row">
+          <label class="col-md-4">Phone</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="Phone" name="Phone"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormGuest.controls.Phone.invalid}">
+            <lib-uc-show-errors [control]="FormGuest.controls.Phone" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <div class="form-group row">
+          <label class="col-md-4">VIP Guest</label>
+          <div class="col-md-8">
+            <input type="checkbox" formControlName="IsVip" name="IsVip">
+          </div>
+        </div>
+
+        <div class="form-group row">
+          <label class="col-md-4">Address</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="Address" name="Address"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormGuest.controls.Address.invalid}">
+            <lib-uc-show-errors [control]="FormGuest.controls.Address" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <div class="form-group row">
+          <label class="col-md-4">Zipcode</label>
+          <div class="col-md-8">
+            <lib-uclookupgeneric [lookupInput]="lookupInput" [parentForm]="FormGuest" [identifier]="'lookupZipcodeQuiz'" [enjiForm]="enjiForm" (lookup)="GetLookupZipcodeValue($event)"></lib-uclookupgeneric>
+          </div>
+        </div>
+
+        <div class="form-group row">
+          <label class="col-md-4">Kecamatan</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="Kecamatan" name="Kecamatan" readonly
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormGuest.controls.Kecamatan.invalid}">
+            <lib-uc-show-errors [control]="FormGuest.controls.Kecamatan" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <div class="form-group row">
+          <label class="col-md-4">Kelurahan</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="Kelurahan" name="Kelurahan" readonly
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormGuest.controls.Kelurahan.invalid}">
+            <lib-uc-show-errors [control]="FormGuest.controls.Kelurahan" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <div class="form-group row">
+          <label class="col-md-4">City</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="City" name="City" readonly
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormGuest.controls.City.invalid}">
+            <lib-uc-show-errors [control]="FormGuest.controls.City" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <!--action-->
+        <div class="form-action text-right pt-3">
+          <button type="button" class="btn btn-raised btn-danger mr-1" (click)="BackToPaging()">Cancel</button>
+          <button type="submit" class="btn btn-raised btn-primary">Save</button>
+        </div>
+      </div>
+    </form>
+  </div>
+</div>
