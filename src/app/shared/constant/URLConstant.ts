@@ -1348,5 +1348,13 @@ export class URLConstant {
     //#endregion
 
     // MULTILANG
-    public static GetMultiLangDictionary = this.env.FoundationR3Url + urlConstant.GetMultiLangDictionary;
+  public static GetMultiLangDictionary = this.env.FoundationR3Url + urlConstant.GetMultiLangDictionary;
+
+  //Guest
+  public static GetAllGuests = this.env.LocalHostBE + urlConstant.GetAllGuests;
+  public static AddGuest = this.env.LocalHostBE + urlConstant.AddGuest;
+  public static GetGuestById = this.env.LocalHostBE + urlConstant.GetGuestById;
+  public static EditGuest = this.env.LocalHostBE + urlConstant.EditGuest;
+  public static DeleteGuest = this.env.LocalHostBE + urlConstant.DeleteGuest;
+  
 }

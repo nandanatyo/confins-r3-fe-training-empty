@@ -490,5 +490,11 @@ export class NavigationConstant {
     //#endregiom
 
 
-    public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
+  public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
+
+  // guestuc
+  public static GUESTUC_PAGING = "/" + PathConstant.GUESTUC + "/" + PathConstant.GUESTUC_PAGING;
+  public static GUESTUC_MANAGEMENT = "/" + PathConstant.GUESTUC + "/" + PathConstant.GUESTUC_PAGING;
+  public static GUESTUC_VIEW = "/" + PathConstant.GUESTUC + "/" + PathConstant.GUESTUC_VIEW;
+  public static GUESTUC_ADD = "/" + PathConstant.GUESTUC + "/" + PathConstant.GUESTUC_ADD;
 }

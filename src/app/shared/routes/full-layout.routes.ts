@@ -33,7 +33,10 @@ export const Full_ROUTES: Routes = [
     path: PathConstant.LR_INTEGRATION,
     loadChildren: () => import('app/integration/integration.module').then(m => m.IntegrationModule)
   },
-  
+  {
+    path: PathConstant.GUESTUC,
+    loadChildren: () => import('app/components/guestuc/guestuc.module').then(m => m.GuestucModule)
+  },
 
   // dynamic import remote module
 
