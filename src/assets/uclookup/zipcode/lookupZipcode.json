@@ -12,14 +12,6 @@
       },
       {
         "type": "textbox",
-        "name": "RZ.CITY",
-        "id": "Kota",
-        "value": "",
-        "label": "Kota",
-        "placeholder": "Kota"
-      },
-      {
-        "type": "textbox",
         "name": "RZ.AREA_CODE_2",
         "id": "Kelurahan",
         "value": "",
@@ -33,6 +25,14 @@
         "value": "",
         "label": "Kecamatan",
         "placeholder": "Kecamatan"
+      },
+      {
+        "type": "textbox",
+        "name": "RZ.CITY",
+        "id": "Kota",
+        "value": "",
+        "label": "Kota",
+        "placeholder": "Kota"
       }
     ],
     "querystring": {

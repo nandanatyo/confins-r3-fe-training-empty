@@ -1,98 +1,114 @@
 {
-  "title":"Lookup - Zip Code",
-  "sectionTitle": "Search",
+  "lookupId": "LookupZipcode",
+  "title": "Lookup Zipcode",
   "component": [
     {
+      "id": "zipcodeSearchId",
       "type": "textbox",
-      "name": "RZ.ZIPCODE",
-      "id": "ZipCode",
+      "label": "Zipcode",
+      "name": "ZIPCODE",
       "value": "",
-      "label": "Zip Code",
-      "placeholder": "Zip Code"
+      "placeholder": "Enter Zipcode",
+      "datatype": "text"
     },
     {
+      "id": "kelurahanSearchId",
       "type": "textbox",
-      "name": "RZ.AREA_CODE_2",
-      "id": "Kelurahan",
-      "value": "",
       "label": "Kelurahan",
-      "placeholder": "Kelurahan"
+      "name": "KELURAHAN",
+      "value": "",
+      "placeholder": "Enter Kelurahan",
+      "datatype": "text"
     },
     {
+      "id": "kecamatanSearchId",
       "type": "textbox",
-      "name": "RZ.AREA_CODE_1",
-      "id": "kecamatan",
-      "value": "",
       "label": "Kecamatan",
-      "placeholder": "Kecamatan"
+      "name": "KECAMATAN",
+      "value": "",
+      "placeholder": "Enter Kecamatan",
+      "datatype": "text"
+    },
+    {
+      "id": "citySearchId",
+      "type": "textbox",
+      "label": "City",
+      "name": "CITY",
+      "value": "",
+      "placeholder": "Enter City",
+      "datatype": "text"
     }
+    
   ],
   "querystring": {
     "name": "lookupZipcode"
   },
+  "orderby": null,
   "headerList": [
-      {
-          "type": "sort",
-          "position": "left",
-          "label": "City",
-          "name": "RZ.CITY"
-      },
-      {
-          "type": "sort",
-          "position": "left",
-          "label": "Kelurahan",
-          "name": "RZ.AREA_CODE_2"
-      },
-      {
-          "type": "sort",
-          "position": "left",
-          "label": "Kecamatan",
-          "name": "RZ.AREA_CODE_1"
-      },
-      {
-          "type": "sort",
-          "position": "left",
-          "label": "Zipcode",
-          "name": "RZ.ZIPCODE"
-      },
-      {
-          "type": "label",
-          "position": "center",
-          "label": "Action"
-      }
+    {
+      "type": "label",
+      "label": "Zipcode",
+      "position": "left",
+      "name": "ZIPCODE"
+    },
+    {
+      "type": "label",
+      "label": "Kelurahan",
+      "position": "left",
+      "name": "KELURAHAN"
+    },
+    {
+      "type": "label",
+      "label": "Kecamatan",
+      "position": "left",
+      "name": "KECAMATAN"
+    },
+    {
+      "type": "label",
+      "label": "City",
+      "position": "left",
+      "name": "CITY"
+    },
+    {
+      "type": "label",
+      "position": "center",
+      "label": "Select"
+    }
   ],
   "bodyList": [
-      {
-          "type": "text",
-          "position": "left",
-          "property": "City"
-      },
-      {
-          "type": "text",
-          "position": "left",
-          "property": "AreaCode2"
-      },
-      {
-          "type": "text",
-          "position": "left",
-          "property": "AreaCode1"
-      },
-      {
-          "type": "text",
-          "position": "left",
-          "property": "Zipcode"
-      },
-      {
-          "type": "action",
-          "position": "center",
-          "action": [
-              {
-                  "type": "select",
-                  "property": "Zipcode"
-              }
-          ]
-      }
+    {
+      "type": "text",
+      "position": "left",
+      "property": "Zipcode"
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "Kelurahan"
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "Kecamatan"
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "City"
+    },
+    {
+      "type": "action",
+      "position": "center",
+      "action": [
+        {
+          "type": "select",
+          "property": "ZipcodeId"
+        }
+      ]
+    }
   ],
   "propertyId": "Zipcode",
-  "propertyName": "Zipcode"
+  "propertyName": "Zipcode",
+  "environment": "FoundationR3Url",
+  "apiVersion": "v1"
 }

@@ -1349,4 +1349,12 @@ export class URLConstant {
 
     // MULTILANG
     public static GetMultiLangDictionary = this.env.FoundationR3Url + urlConstant.GetMultiLangDictionary;
+
+     //Guest
+    public static AddGuest = this.env.LocalHostBE + urlConstant.AddGuest;
+    public static EditGuest = this.env.LocalHostBE + urlConstant.EditGuest;
+    public static DeleteGuest = this.env.LocalHostBE + urlConstant.DeleteGuest;
+    public static GetGuestByGuestId = this.env.LocalHostBE + urlConstant.GetGuestByGuestId;
+
+
 }
