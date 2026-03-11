@@ -11,6 +11,7 @@ import { NavigationConstant } from 'app/shared/NavigationConstant';
 import { URLConstant } from 'app/shared/constant/URLConstant';
 import { ReqAddEditCustObj } from 'app/shared/model/customer/req-add-edit-cust-obj.model';
 import { InputLookupObj } from 'app/shared/model/input-lookup-obj.model';
+import { ReqCustAddr } from '../../../shared/model/customer/ReqCustAddr.model';
 
 @Component({
   selector: 'app-customer-add',
@@ -105,12 +106,20 @@ export class CustomerAddComponent implements OnInit {
     reqObj.Gender = this.FormCustomer.controls.Gender.value;
     reqObj.IsMarried = this.FormCustomer.controls.IsMarried.value;
     reqObj.RefIdentityTypeId = this.FormCustomer.controls.RefIdentityTypeId.value;
+    this.FormCustomer.controls.AddressList.value.forEach(e => {
+      var addr = new ReqCustAddr();
+      addr.CustId = this.CustId;
+      addr.RefAddrId = e.RefAddrId;
+      addr.Address = e.Address;
+      reqObj.listCustAddrs.ListCustAddr.push(addr);
+    })
 
     this.http.post(URLConstant.AddEditCustomer, reqObj, AdInsConstant.SpinnerOptions).subscribe(
       (response: any) => {
         this.toastr.successMessage(response.Message);
         AdInsHelper.RedirectUrl(this.router, [NavigationConstant.CUSTOMER_PAGING]);
-      })
+      }
+    )
   }
 
   BackToPaging() {
