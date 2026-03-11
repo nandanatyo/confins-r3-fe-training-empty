@@ -1,0 +1,95 @@
+{
+  "title": "Product View",
+  "subsection": [
+    {
+      "subSectionId": "ProductId",
+      "subSectionTitle": "Product Information",
+      "mainInfoPath": "/Generic/GetDataViewBySQL",
+      "mainInfo": [
+        {
+          "label": "Product Code",
+          "type": "text",
+          "position": "left",
+          "property": "ProductCode"
+        },
+        {
+          "label": "Product Name",
+          "type": "text",
+          "position": "left",
+          "property": "ProductName"
+        },
+        {
+          "label": "Price",
+          "type": "text",
+          "position": "left",
+          "property": "Price"
+        },
+        {
+          "label": "Stock",
+          "type": "text",
+          "position": "left",
+          "property": "Stock"
+        },
+        {
+          "label": "Category Name",
+          "type": "text",
+          "position": "left",
+          "property": "CategoryName"
+        },
+        {
+          "label": "Parent Category",
+          "type": "text",
+          "position": "left",
+          "property": "ParentCategoryName"
+        }
+      ],
+      "gridViews": [
+        {
+          "getData": {
+            "environment": "LocalHostBE",
+            "apiPath": "x1/Product/GetProductHistoryByCode",
+            "customObjName": "ListProductHistoryObj",
+            "reqObj": [
+              {
+                "propName": "Code",
+                "propValue": "ProductCode"
+              }
+            ]
+          },
+          "tableInput": {
+            "isSeq": false,
+            "headerList": [
+              {
+                "type": "sort",
+                "position": "left",
+                "label": "Transaction Date",
+                "name": "TransactionDate"
+              },
+              {
+                "type": "sort",
+                "position": "left",
+                "label": "Notes",
+                "name": "Notes"
+              }
+            ],
+            "bodyList": [
+              {
+                "type": "text",
+                "position": "left",
+                "property": "TransactionDate"
+              },
+              {
+                "type": "text",
+                "position": "left",
+                "property": "Notes"
+              }
+            ]
+          }
+        }
+      ],
+      "querystring": {
+        "name": "ViewProduct"
+      }
+    }
+  ]
+}

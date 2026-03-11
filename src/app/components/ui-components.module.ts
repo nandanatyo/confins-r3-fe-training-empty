@@ -7,6 +7,9 @@ import { MatchHeightModule } from "../shared/directives/match-height.directive";
 import { TagInputModule } from 'ngx-chips';
 import { UiSwitchModule } from 'ngx-ui-switch';
 import { AdInsSharedModule } from './adins-module/adins-shared.module';
+import { GuestPagingComponent } from './guest-paging/guest-paging.component';
+import { GuestViewComponent } from './guest-view/guest-view.component';
+import { GuestAddComponent } from './guest-add/guest-add.component';
 
 @NgModule({
     imports: [
@@ -19,6 +22,11 @@ import { AdInsSharedModule } from './adins-module/adins-shared.module';
         MatchHeightModule,
         TagInputModule,
         UiSwitchModule
+    ],
+    declarations: [
+      GuestPagingComponent,
+      GuestViewComponent,
+      GuestAddComponent
     ]
 })
 export class UIComponentsModule { }

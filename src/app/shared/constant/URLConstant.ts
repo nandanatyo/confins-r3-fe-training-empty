@@ -726,7 +726,6 @@ export class URLConstant {
     public static EditCustCompanyMainDataV2 = this.env.FoundationR3Url + urlConstant.EditCustCompanyMainDataV2;
     public static EditDuplicateCust = this.env.FoundationR3Url + urlConstant.EditDuplicateCust;
     public static EditNegativeDuplicateCust = this.env.FoundationR3Url + urlConstant.EditNegativeDuplicateCust;
-    public static GetCustByCustId = this.env.FoundationR3Url + urlConstant.GetCustByCustId;
     public static GetCustPersonalForUpdateByCustNo = this.env.FoundationR3Url + urlConstant.GetCustPersonalForUpdateByCustNo;
     public static GetCustCompanyForUpdateByCustNo = this.env.FoundationR3Url + urlConstant.GetCustCompanyForUpdateByCustNo;
     public static DeleteNegativeCustomer = this.env.FoundationR3Url + urlConstant.DeleteNegativeCustomer;
@@ -1357,4 +1356,12 @@ export class URLConstant {
   public static GetAllCategories = this.env.testing + urlConstant.GetAllCategories;
   public static AddEditProduct = this.env.testing + urlConstant.AddEditProduct;
   public static GetProductByProductCode = this.env.testing + urlConstant.GetProductByProductCode;
+
+    //Customer
+  public static AddEditCustomer = this.env.testing + urlConstant.AddEditCustomer;
+  public static GetAllIdentityType = this.env.testing + urlConstant.GetAllIdentityType;
+  public static GetListKeyValueAddressValue = this.env.testing + urlConstant.GetListKeyValueAddressValue;
+  public static GetCustByCustId = this.env.testing + urlConstant.GetCustByCustId;
+
+
 }
