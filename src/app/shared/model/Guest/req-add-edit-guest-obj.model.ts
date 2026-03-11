@@ -1,0 +1,51 @@
+export class GuestForPagingObj {
+
+  GuestId: number;
+
+  FullName: string;
+
+  Email: string;
+
+  IdNo: string;
+
+  Phone: string;
+
+  IsVip: boolean;
+
+  Address: string;
+
+  ZipCode: string;
+
+  Kecamatan: string;
+
+  Kelurahan: string;
+
+  City: string;
+
+  constructor() {
+
+    this.GuestId = 0;
+
+    this.FullName = "";
+
+    this.Email = "";
+
+    this.IdNo = "";
+
+    this.Phone = "";
+
+    this.IsVip = false;
+
+    this.Address = "";
+
+    this.ZipCode = "";
+
+    this.Kecamatan = "";
+
+    this.Kelurahan = "";
+
+    this.City = "";
+
+  }
+
+}

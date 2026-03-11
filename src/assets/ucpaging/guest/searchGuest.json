@@ -1,0 +1,132 @@
+{
+  "title": "Guest Pagination",
+  "sectionTitle": "Search",
+  "exportExcel": false,
+  "querystring": {
+    "name": "SearchGuest"
+  },
+  "component": [
+    {
+      "type": "textbox",
+      "label": "Search Reservation No.",
+      "name": "c.RESERVATION_ID_NO",
+      "id": "ReservationNo",
+      "placeholder": "Input reservation no",
+      "datatype": "text"
+    },
+    {
+      "type": "textbox",
+      "label": "Guest Name",
+      "name": "c.FULL_Name",
+      "id": "Guest Name",
+      "placeholder": "Input guest name",
+      "datatype": "text"
+    },
+    {
+      "type": "textbox",
+      "label": "Phone Number",
+      "name": "c.PHONE",
+      "id": "Phone",
+      "placeholder": "Input phone number",
+      "datatype": "text"
+    }
+  ],
+  "headerList": [
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Guest Name",
+      "name": "FULL_NAME"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Phone Number",
+      "name": "PHONE"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Email",
+      "name": "EMAIL"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Is Vip",
+      "name": "IS_VIP"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Edit",
+      "name": ""
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Delete",
+      "name": ""
+    }
+  ],
+  "bodyList": [
+    {
+      "type": "link",
+      "position": "center",
+      "property": "FullName",
+      "target": "_self",
+      "path": "/guest/guest-view",
+      "param": [
+        {
+          "type": "GuestId",
+          "property": "GuestId"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "Phone"
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "Email"
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "IsVip"
+    },
+    {
+      "type": "action",
+      "position": "center",
+      "action": [
+        {
+          "type": "edit",
+          "path": "/guest/guest-add",
+          "param": [
+            {
+              "type": "GuestId",
+              "property": "GuestId"
+            },
+            {
+              "type": "mode",
+              "property": "edit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "action",
+      "position": "center",
+      "action": [
+        {
+          "type": "delete",
+          "property": "GuestId"
+        }
+      ]
+    }
+  ]
+}
