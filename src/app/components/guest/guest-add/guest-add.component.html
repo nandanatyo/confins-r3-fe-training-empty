@@ -1,0 +1,103 @@
+<div class="card" style="background-color: #f8fcff;">
+  <div class="card-header header-title">
+    <h1 class="card-title">{{ GuestId > 0 ? 'Edit Guest' : 'Guest Registration' }}</h1>
+  </div>
+  
+  <div class="card-body py-3">
+    <form class="form form-horizontal" [formGroup]="FormGuest" #enjiForm="ngForm" (ngSubmit)="FormGuest.valid && AddEditGuest()">
+      
+      <lib-ucSubsection [id]="'formGuestId'" [title]="'Guest Information'" [panel]="'GuestInformation'"></lib-ucSubsection>
+      
+      <div class="form-body p-3" id="GuestInformation">
+        
+        <div class="form-group row">
+          <label class="col-md-4 adins-required-label">Guest Full Name</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="FullName" name="FullName"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormGuest.controls.FullName.invalid}">
+            <lib-uc-show-errors [control]="FormGuest.controls.FullName" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <div class="form-group row">
+          <label class="col-md-4 adins-required-label">ID Number</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="IdNo" name="IdNo"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormGuest.controls.IdNo.invalid}">
+            <lib-uc-show-errors [control]="FormGuest.controls.IdNo" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <div class="form-group row">
+          <label class="col-md-4 adins-required-label">Email</label>
+          <div class="col-md-8">
+            <input type="email" class="form-control" formControlName="Email" name="Email"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormGuest.controls.Email.invalid}">
+            <lib-uc-show-errors [control]="FormGuest.controls.Email" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <div class="form-group row">
+          <label class="col-md-4 adins-required-label">Phone Number</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="Phone" name="Phone"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormGuest.controls.Phone.invalid}">
+            <lib-uc-show-errors [control]="FormGuest.controls.Phone" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <div class="form-group row">
+          <label class="col-md-4">Is VIP Guest?</label>
+          <div class="col-md-8">
+            <div class="custom-control custom-switch mt-1">
+              <input type="checkbox" class="custom-control-input" id="isVipSwitch" formControlName="IsVip">
+              <label class="custom-control-label" for="isVipSwitch">{{ FormGuest.controls.IsVip.value ? 'Yes' : 'No' }}</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group row">
+          <label class="col-md-4 adins-required-label">Address</label>
+          <div class="col-md-8">
+            <textarea class="form-control" formControlName="Address" name="Address" rows="3"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormGuest.controls.Address.invalid}"></textarea>
+            <lib-uc-show-errors [control]="FormGuest.controls.Address" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <div class="form-group row">
+          <label class="col-md-4 adins-required-label">Zipcode</label>
+          <div class="col-md-8">
+            <lib-uclookupgeneric [lookupInput]="lookupZipcode" [parentForm]="FormGuest" [identifier]="'lookupZipcode'" [enjiForm]="enjiForm" (lookup)="GetLookupZipcodeValue($event)"></lib-uclookupgeneric>
+          </div>
+        </div>
+
+        <div class="form-group row">
+          <label class="col-md-4">Kelurahan</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="Kelurahan" readonly>
+          </div>
+        </div>
+
+        <div class="form-group row">
+          <label class="col-md-4">Kecamatan</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="Kecamatan" readonly>
+          </div>
+        </div>
+
+        <div class="form-group row">
+          <label class="col-md-4">City</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="City" readonly>
+          </div>
+        </div>
+
+        <div class="form-action text-right pt-3">
+          <button type="button" class="btn btn-raised btn-danger mr-1" (click)="BackToPaging()">Cancel</button>
+          <button type="submit" class="btn btn-raised btn-primary">Save</button>
+        </div>
+      </div>
+    </form>
+  </div>
+</div>

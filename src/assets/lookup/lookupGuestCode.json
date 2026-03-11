@@ -1,0 +1,106 @@
+{
+    "title": "Lookup Zipcode",
+    "sectionTitle": "Search",
+    "component": [
+        {
+            "type": "textbox",
+            "name": "ZIPCODE",
+            "id": "Zipcode",
+            "value": "",
+            "label": "Zipcode",
+            "placeholder": "Search by Zipcode"
+        },
+        {
+            "type": "textbox",
+            "name": "KELURAHAN",
+            "id": "Kelurahan",
+            "value": "",
+            "label": "Kelurahan",
+            "placeholder": "Search by Kelurahan"
+        },
+        {
+            "type": "textbox",
+            "name": "KECAMATAN",
+            "id": "Kecamatan",
+            "value": "",
+            "label": "Kecamatan",
+            "placeholder": "Search by Kecamatan"
+        },
+        {
+            "type": "textbox",
+            "name": "CITY",
+            "id": "City",
+            "value": "",
+            "label": "City",
+            "placeholder": "Search by City"
+        }
+    ],
+    "headerList": [
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "Zipcode",
+            "name": "ZIPCODE"
+        },
+        {
+            "type": "sort",
+            "position": "left",
+            "label": "Kelurahan",
+            "name": "KELURAHAN"
+        },
+        {
+            "type": "sort",
+            "position": "left",
+            "label": "Kecamatan",
+            "name": "KECAMATAN"
+        },
+        {
+            "type": "sort",
+            "position": "left",
+            "label": "City",
+            "name": "CITY"
+        },
+        {
+            "type": "label",
+            "position": "center",
+            "label": "Select"
+        }
+    ],
+    "bodyList": [
+        {
+            "type": "text",
+            "position": "center",
+            "property": "Zipcode"
+        },
+        {
+            "type": "text",
+            "position": "left",
+            "property": "Kelurahan"
+        },
+        {
+            "type": "text",
+            "position": "left",
+            "property": "Kecamatan"
+        },
+        {
+            "type": "text",
+            "position": "left",
+            "property": "City"
+        },
+        {
+            "type": "action",
+            "position": "center",
+            "action": [
+                {
+                    "type": "select",
+                    "property": "RefZipcodeId"
+                }
+            ]
+        }
+    ],
+    "querystring": {
+        "name": "SearchZipcode"
+    },
+    "propertyId": "Zipcode",
+    "propertyName": "Zipcode"
+}
