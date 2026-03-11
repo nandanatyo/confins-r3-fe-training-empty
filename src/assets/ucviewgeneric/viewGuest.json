@@ -1,0 +1,75 @@
+{
+  "title": "Guest View",
+  "subsection": [
+    {
+      "subSectionId": "IdNo",
+      "subSectionTitle": "Guest View",
+      "mainInfoPath": "/Generic/GetDataViewBySQL",
+      "querystring": {
+        "name": "ViewGuest"
+      },
+      "mainInfo": [
+        {
+          "label": "Full Name",
+          "type": "text",
+          "position": "left",
+          "property": "FullName"
+        },
+        {
+          "label": "ID Number",
+          "type": "text",
+          "position": "left",
+          "property": "IdNo"
+        },
+        {
+          "label": "Email",
+          "type": "text",
+          "position": "left",
+          "property": "Email"
+        },
+        {
+          "label": "Phone Number",
+          "type": "text",
+          "position": "left",
+          "property": "Phone"
+        },
+        {
+          "label": "Is VIP",
+          "type": "text",
+          "position": "left",
+          "property": "IsVip"
+        },
+        {
+          "label": "Address",
+          "type": "text",
+          "position": "left",
+          "property": "Address"
+        },
+        {
+          "label": "Zipcode",
+          "type": "text",
+          "position": "left",
+          "property": "Zipcode"
+        },
+        {
+          "label": "Kecamatan",
+          "type": "text",
+          "position": "left",
+          "property": "Kecamatan"
+        },
+        {
+          "label": "Kelurahan",
+          "type": "text",
+          "position": "left",
+          "property": "Kelurahan"
+        },
+        {
+          "label": "City",
+          "type": "text",
+          "position": "left",
+          "property": "City"
+        }
+      ]
+    }
+  ]
+}

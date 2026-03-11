@@ -1,0 +1,110 @@
+{
+  "title": "Lookup Zipcode",
+  "sectionTitle": "Search",
+  "component": [
+    {
+      "type": "textbox",
+      "name": "zipcode",
+      "id": "Zipcode",
+      "value": "",
+      "label": "Zip Code",
+      "placeholder": "input zip code",
+      "datatype": "text"
+    },
+     {
+      "type": "textbox",
+      "name": "kelurahan",
+      "id": "Kelurahan",
+      "value": "",
+      "label": "Kelurahan",
+      "placeholder": "input kelurahan",
+      "datatype": "text"
+    },
+    {
+      "type": "textbox",
+      "name": "kecamatan",
+      "id": "Kecamatan",
+      "value": "",
+      "label": "Kecamatan",
+      "placeholder": "input kecamatan",
+      "datatype": "text"
+    },
+    {
+      "type": "textbox",
+      "name": "city",
+      "id": "City",
+      "value": "",
+      "label": "City",
+      "placeholder": "input city",
+      "datatype": "text"
+    }
+  ],
+  "headerList": [
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Zip Code",
+      "name": "zipcode"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Kelurahan",
+      "name": "kelurahan"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Kecamatan",
+      "name": "kecamatan"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "City",
+      "name": "city"
+    },
+    {
+      "type": "label",
+      "position": "center",
+      "label": "Select"
+    }
+  ],
+  "bodyList": [
+    {
+      "type": "text",
+      "position": "center",
+      "property": "Zipcode"
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "Kelurahan"
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "Kecamatan"
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "City"
+    },
+    {
+      "type": "action",
+      "position": "center",
+      "action": [
+        {
+          "type": "select",
+          "property": "RefZipcodeId"
+        }
+      ]
+    }
+  ],
+  "querystring": {
+    "name": "SearchRefZipcode"
+  },
+  "propertyId": "RefZipcodeId",
+  "propertyName": "Zipcode"
+}

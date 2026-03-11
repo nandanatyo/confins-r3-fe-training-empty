@@ -1,0 +1,131 @@
+{
+  "title": "Guest",
+  "sectionTitle": "Search",
+  "exportExcel": false,
+  "querystring": {
+    "name": "SearchGuest"
+  },
+  "component": [
+    {
+      "type": "textbox",
+      "name": "r.reservation_id_no",
+      "id": "ReservationIdNo",
+      "label": "Reservation No.",
+      "placeholder": "input reservation no",
+      "datatype": "text"
+    },
+    {
+      "type": "textbox",
+      "name": "g.full_name",
+      "id": "GuestName",
+      "label": "Guest Name",
+      "placeholder": "input guest name",
+      "datatype": "text"
+    },
+    {
+      "type": "textbox",
+      "name": "g.phone",
+      "id": "PhoneNumber",
+      "label": "Phone Number",
+      "placeholder": "input phone number",
+      "datatype": "text"
+    }
+  ],
+  "headerList": [
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Guest Name",
+      "name": "full_name"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Phone Number",
+      "name": "phone"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Email",
+      "name": "email"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Is VIP",
+      "name": "is_vip"
+    },
+    {
+      "type": "label",
+      "position": "center",
+      "label": "Edit"
+    },
+    {
+      "type": "label",
+      "position": "center",
+      "label": "Delete"
+    }
+  ],
+  "bodyList": [
+    {
+      "type": "link",
+      "position": "center",
+      "property": "GuestName",
+      "target": "_self",
+      "path": "/guest/guest-view",
+      "param": [
+        {
+          "type": "No",
+          "property": "IdNo"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "PhoneNumber"
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "Email"
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "IsVip"
+    },
+    {
+      "type": "action",
+      "position": "center",
+      "action": [
+        {
+          "type": "edit",
+          "path": "/guest/guest-add",
+          "param": [
+            {
+              "type": "No",
+              "property": "IdNo"
+            }
+          ]
+        },
+        {
+          "type": "mode",
+          "property": "Edit"
+        }
+      ],
+      "icon": "ft-edit-2"
+    },
+    {
+      "type": "action",
+      "position": "center",
+      "action": [
+        {
+          "type": "delete",
+          "property": "GuestId"
+        }
+      ]
+    }
+  ]
+}
