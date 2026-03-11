@@ -996,5 +996,5 @@
   "GetAllGuests": "/x1/Guest/GetAllGuests/",
   "GetGuestById": "/x1/Guest/GetGuestById/",
   "AddAndEditGuest": "/x1/Guest/AddAndEditGuest/",
-    "DeleteGuest": "/x1/Guest/DeleteGuest/",
+    "DeleteGuest": "/x1/Guest/DeleteGuest/"
 }
