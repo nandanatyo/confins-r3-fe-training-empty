@@ -1,0 +1,90 @@
+{
+  "title": "Lookup Zip Code",
+  "sectionTitle": "Search",
+  "component": [
+    {
+      "type": "textbox",
+      "name": "zipcode",
+      "id": "ZipCode",
+      "value": "",
+      "label": "Zip Code",
+      "placeholder": "Insert Zip Code"
+    },
+    {
+      "type": "textbox",
+      "name": "kelurahan",
+      "id": "Kelurahan",
+      "value": "",
+      "label": "Kelurahan",
+      "placeholder": "Insert Kelurahan"
+    }
+  ],
+  "headerList": [
+    {
+      "type": "sort",
+      "position": "left",
+      "label": "Zip Code",
+      "name": "ZIPCODE"
+    },
+    {
+      "type": "sort",
+      "position": "left",
+      "label": "Kelurahan",
+      "name": "KELURAHAN"
+    },
+    {
+      "type": "sort",
+      "position": "left",
+      "label": "Kecamatan",
+      "name": "KECAMATAN"
+    },
+    {
+      "type": "sort",
+      "position": "left",
+      "label": "City",
+      "name": "CITY"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Select"
+    }
+  ],
+  "bodyList": [
+    {
+      "type": "text",
+      "position": "left",
+      "property": "ZipCode"
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "Kelurahan"
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "Kecamatan"
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "City"
+    },
+    {
+      "type": "action",
+      "position": "center",
+      "action": [
+        {
+          "type": "select",
+          "property": "ZipCode"
+        }
+      ]
+    }
+  ],
+  "querystring": {
+    "name": "SearchZipCode"
+  },
+  "propertyId": "ZipCode",
+  "propertyName": "ZipCode"
+}
