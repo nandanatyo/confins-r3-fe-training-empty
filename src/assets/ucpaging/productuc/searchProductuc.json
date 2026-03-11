@@ -1,0 +1,113 @@
+{
+  "title": "Product Pagination",
+  "sectionTitle": "Search ProductUc Training",
+  "exportExcel": false,
+  "querystring": {
+    "name": "searchProductuc"
+  },
+  "component": [
+    {
+      "type": "textbox",
+      "label": "Product Code",
+      "name": "p.PRODUCT_CODE",
+      "id": "ProductCode",
+      "placeholder": "Enter Product Code",
+      "datatype": "text"
+    },
+    {
+      "type": "textbox",
+      "label": "Product Name",
+      "name": "p.PRODUCT_NAME",
+      "id": "ProductName",
+      "placeholder": "Enter Product Name",
+      "datatype": "text"
+    }
+  ],
+  "headerList": [
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Product Code",
+      "name": "PRODUCT_CODE"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Product Name",
+      "name": "PRODUCT_NAME"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Stock",
+      "name": "STOCK"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Price",
+      "name": "PRICE"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Category",
+      "name": "CATEGORY_NAME"
+    }
+  ],
+  "bodyList": [
+    {
+      "type": "link",
+      "position": "center",
+      "property": "ProductCode",
+      "target": "_self",
+      "path": "/productuc/productuc-view",
+      "param": [
+        {
+          "type": "ProductId",
+          "property": "ProductId"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "ProductName"
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "Stock"
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "Price"
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "Category"
+    },
+    {
+      "type": "action",
+      "position": "center",
+      "action": [
+        {
+          "type": "edit",
+          "path": "/productuc/productuc-add",
+          "param": [
+            {
+              "type": "ProductId",
+              "property": "ProductId"
+            },
+            {
+              "type": "mode",
+              "property": "edit"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

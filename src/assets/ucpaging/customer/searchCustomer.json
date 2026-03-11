@@ -1,0 +1,157 @@
+{
+  "title": "Customer Pagination",
+  "sectionTitle": "Search Customer Training",
+  "exportExcel": false,
+  "querystring": {
+    "name": "searchCustomer"
+  },
+  "component": [
+    {
+      "type": "textbox",
+      "label": "Search Customer Name",
+      "name": "c.CUST_FULL_NAME",
+      "id": "CustFullName",
+      "placeholder": "Enter Customer Name",
+      "datatype": "text"
+    },
+    {
+      "type": "dropdown",
+      "label": "Gender",
+      "name": "c.GENDER",
+      "id": "Gender",
+      "isSelectOne": "false",
+      "value": "",
+      "items": [
+        {
+          "key": "M",
+          "value": "Male"
+        },
+        {
+          "key": "F",
+          "value": "Female"
+        }
+      ]
+    },
+    {
+      "type": "textbox",
+      "label": "ID Number",
+      "name": "c.ID_NO",
+      "id": "IdNo",
+      "placeholder": "Enter ID Number",
+      "datatype": "text"
+    },
+    {
+      "type": "datepicker",
+      "label": "Date Of Birth",
+      "name": "c.DOB",
+      "id": "Dob",
+      "value": "",
+      "datatype": "date"
+    },
+    {
+      "type": "dropdown",
+      "label": "Is Married",
+      "name": "c.IS_MARRIED",
+      "id": "IsMerried",
+      "isSelectOne": "false",
+      "value": "",
+      "items": [
+        {
+          "key": true,
+          "value": "Yes"
+        },
+        {
+          "key": false,
+          "value": "No"
+        }
+      ]
+    }
+  ],
+  "headerList": [
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Customer Full Name",
+      "name": "CUST_FULL_NAME"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Date of Birth",
+      "name": "DOB"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "ID Number",
+      "name": "ID_NO"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Gender",
+      "name": "GENDER"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Married",
+      "name": "IS_MARRIED"
+    }
+  ],
+  "bodyList": [
+    {
+      "type": "link",
+      "position": "center",
+      "property": "CustFullName",
+      "target": "_self",
+      "path": "/customer/customer-view",
+      "param": [
+        {
+          "type": "CusdId",
+          "property": "CustId"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "DOB"
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "IdNo"
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "Gender"
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "IsMarried"
+    },
+    {
+      "type": "action",
+      "position": "center",
+      "action": [
+        {
+          "type": "edit",
+          "path": "/customer/customer-add",
+          "param": [
+            {
+              "type": "CustId",
+              "property": "CustId"
+            },
+            {
+              "type": "mode",
+              "property": "edit"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

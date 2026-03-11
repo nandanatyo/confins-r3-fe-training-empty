@@ -1,0 +1,47 @@
+{
+  "title": "Product View",
+  "subsection": [
+    {
+      "subSectionId": "ProductId",
+      "subSectionTitle": "Product Detail",
+      "mainInfoPath": "/Generic/GetDataViewBySQL",
+
+      "mainInfo": [
+        {
+          "label": "Product Code",
+          "type": "text",
+          "position": "left",
+          "property": "ProductCode"
+        },
+        {
+          "label": "Product Name",
+          "type": "text",
+          "position": "left",
+          "property": "ProductName"
+        },
+        {
+          "label": "Stock",
+          "type": "text",
+          "position": "left",
+          "property": "Stock"
+        },
+        {
+          "label": "Price",
+          "type": "text",
+          "position": "left",
+          "property": "Price"
+        },
+        {
+          "label": "Category",
+          "type": "text",
+          "position": "left",
+          "property": "CategoryName"
+        }
+      ],
+
+      "querystring": {
+        "name": "ViewProductuc"
+      }
+    }
+  ]
+}
