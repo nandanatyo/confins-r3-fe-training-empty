@@ -60,7 +60,7 @@ export class RoomEditComponent implements OnInit {
       });
   }
 
-  EditProduct() {
+  EditRoom() {
     if (this.FormRoom.invalid) {
       this.FormRoom.markAllAsTouched();
       return;
