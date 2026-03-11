@@ -1,0 +1,142 @@
+ 
+{
+    "title":"Guest Paging",
+    "sectionTitle": "Guest Paging",
+    "exportExcel": "false",
+    "querystring": {
+        "name": "SearchGuest"
+    },
+    "component":[
+        {
+            "type": "textbox",
+            "label": "Reservation No",
+            "name": "r.\"RESERVATION_ID_NO\"",
+            "id": "reservationNoId",
+            "placeholder": "Input Reservation No",
+            "datatype" : "text"
+        },
+        {
+            "type": "textbox",
+            "label": "Guest Name",
+            "name": "g.\"FULL_NAME\"",
+            "id": "fullNameId",
+            "placeholder": "Input Full Name",
+            "datatype" : "text"
+        },
+        {
+            "type": "textbox",
+            "label": "Phone Number",
+            "name": "g.\"PHONE\"",
+            "id": "phoneId",
+            "placeholder": "Input Phone Number",
+            "datatype" : "text"
+        }
+       
+    ],
+    "headerList": [
+        {
+            "type" : "sort",
+            "position": "left",
+            "label": "Guest Name",
+            "name":"g.\"FULL_NAME\""
+        },
+        {
+            "type" : "sort",
+            "position": "left",
+            "label": "Phone Number",
+            "name":"g.\"PHONE\""
+        },
+        {
+            "type" : "sort",
+            "position": "left",
+            "label": "Email",
+            "name":"g.\"EMAIL\""
+        },
+        {
+            "type" : "sort",
+            "position": "center",
+            "label": "Is VIP",
+            "name":"g.\"IS_VIP\""
+        },
+        {
+            "type" : "label",
+            "position": "center",
+            "label": "Edit"
+        },
+        {
+            "type" : "label",
+            "position": "center",
+            "label": "Delete"
+        }
+ 
+    ],
+    "bodyList": [
+        {
+            "type": "link",
+            "position": "left",
+            "property" : "FullName",
+            "target": "_self",
+            "path": "/guest/guest-view",
+            "param": [
+                {
+                    "type": "GuestId",
+                    "property": "GuestId"
+                }
+            ]
+        },
+        {
+            "type": "text",
+            "position":"left",
+            "property": "Phone"
+        },
+        {
+            "type": "text",
+            "position":"left",
+            "property": "Email"
+        },
+        {
+            "type": "boolean",
+            "position":"left",
+            "property": "IsVip"
+        },
+        {
+            "type": "action",
+            "position":"center",
+            "action": [
+                {
+                    "type" : "edit",
+                    "path": "/guest/guest-add-edit",
+                    "param":[
+                        {
+                            "type": "GuestId",
+                            "property" : "GuestId"
+                        },
+                        {
+                            "type":"mode",
+                            "property": "edit"
+                        }
+                    ],
+                    "icon": "ft-edit-2"
+                }
+            ]
+        },
+       {
+        "type": "action",
+        "position": "center",
+        "action": [
+            {
+            "type": "delete",
+            "param": [
+                {
+                "type": "GuestId",
+                "property": "GuestId"
+                }
+            ],
+            "icon": "ft-trash-2"
+            }
+        ]
+        }
+    ]
+}
+ 
+ 

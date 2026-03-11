@@ -1,0 +1,75 @@
+{
+    "title": "Guest View",
+    "subsection": [
+        {
+            "subSectionId": "GuestId",
+            "subSectionTitle": "Guest View",
+            "mainInfoPath": "/Generic/GetDataViewBySQL",
+            "mainInfo": [
+                {
+                    "label": "Guest Full Name",
+                    "type": "text",
+                    "position": "left",
+                    "property": "FullName"
+                },
+                {
+                    "label": "ID Number",
+                    "type": "text",
+                    "position": "left",
+                    "property": "IdNo"
+                },
+                {
+                    "label": "Email",
+                    "type": "text",
+                    "position": "left",
+                    "property": "Email"
+                },
+                {
+                    "label": "Phone Number",
+                    "type": "text",
+                    "position": "left",
+                    "property": "Phone"
+                },
+                {
+                    "label": "VIP Status",
+                    "type": "boolean",
+                    "position": "left",
+                    "property": "IsVip"
+                },
+                {
+                    "label": "Address",
+                    "type": "text",
+                    "position": "left",
+                    "property": "Address"
+                },
+                {
+                    "label": "Zip Code",
+                    "type": "text",
+                    "position": "left",
+                    "property": "ZipCode"
+                },
+                {
+                    "label": "Kecamatan",
+                    "type": "text",
+                    "position": "left",
+                    "property": "Kecamatan"
+                },
+                {
+                    "label": "Kelurahan",
+                    "type": "text",
+                    "position": "left",
+                    "property": "Kelurahan"
+                },
+                {
+                    "label": "City",
+                    "type": "text",
+                    "position": "left",
+                    "property": "City"
+                }
+            ],
+            "querystring": {
+                "name": "ViewGuest"
+            }
+        }
+    ]
+}
