@@ -1,5 +1,6 @@
 import * as _urlConstant from "../../../assets/urlConstant.json";
 import * as _environment from "../../../assets/config/enviConfig.json";
+import { url } from "inspector";
 
 const urlConstant = _urlConstant;
 export class URLConstant {
@@ -1349,4 +1350,9 @@ export class URLConstant {
 
     // MULTILANG
     public static GetMultiLangDictionary = this.env.FoundationR3Url + urlConstant.GetMultiLangDictionary;
+
+    //Guest
+    public static GetGuestByGuestId = this.env.LocalHostBE + urlConstant.GetGuestByGuestId;
+    public static AddEditGuest = this.env.LocalHostBE + urlConstant.AddEditGuest;
+    public static DeleteGuest = this.env.LocalHostBE + urlConstant.DeleteGuest;
 }
