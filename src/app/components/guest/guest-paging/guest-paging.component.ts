@@ -24,3 +24,5 @@ export class GuestPagingComponent implements OnInit {
     AdInsHelper.RedirectUrl(this.router, [NavigationConstant.GUEST_ADD])
   }
 }
+
+//akhirnya
