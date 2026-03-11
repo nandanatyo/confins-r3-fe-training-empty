@@ -7,4 +7,5 @@ export const ROUTES: RouteInfo[] = [
 
   { Path: NavigationConstant.PRODUCT_MANAGEMENT, Title: 'Product Management', Icon: 'ft-user', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] },
   { Path: NavigationConstant.CUSTOMER_MANAGEMENT, Title: 'Customer Management', Icon: 'ft-user', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] },
+  { Path: NavigationConstant.PRODUCT_UC_MANAGEMENT, Title: 'Product UC Management', Icon: 'ft-user', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] }
 ];

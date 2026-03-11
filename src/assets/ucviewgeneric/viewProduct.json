@@ -1,0 +1,112 @@
+{
+  "title": "Product View",
+  "subsection": [
+    {
+      "subSectionId": "ProductId",
+      "subSectionTitle": "Product View",
+      "mainInfoPath": "/Generic/GetDataViewBySQL",
+      "mainInfo": [
+
+        {
+
+          "label": "Product Code",
+
+          "type": "text",
+
+          "position": "left",
+
+          "property": "ProductCode"
+
+        },
+
+        {
+
+          "label": "Product Name",
+
+          "type": "text",
+
+          "position": "left",
+
+          "property": "ProductName"
+
+        },
+
+        {
+
+          "label": "Stock",
+
+          "type": "text",
+
+          "position": "left",
+
+          "property": "Stock"
+
+        },
+
+        {
+
+          "label": "Price",
+
+          "type": "text",
+
+          "position": "left",
+
+          "property": "Price"
+
+        }
+      ],
+      "gridViews": [
+        {
+          "getData": {
+            "environment": "LocalHostBE",
+            "apiPath": "x1/Product/GetProductByProductCode",
+            "customObjName": "ListProductObj",
+            "reqObj": [
+              {
+                "propName": "code",
+                "propValue": "ProductCode"
+              }
+            ]
+          //},
+          //"tableInput": {
+          //  "isSeq": false,
+          //  "headerList": [
+          //    {
+          //      "type": "sort",
+          //      "position": "left",
+          //      "label": "Code",
+          //      "name": "RefAddrCode"
+          //    },
+          //    {
+          //      "type": "sort",
+          //      "position": "left",
+          //      "label": "Name",
+          //      "name": "RefAddrName"
+          //    }
+          //  ],
+          //  "bodyList": [
+          //    {
+          //      "type": "text",
+          //      "position": "left",
+          //      "property": "RefAddrCode"
+          //    },
+          //    {
+          //      "type": "text",
+          //      "position": "left",
+          //      "property": "RefAddrName"
+          //    }
+
+          //  ]
+
+          }
+        }
+
+      ],
+
+      "querystring": {
+        "name": "ViewCustomer"
+      }
+
+    }
+  ]
+}
