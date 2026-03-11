@@ -1,0 +1,128 @@
+{
+  "title": "Guest",
+  "exportExcel": false,
+
+  "component": [
+    {
+      "type": "textbox",
+      "label": "Reservation Number",
+      "name": "r.RESERVATION_ID_NO",
+      "id": "ReservationNo",
+      "value": "",
+      "placeholder": "Input Reservation Number"
+    },
+    {
+      "type": "textbox",
+      "label": "Guest Name",
+      "name": "g.FULL_NAME",
+      "id": "GuestName",
+      "value": "",
+      "placeholder": "Input Guest Name"
+    },
+    {
+      "type": "textbox",
+      "label": "Phone Number",
+      "name": "g.PHONE",
+      "id": "Phone",
+      "value": "",
+      "placeholder": "Input Phone Number"
+    }
+  ],
+
+  "headerList": [
+    {
+      "type": "sort",
+      "position": "left",
+      "label": "Guest Name",
+      "name": "GuestName"
+    },
+    {
+      "type": "sort",
+      "position": "left",
+      "label": "Phone",
+      "name": "Phone"
+    },
+    {
+      "type": "sort",
+      "position": "left",
+      "label": "Email",
+      "name": "Email"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "VIP",
+      "name": "IsVip"
+    },
+    {
+      "type": "label",
+      "position": "center",
+      "label": "Edit"
+    },
+    {
+      "type": "label",
+      "position": "center",
+      "label": "Delete"
+    }
+  ],
+
+  "querystring": {
+    "name": "SearchGuest"
+  },
+
+  "bodyList": [
+    {
+      "type": "link",
+      "position": "left",
+      "property": "GuestName",
+      "path": "/guest/guest-view",
+      "param": [
+        {
+          "type": "GuestId",
+          "property": "GuestId"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "Phone"
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "Email"
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "IsVip"
+    },
+    {
+      "type": "action",
+      "position": "center",
+      "action": [
+        {
+          "type": "edit",
+          "path": "/guest/guest-add",
+          "param": [
+            {
+              "type": "GuestId",
+              "property": "GuestId"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "action",
+      "position": "center",
+      "action": [
+        {
+          "type": "delete",
+          "property": "GuestId"
+        }
+      ]
+    }
+  ]
+}

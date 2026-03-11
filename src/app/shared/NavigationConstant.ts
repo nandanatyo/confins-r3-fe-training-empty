@@ -3,6 +3,11 @@ import { PathConstant } from "./PathConstant";
 
 export class NavigationConstant {
 
+    // Guest
+    public static GUEST_PAGING = "/" + PathConstant.GUEST + "/" + PathConstant.GUEST_PAGING;
+    public static GUEST_VIEW = "/" + PathConstant.GUEST + "/" + PathConstant.GUEST_VIEW;
+    public static GUEST_ADD = "/" + PathConstant.GUEST + "/" + PathConstant.GUEST_ADD;
+
     public static DASHEMPTY = "/" + PathConstant.LR_DASHBOARD + "/" + PathConstant.DASHEMPTY; //'/Dashboard/Dash-Empty'
     public static DASHBOARD = "/" + PathConstant.LR_DASHBOARD + "/" + PathConstant.DASHBOARD; //'/Dashboard/Dash-Board'
     public static BACK_TO_PAGING = '..' + "/" + PathConstant.PAGING; //'../Paging'

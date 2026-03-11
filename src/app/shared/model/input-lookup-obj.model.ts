@@ -19,6 +19,7 @@ export class InputLookupObj {
     listEnvironments: Array<EnvisObj>;
     title: any;
     isClear : boolean;
+  value: any;
     
     constructor() {
         this.urlJson = "./assets/uclookup/zipcode/lookupZipcode.json";

@@ -1,4 +1,8 @@
 {
+    "AddGuest":"/v1/Guest/AddGuest",
+    "EditGuest":"/v1/Guest/EditGuest",
+    "DeleteGuest":"/v1/Guest/DeleteGuest",
+    "GetGuestByGuestId":"/v1/Guest/GetGuestByGuestId",
     "GetListActiveRefMasterWithMappingCodeAll": "/v1/RefMaster/GetListActiveRefMasterWithMappingCodeAll",
     "LoginByRoleV2": "/v2/Authenticate/LoginByRole",
     "GetSysConfigResultByCode": "/v1/SysConfigResult/GetSysConfigResultByCode",

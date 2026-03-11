@@ -4,7 +4,7 @@ import { NavigationConstant } from '../NavigationConstant';
 
 //Sidebar menu Routes and data
 export const ROUTES: RouteInfo[] = [
-
+  { Path: NavigationConstant.GUEST_PAGING, Title: 'Guest Management', Icon: 'ft-user', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] },
   { Path: "Customer/NewCustomer", Title: 'New Customer Test', Icon: 'ft-user', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] },
   // { Path: NavigationConstant.DASHBOARD, Title: 'Menu', Icon: 'ft-home', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] },
   // {
