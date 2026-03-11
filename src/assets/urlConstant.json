@@ -522,7 +522,7 @@
     "EditCustCompanyMainDataV2": "/v2/Cust/EditCustCompanyMainData",
     "EditDuplicateCust": "/v1/Cust/EditDuplicateCust",
     "EditNegativeDuplicateCust": "/v1/Cust/EditNegativeDuplicateCust",
-    "GetCustByCustId": "/v1/Cust/GetCustByCustId",
+    "GetCustByCustId": "/v1/Cust/GetCustDataByCustId",
     "GetCustPersonalForUpdateByCustNo": "/v1/Cust/GetCustPersonalForUpdateByCustNo",
     "GetCustCompanyForUpdateByCustNo": "/v1/Cust/GetCustCompanyForUpdateByCustNo",
     "DeleteNegativeCustomer": "/v1/NegativeCust/DeleteNegativeCust",
@@ -999,5 +999,8 @@
     "AddProduct": "/v1/Product/AddProduct",
     "EditProduct": "/v1/Product/EditProduct",
     "DeleteProduct": "/v1/Product/DeleteProduct",
-    "GetProductByProductCode": "v1/Product/GetProductByProductCode"
+    "GetProductByProductCode": "/v1/Product/GetProductByProductCode",
+    "AddEditCustomer": "/v1/Cust/AddEditCustAndCustAddr",
+    "GetAllIdentityType": "/v1/RefIdentityType/GetAllRefIdentityType",
+    "GetListKeyValueRefAddressKeyValue": "/v1/RefAddr/GetListKeyValueRefAddressKeyValue"
 }

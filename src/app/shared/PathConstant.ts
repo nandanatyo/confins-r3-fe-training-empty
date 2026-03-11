@@ -841,5 +841,7 @@ export class PathConstant {
     public static CUSTOMER = "customer";
     public static CUSTOMER_PAGING = "customer-paging";
     public static CUSTOMER_VIEW = "customer-view";
+    public static CUSTOMER_ADD = "customer-add";
+    public static CUSTOMER_EDIT = "customer-edit";
     //#endregion
 }

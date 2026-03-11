@@ -7,9 +7,10 @@ import { ProductUcViewComponent } from "./product-uc-view/product-uc-view.compon
 import { FormsModule, ReactiveFormsModule } from "@angular/forms";
 import { UcpagingModule } from "@adins/ucpaging";
 import { UcviewgenericModule } from "@adins/ucviewgeneric";
+import { ProductUcAddComponent } from './product-uc-add/product-uc-add.component';
 
 @NgModule({
-  declarations: [ProductUcPagingComponent, ProductUcViewComponent],
+  declarations: [ProductUcPagingComponent, ProductUcViewComponent, ProductUcAddComponent],
   imports: [
     CommonModule,
     ProductUcRoutingModule,

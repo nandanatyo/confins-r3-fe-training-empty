@@ -107,7 +107,7 @@
   "bodyList": [
     {
       "type": "link",
-      "postion": "center",
+      "position": "center",
       "property": "CustFullName",
       "target": "_self",
       "path": "/customer/customer-view",
@@ -120,31 +120,31 @@
     },
     {
       "type": "text",
-      "postion": "center",
+      "position": "center",
       "property": "DOB"
     },
     {
       "type": "text",
-      "postion": "center",
+      "position": "center",
       "property": "IdNo"
     },
     {
       "type": "text",
-      "postion": "center",
+      "position": "center",
       "property": "Gender"
     },
     {
       "type": "text",
-      "postion": "center",
+      "position": "center",
       "property": "IsMarried"
     },
     {
       "type": "action",
-      "postion": "center",
-      "actions": [
+      "position": "center",
+      "action": [
         {
           "type": "edit",
-          "path": "/customer/customer-edit",
+          "path": "/customer/customer-add",
           "param": [
             {
               "type": "CustId",

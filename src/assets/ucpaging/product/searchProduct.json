@@ -73,7 +73,7 @@
   "bodyList": [
     {
       "type": "link",
-      "postion": "center",
+      "position": "center",
       "property": "ProductCode",
       "target": "_self",
       "path": "/product-uc/product-uc-view",
@@ -86,23 +86,23 @@
     },
     {
       "type": "text",
-      "postion": "center",
+      "position": "center",
       "property": "ProductName"
     },
     {
       "type": "text",
-      "postion": "right",
+      "position": "right",
       "property": "Price"
     },
     {
       "type": "text",
-      "postion": "right",
+      "position": "right",
       "property": "Stock"
     },
     {
       "type": "action",
-      "postion": "center",
-      "actions": [
+      "position": "center",
+      "action": [
         {
           "type": "edit",
           "path": "/product/product-uc-edit",
