@@ -12,15 +12,15 @@
         <div class="form-group row">
           <label class="col-md-4">Guest Full Name</label>
           <div class="col-md-8">
-            <input type="text" class="form-control" formControlName="GuestFullName" name="GuestFullName"
-                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormGuest.controls.GuestFullName.invalid}">
-            <lib-uc-show-errors [control]="FormGuest.controls.GuestFullName" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+            <input type="text" class="form-control" formControlName="FullName" name="FullName"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormGuest.controls.FullName.invalid}">
+            <lib-uc-show-errors [control]="FormGuest.controls.FullName" [submit]="enjiForm.submitted"></lib-uc-show-errors>
           </div>
         </div>
 
 
         <div class="form-group row">
-          <label class="col-md-4">ID Number</label>
+          <label class="col-md-4">Id Number</label>
           <div class="col-md-8">
             <input type="text" class="form-control" formControlName="IdNo" name="IdNo"
                    [ngClass]="{'is-invalid' : enjiForm.submitted && FormGuest.controls.IdNo.invalid}">
@@ -38,7 +38,6 @@
           </div>
         </div>
 
-
         <div class="form-group row">
           <label class="col-md-4">Phone</label>
           <div class="col-md-8">
@@ -52,10 +51,9 @@
         <div class="form-group row">
           <label class="col-md-4">Vip Guest</label>
           <div class="col-md-8">
-            <input type="radio" formControlName="IsVip" name="IsVip">
+            <input type="checkbox" formControlName="IsVip" name="IsVip">
           </div>
         </div>
-
 
         <div class="form-group row">
           <label class="col-md-4">Address</label>
@@ -66,14 +64,12 @@
           </div>
         </div>
 
-
         <div class="form-group row">
           <label class="col-md-4">Zipcode</label>
           <div class="col-md-8">
             <lib-uclookupgeneric [lookupInput]="lookupInput" [parentForm]="FormGuest" [identifier]="'lookupZipcode'" [enjiForm]="enjiForm" (lookup)="GetLookupZipcodeValue($event)"></lib-uclookupgeneric>
           </div>
         </div>
-
 
         <div class="form-group row">
           <label class="col-md-4">Zipcode</label>
@@ -83,6 +79,7 @@
             <lib-uc-show-errors [control]="FormGuest.controls.Zipcode" [submit]="enjiForm.submitted"></lib-uc-show-errors>
           </div>
         </div>
+
 
         <div class="form-group row">
           <label class="col-md-4">Kelurahan</label>
@@ -94,8 +91,6 @@
         </div>
 
 
-
-
         <div class="form-group row">
           <label class="col-md-4">Kecamatan</label>
           <div class="col-md-8">
@@ -105,7 +100,7 @@
           </div>
         </div>
 
-
+        
         <div class="form-group row">
           <label class="col-md-4">City</label>
           <div class="col-md-8">
@@ -115,7 +110,7 @@
           </div>
         </div>
 
-
+        
         <div class="form-action text-right pt-3">
           <button type="button" class="btn btn-raised btn-danger mr-1" (click)="BackToPaging()">Cancel</button>
           <button type="submit" class="btn btn-raised btn-primary">Save</button>

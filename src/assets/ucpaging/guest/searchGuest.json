@@ -5,7 +5,6 @@
   "querystring": {
     "name": "SearchGuest"
   },
-
   "component": [
     {
       "type": "textbox",
@@ -19,7 +18,7 @@
       "type": "textbox",
       "label": "Guest Name",
       "name": "g.FULL_NAME",
-      "id": "FullName",
+      "id": "GuestFullName",
       "placeholder": "Input guest name",
       "datatype": "text"
     },
@@ -32,8 +31,6 @@
       "datatype": "text"
     }
   ],
-
-
   "headerList": [
     {
       "type": "sort",
@@ -69,9 +66,8 @@
       "position": "center",
       "label": "Delete"
     }
+
   ],
-
-
   "bodyList": [
     {
       "type": "link",
@@ -117,10 +113,19 @@
               "type": "mode",
               "property": "edit"
             }
-          ],
-          "icon": "ft-edit-2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "action",
+      "position": "center",
+      "action": [
+        {
+          "type": "delete",
+          "property": "IdNo"
         }
       ]
     }
-      ]
-    }
+  ]
+}

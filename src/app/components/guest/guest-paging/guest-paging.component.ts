@@ -3,6 +3,7 @@ import { Router } from '@angular/router';
 import { UcPagingObj } from '../../../shared/model/uc-paging-obj.model';
 import { AdInsHelper } from '../../../shared/AdInsHelper';
 import { NavigationConstant } from '../../../shared/NavigationConstant';
+import { URLConstant } from '../../../shared/constant/URLConstant';
 
 @Component({
   selector: 'app-guest-paging',
@@ -16,6 +17,7 @@ export class GuestPagingComponent implements OnInit {
   ngOnInit(): void {
     this.inputPagingObj._url = "./assets/ucpaging/guest/searchGuest.json"
     this.inputPagingObj.pagingJson = "./assets/ucpaging/guest/searchGuest.json"
+    this.inputPagingObj.deleteUrl = URLConstant.DeleteGuest
   }
   Add()
   {

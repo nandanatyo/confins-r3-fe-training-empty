@@ -3,12 +3,15 @@ import { InputLookupObj } from '../../../shared/model/input-lookup-obj.model';
 import { FormBuilder, Validators } from '@angular/forms';
 import { ActivatedRoute, Router } from '@angular/router';
 import { HttpClient } from '@angular/common/http';
+import { CommonConstant } from 'app/shared/constant/CommonConstant';
 import { NGXToastrService } from 'app/shared/services/toastr.service';
+import { formatDate } from '@angular/common';
 import { URLConstant } from '../../../shared/constant/URLConstant';
 import { AdInsConstant } from '../../../shared/AdInstConstant';
 import { AdInsHelper } from '../../../shared/AdInsHelper';
 import { NavigationConstant } from '../../../shared/NavigationConstant';
 import { ReqAddEditGuestObj } from '../../../shared/model/guest/ReqAddEditObj.model';
+
 
 @Component({
   selector: 'app-guest-add',
@@ -21,16 +24,16 @@ export class GuestAddComponent implements OnInit {
 
 
   FormGuest = this.fb.group({
-    GuestFullName: ['', Validators.required],
+    FullName: ['', Validators.required],
     IdNo: ['', Validators.required],
     Email: ['', Validators.required],
     Phone: ['', Validators.required],
     Address: ['', Validators.required],
     IsVip: [false],
+    Zipcode: ['', Validators.required],
     Kecamatan: ['', Validators.required],
     Kelurahan: ['', Validators.required],
     City: ['', Validators.required],
-    Zipcode: ['', Validators.required]
   })
 
 
@@ -48,11 +51,12 @@ export class GuestAddComponent implements OnInit {
     this.lookupInput.genericJson = "./assets/lookup/Zipcode/lookupZipcode.json";
     this.lookupInput.pagingJson = "./assets/lookup/Zipcode/lookupZipcode.json";
     if (this.GuestId > 0) {
-      this.http.post(URLConstant.GetAllGuests, { Id: this.GuestId }).subscribe(
+      this.http.post(URLConstant.GetGuestById, { Id: this.GuestId }).subscribe(
         (response: any) => {
           this.FormGuest.patchValue({
-            GuestFullName: response.GuestFullName,
+            FullName: response.FullName,
             Email: response.Email,
+            IdNo: response.IdNo,
             Phone: response.Phone,
             IsVip: response.IsVip,
             Address: response.Address,
@@ -69,7 +73,7 @@ export class GuestAddComponent implements OnInit {
   AddEditGuest() {
     let reqObj = new ReqAddEditGuestObj();
     reqObj.GuestId = this.GuestId;
-    reqObj.FullName = this.FormGuest.controls.GuestFullName.value;
+    reqObj.FullName = this.FormGuest.controls.FullName.value;
     reqObj.Email = this.FormGuest.controls.Email.value;
     reqObj.Phone = this.FormGuest.controls.Phone.value;
     reqObj.Kecamatan = this.FormGuest.controls.Kecamatan.value;
