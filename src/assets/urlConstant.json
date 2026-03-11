@@ -997,5 +997,9 @@
   "GetCategoryByCategoryId": "/x1/Category/GetCategoryByCategoryId",
   "GetAllCategories": "/x1/Category/GetAllCategories",
   "AddEditProduct": "/x1/Product/AddEditProduct",
-  "GetProductByProductCode":"/x1/Product/GetProductByProductCode"
+  "GetProductByProductCode": "/x1/Product/GetProductByProductCode",
+  "AddEditCustomer": "/x1/Cust/AddCustAndCustAddr",
+  "GetAllIdentityType": "/v1/RefIdentityType/GetAllRefIdentityType",
+  "GetCustAndCustAddrById": "/x1/Cust/GetAllCustDataByCustId",
+  "GetListKeyValueRefAddressKeyValue": "/x1/RefAddr/GetListKeyValueRefAddressKeyValue"
 }
