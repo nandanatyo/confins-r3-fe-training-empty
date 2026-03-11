@@ -487,6 +487,10 @@ export class NavigationConstant {
     public static CREDIT_INS_GROUP_PAGING = "/" + PathConstant.LR_VENDOR + "/" + PathConstant.VENDOR_CREDIT_INS + "/" + PathConstant.GROUP + "/" + PathConstant.PAGING;
     public static CREDIT_INS_GROUP_ADD_EDIT = "/" + PathConstant.LR_VENDOR + "/" + PathConstant.VENDOR_CREDIT_INS + "/" + PathConstant.GROUP + "/" + PathConstant.ADD_EDIT;
 
+    // guest
+    public static GUEST_PAGING = "/" + PathConstant.GUEST + "/" + PathConstant.GUEST_PAGING;
+    public static GUEST_ADD = "/" + PathConstant.GUEST + "/" + PathConstant.GUEST_ADD;
+    public static GUEST_VIEW = "/" + PathConstant.GUEST + "/" + PathConstant.GUEST_VIEW;
     //#endregiom
 
 
