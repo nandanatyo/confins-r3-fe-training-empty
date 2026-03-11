@@ -1,4 +1,11 @@
 export class PathConstant {
+    // Guest
+    public static GUEST = "guest";
+    public static GUEST_PAGING = "guest-paging";
+    public static GUEST_VIEW = "guest-view";
+    public static GUEST_ADD = "guest-add";
+    public static GUEST_EDIT = "guest-edit";
+
     // Notes: data yang di CombinePath itu arti ny ada lebih dari 1 Const dan ada /
 
     // layout-routes
