@@ -1,4 +1,3 @@
-<p>product-paging works!</p>
 <div class="card">
   <div class="col-md-12 mt-3">
     <h1>PRODUCT PAGING</h1>
@@ -24,8 +23,8 @@
         <tr *ngFor="let product of ListProduct">
           <td class="text-center"><a style="color: #009DA0;" (click)="GoToView(product.ProductCode)">{{ product.ProductCode }}</a></td>
           <td class="text-left">{{ product.ProductName }}</td>
-          <td class="text-right">{{ product.Price | currency:'Rp' }}</td>
-          <td class="text-center">{{ product.Stock }}</td>
+          <td class="text-right">{{ product.price | currency:'Rp' }}</td>
+          <td class="text-center">{{ product.stock }}</td>
           <td class="text-left">{{ product.ParentCategoryName }}</td>
           <td class="text-center">
             <button class="btn btn-raised btn-primary" (click)="EditToDetail(product.ProductCode)">Edit</button>
@@ -39,3 +38,4 @@
     </table>
   </div>
 </div>
+

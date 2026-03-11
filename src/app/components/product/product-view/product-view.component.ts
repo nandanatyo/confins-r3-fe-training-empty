@@ -1,7 +1,8 @@
 import { HttpClient } from '@angular/common/http';
 import { Component, OnInit } from '@angular/core';
-import { ActivatedRoute } from '@angular/router';
-import { Router, response } from 'express';
+import { ActivatedRoute, Router } from '@angular/router';
+import { URLConstant } from '../../../shared/constant/URLConstant';
+import { NavigationConstant } from '../../../shared/NavigationConstant';
 
 @Component({
   selector: 'app-product-view',
@@ -15,10 +16,9 @@ export class ProductViewComponent implements OnInit {
   Price: number = 0;
   Stock: number = 0;
   CategoryId: number = 0;
-  CategoryName: string ="";
-  ParentId: number;
+  CategoryName: string = "";
+  ParentId: number = 0;
   ParentCategoryName: string = "";
-
 
   constructor(private http: HttpClient,
     private route: ActivatedRoute,
@@ -32,24 +32,31 @@ export class ProductViewComponent implements OnInit {
         this.getProductDetail();
       }
     });
-
-    getProductDetail(): void {
-      this.http.post(URLConstant.GetProductByProductCode, { Code:
-          this.ProductCode }).subscribe(response: any) => {
-      this.ProductId = response.ProductId;
-      this.ProductCode = response.ProductCode;
-      this.ProductName = response.ProductName;
-      this.Price = response.Price;
-      this.Stock = response.Stock;
-      this.CategoryId = response.CategoryId;
-      this.CategoryName = response.CategoryName;
-      this.ParentId = response.ParentId;
-
-      if (this.ParentId) {
-        this.getParentCategory();
-      }
-        }
-    }
   }
 
+  getProductDetail(): void {
+    this.http.post(URLConstant.GetProductByProductCode, { Code: this.ProductCode }).subscribe(
+      (response: any) => {
+        this.ProductId = response.ProductId;
+        this.ProductCode = response.ProductCode;
+        this.ProductName = response.ProductName;
+        this.Price = response.price;
+        this.Stock = response.stock;
+        this.CategoryId = response.CategoryId;
+        this.CategoryName = response.CategoryName;
+        this.ParentId = response.parentId;
+
+      }
+    );
+  }
+
+  getParentCategory(): void {
+    this.http.post(URLConstant.GetCategoryByCategoryId, { Id: this.ParentId }).subscribe((response: any) => {
+      this.ParentCategoryName = response.CategoryName;
+    });
+  }
+
+  BackToPaging(): void {
+    this.router.navigate([NavigationConstant.PRODUCT_PAGING])
+  }
 }

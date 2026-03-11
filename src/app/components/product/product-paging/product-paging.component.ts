@@ -1,14 +1,13 @@
-import { HttpClient } from '@angular/common/http';
 import { Component, OnInit } from '@angular/core';
 import { Router } from '@angular/router';
-import { response } from 'express';
+import { HttpClient } from '@angular/common/http';
 import { URLConstant } from '../../../shared/constant/URLConstant';
 import { ProductForPagingObj } from '../../../shared/model/product/ProductForPagingObj.model';
 import { NavigationConstant } from '../../../shared/NavigationConstant';
 
 @Component({
   selector: 'app-product-paging',
-  templateUrl: './product-paging.component.html'  ,
+  templateUrl: './product-paging.component.html',
   styleUrls: ['./product-paging.component.css']
 })
 export class ProductPagingComponent implements OnInit {
@@ -19,40 +18,33 @@ export class ProductPagingComponent implements OnInit {
   ngOnInit(): void {
     this.http.post(URLConstant.GetAllProduct, {}).subscribe(
       (response: any) => {
-        this.ListProduct = response.ListProductByCategoryIdObj;
+        this.ListProduct = response.ListProductObj;
         this.ListProduct.forEach(product => {
           this.getParentCategory(product);
         });
       }
     )
   }
-
   getParentCategory(product: ProductForPagingObj): void {
     if (product.ParentId) {
-      this.http.post(URLConstant.GetCategoryByCategoryId, {
-        Id:
-          product.ParentId
-      }).subscribe(
+      this.http.post(URLConstant.GetCategoryByCategoryId, { Id: product.ParentId }).subscribe(
         (response: any) => {
           product.ParentCategoryName = response.CategoryName;
-        })
+        }
+      )
     }
   }
 
   EditToDetail(ev: string) {
-    this.router.navigate([NavigationConstant.PRODUCT_EDIT], { queryParams: { Code: ev } });}
+    this.router.navigate([NavigationConstant.PRODUCT_EDIT], { queryParams: { Code: ev } });
+  }
 
   GoToDetail() {
-    this.router.navigate([NavigationConstant.PRODUCT_ADD] );
+    this.router.navigate([NavigationConstant.PRODUCT_ADD], { queryParams: {} });
   }
 
   GoToView(ev: string) {
-    this.router.navigate([NavigationConstant.PRODUCT_VIEW], {
-      queryParams: {
-        Code:
-          ev
-      }
-    });
+    this.router.navigate([NavigationConstant.PRODUCT_VIEW], { queryParams: { Code: ev } });
   }
 
 }
