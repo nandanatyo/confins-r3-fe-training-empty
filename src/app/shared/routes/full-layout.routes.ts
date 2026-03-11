@@ -12,10 +12,10 @@ export const Full_ROUTES: Routes = [
     path: PathConstant.LR_DASHBOARD,
     loadChildren: () => import('app/dashboard/dashboard.module').then(m => m.DashboardModule)
   },
-  // {
-  //   path: PathConstant.LR_FORMS,
-  //   loadChildren: () => import('app/forms/forms.module').then(m => m.FormModule)
-  // },
+   //{
+   //  path: PathConstant.LR_FORMS,
+   //  loadChildren: () => import('app/forms/forms.module').then(m => m.FormModule)
+   //},
   {
     path: PathConstant.LR_COMPNT,
     loadChildren: () => import('app/components/ui-components.module').then(m => m.UIComponentsModule)
@@ -33,6 +33,10 @@ export const Full_ROUTES: Routes = [
     path: PathConstant.LR_INTEGRATION,
     loadChildren: () => import('app/integration/integration.module').then(m => m.IntegrationModule)
   },
+  {
+    path: PathConstant.GUEST,
+    loadChildren: () => import('app/components/guest/guest.module').then(m => m.GuestModule)
+  }
   
 
   // dynamic import remote module
