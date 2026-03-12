@@ -505,7 +505,14 @@ export class NavigationConstant {
     //Product-UC
     public static PRODUCT_UC_MANAGEMENT = '/' + PathConstant.PRODUCT_UC + '/' + PathConstant.PRODUCT_UC_PAGING;
     public static PRODUCT_UC_PAGING = '/' + PathConstant.PRODUCT_UC + "/" + PathConstant.PRODUCT_UC_PAGING
-    public static PRODUCT_UC_VIEW = '/' + PathConstant.PRODUCT_UC + "/" + PathConstant.PRODUCT_UC_VIEW
+  public static PRODUCT_UC_VIEW = '/' + PathConstant.PRODUCT_UC + "/" + PathConstant.PRODUCT_UC_VIEW
+
+  public static ORDER_MANAGEMENT_TE = '/' + PathConstant.ORDER_TE + "/" + PathConstant.ORDER_TE_PAGING
+  public static ORDER_TE_PAGING = '/' + PathConstant.ORDER_TE + "/" + PathConstant.ORDER_TE_PAGING
+
+  public static PRODUCT_MANAGEMENT_TE = '/' + PathConstant.PRODUCT_TE + "/" + PathConstant.PRODUCT_TE_PAGING
+  public static PRODUCT_TE_PAGING = '/' + PathConstant.PRODUCT_TE + "/" + PathConstant.PRODUCT_TE_PAGING
+    
 
   //#endregiom
 
