@@ -498,10 +498,18 @@ export class NavigationConstant {
   //Product AdIns
   public static PRODUCT_UC_PAGING = "/" + PathConstant.PRODUCT_UC + "/" + PathConstant.PRODUCT_UC_PAGING;
 
+  //Product TE
+  public static PRODUCT_TE_PAGING = "/" + PathConstant.PRODUCT_TE + "/" + PathConstant.PRODUCT_TE_PAGING;
+  public static PRODUCT_TE_VIEW = "/" + PathConstant.PRODUCT_TE + "/" + PathConstant.PRODUCT_TE_VIEW;
+
   //Customer
   public static CUSTOMER_PAGING = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_PAGING;
   public static CUSTOMER_ADD = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_ADD;
   public static CUSTOMER_EDIT = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_EDIT;
+
+  //Order
+  public static ORDER_PAGING = "/" + PathConstant.ORDER_MANAGEMENT_TE + "/" + PathConstant.ORDER_PAGING;
+  public static ORDER_VIEW = "/" + PathConstant.ORDER_MANAGEMENT_TE + "/" + PathConstant.ORDER_VIEW;
 
 
     public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
