@@ -824,5 +824,20 @@ export class PathConstant {
 
     // staff claim
     public static STAFF_CLAIM = "staff-claim";
-    public static STAFF_CLAIM_VIEW = PathConstant.STAFF_CLAIM + "/" + PathConstant.VIEW;
+  public static STAFF_CLAIM_VIEW = PathConstant.STAFF_CLAIM + "/" + PathConstant.VIEW;
+
+  //added by Rey FE
+  //Customer
+  public static CUSTOMER = "customer";
+  //add edit view
+  public static CUSTOMER_PAGING = "customer-paging";
+  public static CUSTOMER_VIEW = "customer-view";
+  public static CUSTOMER_ADD = "customer-add";
+  public static CUSTOMER_EDIT = "customer-edit";
+  //Order
+  public static ORDER = "order";
+  public static ORDER_PAGING = "order-paging";
+  public static ORDER_VIEW = "order-view";
+  public static ORDER_ADD = "order-add";
+  public static ORDER_EDIT = "order-edit";
 }

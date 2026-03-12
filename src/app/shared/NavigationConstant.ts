@@ -487,7 +487,12 @@ export class NavigationConstant {
     public static CREDIT_INS_GROUP_PAGING = "/" + PathConstant.LR_VENDOR + "/" + PathConstant.VENDOR_CREDIT_INS + "/" + PathConstant.GROUP + "/" + PathConstant.PAGING;
     public static CREDIT_INS_GROUP_ADD_EDIT = "/" + PathConstant.LR_VENDOR + "/" + PathConstant.VENDOR_CREDIT_INS + "/" + PathConstant.GROUP + "/" + PathConstant.ADD_EDIT;
 
-    //#endregiom
+  //#endregiom
+  //added by Reyvano FE
+  public static CUSTOMER_MANAGEMENT = PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_PAGING;
+  public static ORDER_MANAGEMENT = PathConstant.ORDER + "/" + PathConstant.ORDER_PAGING;
+  public static CUSTOMER_PAGING = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_PAGING;
+  public static CUSTOMER_ADD = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_ADD;
 
 
     public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";

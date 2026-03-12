@@ -1,0 +1,111 @@
+{
+  "title": "Order Pagination",
+  "sectionTitle": "Search Order Training",
+  "exportExcel": false,
+  "queryString": {
+    "name": "SearchOrder"
+  },
+  "component": [
+    {
+      "type": "textbox",
+      "label": "Search Customer ID",
+      "name": "h.CUST_ID",
+      "id": "CustID",
+      "placeholder": "Enter Customer ID",
+      "datatype": "text"
+    },
+    {
+      "type": "textbox",
+      "label": "Search Order Number",
+      "name": "h.ORDER_NO",
+      "id": "OrderNo",
+      "placeholder": "Enter Order Number",
+      "datatype": "text"
+    }
+  ],
+  "headerList": [
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Customer ID",
+      "name": "CUST_ID"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Order Number",
+      "name": "ORDER_NO"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Total Amount",
+      "name": "TOTAL_AMOUNT"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Order Date",
+      "name": "ORDER_DT"
+    }
+  ],
+  "bodyList": [
+    {
+      "type": "link",
+      "position": "center",
+      "property": "CustId",
+      "target": "_self",
+      "path": "/customer/customer-view",
+      "param":[
+        {
+          "type": "CustId",
+          "property": "CustId"
+        }
+      ]
+    },
+    {
+      "type": "link",
+      "position": "center",
+      "property": "OrderNo",
+      "target": "_self",
+      "path": "/order/order-view",
+      "param":[
+        {
+          "type": "OrderNo",
+          "property": "OrderNo"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "TotalAmount"
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "OrderDt"
+    },
+    {
+      "type": "action",
+      "position": "center",
+      "action": [
+        {
+          "type": "edit",
+          "path": "/order/order-edit",
+          "param":[
+            {
+              "type": "OrderNo",
+              "property": "OrderNo"
+            },
+            {
+              "type": "param",
+              "property": "edit"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+
+}
