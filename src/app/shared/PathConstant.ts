@@ -846,4 +846,15 @@ export class PathConstant {
   public static PRODUCT_UC_PAGING = "product-uc-paging";
   public static PRODUCT_UC_VIEW = "product-uc-view";
   public static PRODUCT_UC = "product-uc";
+
+
+  // Order TE
+  public static ORDER_MANAGEMENT_TE_PAGING = "order-management-te-paging";
+  public static ORDER_MANAGEMENT_TE_VIEW = "order-management-te-view";
+  public static ORDER_MANAGEMENT_TE = "order-management-te";
+
+  // Product TE
+  public static PRODUCT_MANAGEMENT_TE_PAGING = "product-te-paging";
+  public static PRODUCT_MANAGEMENT_TE_VIEW = "product-te-view";
+  public static PRODUCT_MANAGEMENT_TE = "product-management-te";
 }

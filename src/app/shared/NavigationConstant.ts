@@ -508,6 +508,15 @@ export class NavigationConstant {
   public static PRODUCT_UC_PAGING = "/" + PathConstant.PRODUCT_UC + "/" + PathConstant.PRODUCT_UC_PAGING
   public static PRODUCT_UC_VIEW = "/" + PathConstant.PRODUCT_UC + "/" + PathConstant.PRODUCT_UC_VIEW
 
+
+  // Order TE
+  public static ORDER_MANAGEMENT_TE = "/" + PathConstant.ORDER_MANAGEMENT_TE + "/" + PathConstant.ORDER_MANAGEMENT_TE_PAGING
+  public static ORDER_MANAGEMENT_TE_VIEW = "/" + PathConstant.ORDER_MANAGEMENT_TE + "/" + PathConstant.ORDER_MANAGEMENT_TE_VIEW
+
+  // Product TE
+  public static PRODUCT_MANAGEMENT_TE = "/" + PathConstant.PRODUCT_MANAGEMENT_TE + "/" + PathConstant.PRODUCT_MANAGEMENT_TE_PAGING
+  public static PRODUCT_MANAGEMENT_TE_VIEW = "/" + PathConstant.PRODUCT_MANAGEMENT_TE + "/" + PathConstant.PRODUCT_MANAGEMENT_TE_VIEW
+
   public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
 
 }
