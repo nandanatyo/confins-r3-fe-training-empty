@@ -497,6 +497,7 @@ export class NavigationConstant {
     public static PRODUCT_EDIT = "/" + PathConstant.PRODUCT + "/" + PathConstant.PRODUCT_EDIT;
     public static PRODUCT_UC_PAGING = "/" + PathConstant.PRODUCT_UC + "/" + PathConstant.PRODUCT_UC_PAGING;
     public static PRODUCT_UC_VIEW = "/" + PathConstant.PRODUCT_UC + "/" + PathConstant.PRODUCT_UC_VIEW;
+    public static PRODUCT_TE_MANAGEMENT = "/" + PathConstant.PRODUCT_TE + "/" + PathConstant.PRODUCT_TE_PAGING
     //#endregion
 
     //#region CUSTOMER
@@ -505,6 +506,10 @@ export class NavigationConstant {
     public static CUSTOMER_VIEW = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_VIEW;
     public static CUSTOMER_ADD = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_ADD;
     public static CUSTOMER_EDIT = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_EDIT;
+    //#endregion
+
+    //#region Order
+    public static ORDER_TE_MANAGEMENT = "/" + PathConstant.ORDER_TE + "/" + PathConstant.ORDER_TE_PAGING;
     //#endregion
 
 

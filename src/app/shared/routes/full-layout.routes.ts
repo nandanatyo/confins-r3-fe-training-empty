@@ -42,8 +42,16 @@ export const Full_ROUTES: Routes = [
     loadChildren: () => import('app/components/product-uc/product-uc.module').then(m => m.ProductUcModule)
   },
   {
+    path: PathConstant.PRODUCT_TE,
+    loadChildren: () => import('app/components/product-te/product-te.module').then(m => m.ProductTeModule)
+  },
+  {
     path: PathConstant.CUSTOMER,
     loadChildren: () => import('app/components/customer/customer.module').then(m => m.CustomerModule)
+  },
+  {
+    path: PathConstant.ORDER_TE,
+    loadChildren: () => import('app/components/order-te/order-te.module').then(m => m.OrderTEModule)
   },
 
   // dynamic import remote module
