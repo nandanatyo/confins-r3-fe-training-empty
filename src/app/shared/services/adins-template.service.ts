@@ -30,6 +30,7 @@ export class AdinsTemplateService extends UcTemplateService {
       { environment: 'LOSR3WEB', url: envi.losR3Web },
       { environment: 'LMSR3WEB', url: envi.lmsR3Web },
       { environment: 'LOS', url: envi.losUrl },
+      { environment: 'LocalHostBE', url: envi.LocalHostBE },
       { environment: 'CashBankUrl', url: envi.CashBankUrl },
       { environment: 'TAX', url: envi.TaxUrl},
     ];
