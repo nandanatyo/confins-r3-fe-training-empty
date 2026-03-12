@@ -1,0 +1,26 @@
+import { Component, OnInit } from '@angular/core';
+
+@Component({
+  selector: 'app-order-management-te-view',
+  templateUrl: './order-management-te-view.component.html',
+  styleUrls: ['./order-management-te-view.component.css']
+})
+export class OrderManagementTeViewComponent implements OnInit {
+  pageName: string;
+
+  constructor() {
+    this.pageName = "Orderview_kadekntn";
+   }
+
+  ngOnInit(): void {
+  }
+
+  handler={
+    callback: ($event) => this.callback($event)
+  }
+
+  callback($event){
+    console.log($event);
+  }
+
+}

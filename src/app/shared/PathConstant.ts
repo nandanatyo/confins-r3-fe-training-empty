@@ -1,5 +1,15 @@
 export class PathConstant {
-    // Notes: data yang di CombinePath itu arti ny ada lebih dari 1 Const dan ada /
+    // Product Management TE
+    public static PRODUCT_TE = "product-te"
+    public static PRODUCT_TE_PAGING = "product-te-paging"
+    public static PRODUCT_TE_VIEW = "product-te-view"
+
+
+    // Order Management TE
+    public static ORDER_MANAGEMENT_TE = "order-management-te";
+    public static ORDER_MANAGEMENT_TE_PAGING = "order-management-te-paging";
+    public static ORDER_MANAGEMENT_TE_VIEW = "order-management-te-view";
+    
     // Product uc
     public static PRODUCT_UC = "product-uc";
     public static PRODUCT_UC_PAGING = "product-uc-paging";

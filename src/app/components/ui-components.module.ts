@@ -7,6 +7,7 @@ import { MatchHeightModule } from "../shared/directives/match-height.directive";
 import { TagInputModule } from 'ngx-chips';
 import { UiSwitchModule } from 'ngx-ui-switch';
 import { AdInsSharedModule } from './adins-module/adins-shared.module';
+import { OrderManagementTePagingComponent } from './order-management-te/order-management-te-paging/order-management-te-paging.component';
 
 @NgModule({
     imports: [

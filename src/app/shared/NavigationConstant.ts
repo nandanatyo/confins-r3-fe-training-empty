@@ -2,6 +2,12 @@ import { environment } from "environments/environment";
 import { PathConstant } from "./PathConstant";
 
 export class NavigationConstant {
+    //Product TE
+    public static PRODUCT_TE_PAGING = "/" + PathConstant.PRODUCT_TE + "/" + PathConstant.PRODUCT_TE_PAGING;
+
+    //Order Management TE
+    public static ORDER_MANAGEMENT_TE_PAGING = "/" + PathConstant.ORDER_MANAGEMENT_TE + "/" + PathConstant.ORDER_MANAGEMENT_TE_PAGING; //'/Product-UC/Product-UC-Paging'
+    
 
     //Product UC
     public static PRODUCT_UC_PAGING = "/" + PathConstant.PRODUCT_UC + "/" + PathConstant.PRODUCT_UC_PAGING; //'/Product-UC/Product-UC-Paging'
