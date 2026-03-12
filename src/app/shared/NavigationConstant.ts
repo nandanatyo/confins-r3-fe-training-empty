@@ -496,11 +496,15 @@ export class NavigationConstant {
 
     public static CUSTOMER_MANAGEMENT = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_PAGING;
     public static CUSTOMER_PAGING = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_PAGING;
-  public static CUSTOMER_ADD = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_ADD;
-  public static CUSTOMER_EDIT = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_EDIT;
-  //#endregion
+    public static CUSTOMER_ADD = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_ADD;
+    public static CUSTOMER_EDIT = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_EDIT;
+    //#endregion
 
-  public static PRODUCT_UC_MANAGEMENT = "/" + PathConstant.PRODUCT_UC + "/" + PathConstant.PRODUCT_UC_PAGING;
+    public static PRODUCT_UC_MANAGEMENT = "/" + PathConstant.PRODUCT_UC + "/" + PathConstant.PRODUCT_UC_PAGING;
+    public static PRODUCT_TE_MANAGEMENT = "/" + PathConstant.PRODUCT_TE + "/" + PathConstant.PRODUCT_TE_PAGING;
+    public static PRODUCT_TE_VIEW = "/" + PathConstant.PRODUCT_TE + "/" + PathConstant.PRODUCT_TE_VIEW;
+    public static ORDER_TE_MANAGEMENT = "/" + PathConstant.ORDER_TE + "/" + PathConstant.ORDER_TE_PAGING;
+    public static ORDER_TE_VIEW = "/" + PathConstant.ORDER_TE + "/" + PathConstant.ORDER_TE_VIEW;
 
 
     public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
