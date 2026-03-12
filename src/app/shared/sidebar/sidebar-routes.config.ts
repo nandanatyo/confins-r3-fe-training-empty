@@ -15,6 +15,16 @@ export const ROUTES: RouteInfo[] = [
     Path: NavigationConstant.CUSTOMER_MANAGEMENT, Title: 'Customer Management', Icon: 'ft-user', Class:
       '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [],
     Params: []
+  },
+  {
+    Path: NavigationConstant.ORDER_MANAGEMENT_TE_PAGING, Title: 'Order Te', Icon: 'ft-user', Class:
+      '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [],
+    Params: []
+  },
+  {
+    Path: NavigationConstant.PRODUCT_MANAGEMENT_TE_PAGING, Title: 'Order Te', Icon: 'ft-user', Class:
+      '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [],
+    Params: []
   }
   
 ];

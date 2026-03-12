@@ -7,8 +7,7 @@ import { AdInsHelper } from '../../../shared/AdInsHelper';
  
 @Component({
   selector: 'app-customer-view',
-  templateUrl: './customer-view.component.html',
-  styleUrls: ['./customer-view.component.css']
+  templateUrl: './customer-view.component.html'
 })
 export class CustomerViewComponent implements OnInit {
   ucViewObj: UcViewGenericObj = new UcViewGenericObj();
