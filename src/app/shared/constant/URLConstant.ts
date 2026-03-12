@@ -1352,7 +1352,6 @@ export class URLConstant {
     //Product
   public static GetAllProduct = this.env.testing + urlConstant.GetAllProduct;
   public static GetCategoryByCategoryId = this.env.testing + urlConstant.GetCategoryByCategoryId;
-  //http://localhost:5001/x1/Category/GetAllCategories
   public static GetAllCategories = this.env.testing + urlConstant.GetAllCategories;
   public static AddEditProduct = this.env.testing + urlConstant.AddEditProduct;
   public static GetProductByProductCode = this.env.testing + urlConstant.GetProductByProductCode;
@@ -1363,5 +1362,10 @@ export class URLConstant {
   public static GetListKeyValueAddressValue = this.env.testing + urlConstant.GetListKeyValueAddressValue;
   public static GetCustByCustId = this.env.testing + urlConstant.GetCustByCustId;
 
+  /*//Customer
+  public static AddEditCustomer = this.env.testing + urlConstant.AddEditCustomer;
+  public static GetAllIdentityType = this.env.testing + urlConstant.GetAllIdentityType;
+  public static GetListKeyValueAddressValue = this.env.testing + urlConstant.GetListKeyValueAddressValue;
+  public static GetCustByCustId = this.env.testing + urlConstant.GetCustByCustId;*/
 
 }

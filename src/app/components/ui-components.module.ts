@@ -8,6 +8,7 @@ import { TagInputModule } from 'ngx-chips';
 import { UiSwitchModule } from 'ngx-ui-switch';
 import { AdInsSharedModule } from './adins-module/adins-shared.module';
 
+
 @NgModule({
     imports: [
         CommonModule,
@@ -21,6 +22,7 @@ import { AdInsSharedModule } from './adins-module/adins-shared.module';
         UiSwitchModule
     ],
     declarations: [
+
     ]
 })
 export class UIComponentsModule { }
