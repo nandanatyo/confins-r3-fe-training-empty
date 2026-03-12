@@ -5,6 +5,7 @@ import { Component, OnInit } from '@angular/core';
   templateUrl: './product-te-view.component.html',
   styleUrls: ['./product-te-view.component.css']
 })
+//lol
 export class ProductTeViewComponent implements OnInit {
   pageName: string;
   constructor() {
