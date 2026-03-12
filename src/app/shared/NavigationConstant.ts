@@ -1,5 +1,6 @@
 import { environment } from "environments/environment";
 import { PathConstant } from "./PathConstant";
+import path from "path";
 
 export class NavigationConstant {
 
@@ -503,6 +504,16 @@ export class NavigationConstant {
     public static UC_PRODUCT = "/" + PathConstant.UC_PRODUCT;
     public static UC_PRODUCT_PAGING = "/" + PathConstant.UC_PRODUCT + "/" + PathConstant.UC_PRODUCT_PAGING;
     public static UC_PRODUCT_VIEW = "/" + PathConstant.UC_PRODUCT + "/" + PathConstant.UC_PRODUCT_VIEW;
+
+    //Order TE
+    public static ORDER_TE = "/" + PathConstant.ORDER_TE;
+    public static ORDER_TE_PAGING = "/" + PathConstant.ORDER_TE + "/" + PathConstant.ORDER_TE_PAGING;
+    public static ORDER_TE_VIEW = "/" + PathConstant.ORDER_TE + "/" + PathConstant.ORDER_TE_VIEW;
+
+    //Product TE
+    public static PRODUCT_TE = "/" + PathConstant.PRODUCT_TE;
+    public static PRODUCT_TE_PAGING = "/" + PathConstant.PRODUCT_TE + "/" + PathConstant.PRODUCT_TE_PAGING;
+    public static PRODUCT_TE_VIEW = "/" + PathConstant.PRODUCT_TE + "/" + PathConstant.PRODUCT_TE_VIEW;
     //#endregiom
 
 
