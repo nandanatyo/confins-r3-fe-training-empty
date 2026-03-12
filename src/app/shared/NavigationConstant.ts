@@ -510,5 +510,10 @@ export class NavigationConstant {
     //#endregiom
 
 
-    public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
+  public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
+  public static ORDER_MANAGEMENT_TE_PAGING = "/" + PathConstant.ORDER_MANAGEMENT_TE + "/" + PathConstant.ORDER_MANAGEMENT_TE_PAGING
+  public static ORDER_MANAGEMENT_TE_VIEW = "/" + PathConstant.ORDER_MANAGEMENT_TE + "/" + PathConstant.ORDER_MANAGEMENT_TE_VIEW
+
+  public static PRODUCT_MANAGEMENT_TE_PAGING = "/" + PathConstant.PRODUCT_MANAGEMENT_TE + "/" + PathConstant.PRODUCT_MANAGEMENT_TE_PAGING
+  public static PRODUCT_MANAGEMENT_TE_VIEW = "/" + PathConstant.PRODUCT_MANAGEMENT_TE + "/" + PathConstant.PRODUCT_MANAGEMENT_TE_VIEW
 }
