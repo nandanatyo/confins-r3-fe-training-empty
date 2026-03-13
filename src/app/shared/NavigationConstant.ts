@@ -515,6 +515,11 @@ export class NavigationConstant {
     public static PRODUCT_TE = "/" + PathConstant.PRODUCT_TE;
     public static PRODUCT_TE_PAGING = "/" + PathConstant.PRODUCT_TE + "/" + PathConstant.PRODUCT_TE_PAGING;
     public static PRODUCT_TE_VIEW = "/" + PathConstant.PRODUCT_TE + "/" + PathConstant.PRODUCT_TE_VIEW;
+
+    //Customer TE
+    public static CUSTOMER_TE = "/" + PathConstant.CUSTOMER_TE;
+    public static CUSTOMER_TE_PAGING = "/" + PathConstant.CUSTOMER_TE + "/" + PathConstant.CUSTOMER_TE_PAGING;
+    public static CUSTOMER_TE_VIEW = "/" + PathConstant.CUSTOMER_TE + "/" + PathConstant.CUSTOMER_TE_VIEW;
     //#endregiom
 
 
