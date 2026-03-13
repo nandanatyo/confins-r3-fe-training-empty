@@ -56,6 +56,7 @@ Berikan nilai maksimal 25 poin untuk setiap komponen (Total Maksimal: 100):
 > 6. Untuk mendapatkan nama peserta selalu lihat dari branch yang sedang aktif
 > 7. Setiap kali ada salah selalu jelaskan dengan detail dan bandingkan dengan kunci jawaban
 > 8. Jangan di permasalahkan untuk penamaan variablenya, karena BE mereka belum tentu penamaanya sama dengan be kunci jawaban
+> 9. Jangan permasalahkan untuk Add dan Edit kalau tidak dipisah ataupun di pisah, asalkan untuk add dan edit dapat berjalan dengan baik maka tidak masalah.
 > [TAMBAHKAN SYARAT BARU DI SINI]
 
 ---
