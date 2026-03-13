@@ -852,5 +852,6 @@ export class PathConstant {
     public static ORDER_TE = "order-te";
     public static ORDER_TE_PAGING = "order-te-paging";
     public static ORDER_TE_VIEW = "order-te-view";
+    public static ORDER_TE_DETAIL = "order-te-detail";
     //#endregion
 }
