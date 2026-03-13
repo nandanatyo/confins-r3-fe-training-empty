@@ -6,7 +6,6 @@ import { ProductManagementTePagingComponent } from './product-management-te-pagi
 import { ProductManagementTeViewComponent } from './product-management-te-view/product-management-te-view.component';
 import { UcTemplateModule } from '@adins/uctemplate';
 
-
 @NgModule({
   declarations: [
     ProductManagementTePagingComponent,
