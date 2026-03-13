@@ -506,6 +506,9 @@ export class NavigationConstant {
     public static ORDER_TE_MANAGEMENT = "/" + PathConstant.ORDER_TE + "/" + PathConstant.ORDER_TE_PAGING;
     public static ORDER_TE_VIEW = "/" + PathConstant.ORDER_TE + "/" + PathConstant.ORDER_TE_VIEW;
 
+    public static CUSTOMER_TE_MANAGEMENT = "/" + PathConstant.CUSTOMER_TE + "/" + PathConstant.CUSTOMER_TE_PAGING;
+    public static CUSTOMER_TE_VIEW = "/" + PathConstant.CUSTOMER_TE + "/" + PathConstant.CUSTOMER_TE_VIEW;
+
 
     public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
 
