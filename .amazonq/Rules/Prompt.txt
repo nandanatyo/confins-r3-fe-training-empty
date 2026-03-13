@@ -52,6 +52,9 @@ Berikan nilai maksimal 25 poin untuk setiap komponen (Total Maksimal: 100):
 > 2. Penilaian tidak mencakup aspek Visual/CSS murni (fokus ke struktur HTML dan Logic TS).
 > 3. Jika peserta menggunakan cara berbeda dari kunci jawaban namun secara fungsional benar dan sesuai foto soal, berikan centang ?.
 > 4. Pastikan setelah membuat file markdown untuk di simpan di folder ini dan folder Output laporan di masukan ke: c:\Project\FE_QUIZ\QUIZ_BASIC_ANGULAR\LKS_Peserta\confins-r3-fe-training-empty.
+> 5. Pastikan Disemua hasil output untuk bagian Atasnya akan dimunculkan Nama, Branch dan Nilai total peserta
+> 6. Untuk mendapatkan nama peserta selalu lihat dari branch yang sedang aktif
+> 7. Setiap kali ada salah selalu jelaskan dengan detail dan bandingkan dengan kunci jawaban
 > [TAMBAHKAN SYARAT BARU DI SINI]
 
 ---
@@ -59,6 +62,7 @@ Berikan nilai maksimal 25 poin untuk setiap komponen (Total Maksimal: 100):
 ## 6. STRUKTUR LAPORAN (REPORT FORMAT)
 
 Nama: (Nama Peserta didapat dari nama branch)
+Nilai Peserta: [NialiPeserta/100]
 
 ### Penilaian Paging-Room
 - **Status:** (Jika benar: Penjelasan singkat teknis + ? | Jika salah: Penjelasan detail kesalahan & perbandingannya dengan kunci jawaban)
