@@ -59,6 +59,7 @@ Berikan nilai maksimal 25 poin untuk setiap komponen (Total Maksimal: 100):
 ## 6. STRUKTUR LAPORAN (REPORT FORMAT)
 
 Nama: (Nama Peserta didapat dari nama branch)
+Nilai Akhir: (Nilai Akhir Peserta)
 
 ### Penilaian Paging-Room
 - **Status:** (Jika benar: Penjelasan singkat teknis + ? | Jika salah: Penjelasan detail kesalahan & perbandingannya dengan kunci jawaban)
