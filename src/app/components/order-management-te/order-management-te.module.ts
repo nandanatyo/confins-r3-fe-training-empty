@@ -5,12 +5,14 @@ import { OrderManagementTeRoutingModule } from './order-management-te-routing.mo
 import { OrderManagementTePagingComponent } from './order-management-te-paging/order-management-te-paging.component';
 import { UcTemplateModule } from '@adins/uctemplate';
 import { OrderManagementTeViewComponent } from './order-management-te-view/order-management-te-view.component';
+import { OrderManagementTeDetailsComponent } from './order-management-te-details/order-management-te-details.component';
 
 
 @NgModule({
   declarations: [
     OrderManagementTePagingComponent,
-    OrderManagementTeViewComponent
+    OrderManagementTeViewComponent,
+    OrderManagementTeDetailsComponent
   ],
   imports: [
     CommonModule,
