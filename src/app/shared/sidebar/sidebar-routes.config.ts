@@ -8,6 +8,8 @@ export const ROUTES: RouteInfo[] = [
   { Path: NavigationConstant.CUSTOMER_MANAGEMENT, Title: 'Customer Management', Icon: 'ft-user', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] },
   { Path: NavigationConstant.PRODUCT_MANAGEMENT, Title: 'Product Management', Icon: 'ft-user', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] },
   { Path: NavigationConstant.PRODUCT_UC, Title: 'Product UC', Icon: 'ft-user', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] },
+  { Path: NavigationConstant.ORDER_MANAGEMENT_TE, Title: 'Order Management TE', Icon: 'ft-user', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] },
+   { Path: NavigationConstant.PRODUCT_MANAGEMENT_TE, Title: 'Product Management TE', Icon: 'ft-user', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] },
   // { Path: NavigationConstant.DASHBOARD, Title: 'Menu', Icon: 'ft-home', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] },
   // {
   //   Path: '', Title: 'Organization', Icon: 'ft-bar-chart-2', Class: 'has-sub', Badge: '', BadgeClass: '', IsExternalLink: false,

@@ -503,5 +503,15 @@ export class NavigationConstant {
     public static CUSTOMER_VIEW = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_VIEW   ;
     public static CUSTOMER_ADD = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_ADD   ;
 
+    //te
+    public static ORDER_MANAGEMENT_TE = "/" + PathConstant.ORDER_MANAGEMENT_TE + "/" + PathConstant.ORDER_MANAGEMENT_TE_PAGING  ;
+    public static ORDER_MANAGEMENT_TE_PAGING = "/" + PathConstant.ORDER_MANAGEMENT_TE + "/" + PathConstant.ORDER_MANAGEMENT_TE_PAGING  ;
+    public static ORDER_MANAGEMENT_TE_DETAIL = "/" + PathConstant.ORDER_MANAGEMENT_TE + "/" + PathConstant.ORDER_MANAGEMENT_TE_VIEW;
+
+    //te product
+    public static PRODUCT_MANAGEMENT_TE = "/" + PathConstant.PRODUCT_MANAGEMENT_TE + "/" + PathConstant.PRODUCT_MANAGEMENT_TE_PAGING  ;
+    public static PRODUCT_MANAGEMENT_TE_PAGING = "/" + PathConstant.PRODUCT_MANAGEMENT_TE + "/" + PathConstant.PRODUCT_MANAGEMENT_TE_PAGING  ;
+    public static PRODUCT_MANAGEMENT_TE_DETAIL = "/" + PathConstant.PRODUCT_MANAGEMENT_TE + "/" + PathConstant.PRODUCT_MANAGEMENT_TE_VIEW;
+
     public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
 }

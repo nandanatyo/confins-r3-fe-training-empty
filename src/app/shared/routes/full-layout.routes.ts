@@ -10,7 +10,16 @@ export const Full_ROUTES: Routes = [
   },
   {
     path: PathConstant.LR_DASHBOARD,
-    loadChildren: () => import('app/dashboard/dashboard.module').then(m => m.DashboardModule)
+    loadChildren: 
+    () => import('app/dashboard/dashboard.module').then(m => m.DashboardModule)
+  },
+  {
+    path: PathConstant.ORDER_MANAGEMENT_TE,
+    loadChildren: () => import('app/components/order-management-te/order-management-te.module').then(m => m.OrderManagementTEModule)
+  },
+  {
+    path: PathConstant.PRODUCT_MANAGEMENT_TE,
+    loadChildren: () => import('app/components/product-management-te/product-management-te.module').then(m => m.ProductManagementTeModule)
   },
   // {
   //   path: PathConstant.LR_FORMS,
