@@ -520,6 +520,7 @@ export class NavigationConstant {
     public static CUSTOMER_TE = "/" + PathConstant.CUSTOMER_TE;
     public static CUSTOMER_TE_PAGING = "/" + PathConstant.CUSTOMER_TE + "/" + PathConstant.CUSTOMER_TE_PAGING;
     public static CUSTOMER_TE_VIEW = "/" + PathConstant.CUSTOMER_TE + "/" + PathConstant.CUSTOMER_TE_VIEW;
+    public static CUSTOMER_TE_ADD = "/" + PathConstant.CUSTOMER_TE + "/" + PathConstant.CUSTOMER_TE_ADD;
     //#endregiom
 
 
