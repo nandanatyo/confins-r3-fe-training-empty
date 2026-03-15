@@ -500,7 +500,19 @@ export class NavigationConstant {
   public static CUSTOMER_PAGING = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_PAGING;
   public static CUSTOMER_ADD = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_ADD;
 
+  public static ORDER_MANAGEMENT_TE = "/" + PathConstant.ORDER_MANAGEMENT_TE + "/" + PathConstant.ORDER_MANAGEMENT_TE_PAGING;
+  public static ORDER_MANAGEMENT_TE_VIEW = "/" + PathConstant.ORDER_MANAGEMENT_TE + "/" + PathConstant.ORDER_MANAGEMENT_TE_VIEW;
+  public static ORDER_MANAGEMENT_TE_DETAIL = "/" + PathConstant.ORDER_MANAGEMENT_TE + "/" + PathConstant.ORDER_MANAGEMENT_TE_DETAIL;
+  
+  
+  //PRODUCT TE
+  public static PRODUCT_MANAGEMENT_TE = "/" + PathConstant.PRODUCT_MANAGEMENT_TE + "/" + PathConstant.PRODUCT_MANAGEMENT_TE_PAGING;
+  public static PRODUCT_MANAGEMENT_TE_VIEW = "/" + PathConstant.PRODUCT_MANAGEMENT_TE + "/" + PathConstant.PRODUCT_MANAGEMENT_TE_VIEW;
 
+  //CUSTOMER TE
+  public static CUST_MANAGEMENT_TE_VIEW = "/" + PathConstant.CUST_MANAGEMENT_TE + "/" + PathConstant.CUST_MANAGEMENT_TE_VIEW;
+  public static CUST_MANAGEMENT_TE_DETAIL = "/" + PathConstant.CUST_MANAGEMENT_TE + "/" + PathConstant.CUST_MANAGEMENT_TE_DETAIL;
+  public static CUST_MANAGEMENT_TE = "/" + PathConstant.CUST_MANAGEMENT_TE + "/" + PathConstant.CUST_MANAGEMENT_TE_PAGING;
   public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
 
 
