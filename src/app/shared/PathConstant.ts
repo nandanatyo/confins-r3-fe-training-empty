@@ -854,4 +854,5 @@ export class PathConstant {
   public static ORDER_MANAGEMENT_TE = "order-management-te";
   public static ORDER_PAGING = "order-management-paging";
   public static ORDER_VIEW = "order-management-view";
+  public static ORDER_DETAIL = "order-management-detail";
 }

@@ -510,6 +510,7 @@ export class NavigationConstant {
   //Order
   public static ORDER_PAGING = "/" + PathConstant.ORDER_MANAGEMENT_TE + "/" + PathConstant.ORDER_PAGING;
   public static ORDER_VIEW = "/" + PathConstant.ORDER_MANAGEMENT_TE + "/" + PathConstant.ORDER_VIEW;
+  public static ORDER_DETAIL = "/" + PathConstant.ORDER_MANAGEMENT_TE + "/" + PathConstant.ORDER_DETAIL;
 
 
     public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
