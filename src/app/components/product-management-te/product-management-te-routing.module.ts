@@ -6,7 +6,7 @@ import { ProductManagementTeViewComponent } from './product-management-te-view/p
 
 const routes: Routes = [
   { path: PathConstant.PRODUCT_MANAGEMENT_TE_PAGING, component: ProductManagementTePagingComponent },
-  { path: PathConstant.PRODUCT_MANAGEMENT_TE_VIEW, component: ProductManagementTeViewComponent },
+  { path: PathConstant.PRODUCT_MANAGEMENT_TE_VIEW, component: ProductManagementTeViewComponent }
 ];
 
 @NgModule({
