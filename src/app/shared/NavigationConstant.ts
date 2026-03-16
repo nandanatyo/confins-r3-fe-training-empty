@@ -490,5 +490,11 @@ export class NavigationConstant {
     //#endregiom
 
 
+  // Reservation
+  public static RESERVATION_MANAGEMENT_TE_PAGING = "/" + PathConstant.RESERVATION_MANAGEMENT_TE + "/" + PathConstant.RESERVATION_MANAGEMENT_TE_PAGING
+  public static RESERVATION_MANAGEMENT_TE_VIEW = "/" + PathConstant.RESERVATION_MANAGEMENT_TE + "/" + PathConstant.RESERVATION_MANAGEMENT_TE_VIEW
+  public static RESERVATION_MANAGEMENT_TE = "/" + PathConstant.RESERVATION_MANAGEMENT_TE + "/" + PathConstant.RESERVATION_MANAGEMENT_TE
+  public static RESERVATION_MANAGEMENT_TE_DETAIL = "/" + PathConstant.RESERVATION_MANAGEMENT_TE + "/" + PathConstant.RESERVATION_MANAGEMENT_TE_DETAIL
+
     public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
 }
