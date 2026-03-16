@@ -489,6 +489,9 @@ export class NavigationConstant {
 
     //#endregiom
 
+  //Reservation
+  public static RESERVATION_MANAGEMENT_TE = '/' + PathConstant.RESERVATION_TE + "/" + PathConstant.RESERVATION_TE_PAGING
+  public static RESERVATION_TE_PAGING = '/' + PathConstant.RESERVATION_TE + "/" + PathConstant.RESERVATION_TE_PAGING
 
     public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
 }
