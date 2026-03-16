@@ -24,15 +24,26 @@ export class AdinsTemplateService extends UcTemplateService {
 
   private configure() {
     const envi = URLConstant.env;
-    const listEnvironments = [
+const listEnvironments = [
+
       { environment: 'FOU', url: envi.FoundationR3Url},
+
       { environment: 'FOU_WEB', url: envi.FoundationR3Web },
+
       { environment: 'LOSR3WEB', url: envi.losR3Web },
+
       { environment: 'LMSR3WEB', url: envi.lmsR3Web },
+
       { environment: 'LOS', url: envi.losUrl },
+
       { environment: 'CashBankUrl', url: envi.CashBankUrl },
+
       { environment: 'TAX', url: envi.TaxUrl},
+
+      { environment: 'LocalHostBE', url: envi.LocalHostBE},
+
     ];
+ 
     this.environment  = environment;
     this.envConfig    = envi;
     this.urlConstant  = URLConstant;
