@@ -1,0 +1,22 @@
+import { NgModule } from "@angular/core";
+import { RouterModule, Routes } from "@angular/router";
+import { PathConstant } from "app/shared/PathConstant";
+import { ProductManagementTeViewComponent } from "./product-management-te-view/product-management-te-view.component";
+import { ProductManagementTePagingComponent } from "./product-management-te-paging/product-management-te-paging.component";
+
+const routes: Routes = [
+  {
+    path: PathConstant.PRODUCT_TE_PAGING,
+    component: ProductManagementTePagingComponent,
+  },
+  {
+    path: PathConstant.PRODUCT_TE_VIEW,
+    component: ProductManagementTeViewComponent,
+  },
+];
+
+@NgModule({
+  imports: [RouterModule.forChild(routes)],
+  exports: [RouterModule],
+})
+export class ProductManagementTERoutingModule {}

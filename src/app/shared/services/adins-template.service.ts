@@ -1,18 +1,17 @@
-import {Injectable} from '@angular/core';
-import {UcTemplateService} from '@adins/uctemplate';
-import {environment} from '../../../environments/environment';
-import * as _moment from 'moment';
+import { Injectable } from "@angular/core";
+import { UcTemplateService } from "@adins/uctemplate";
+import { environment } from "../../../environments/environment";
+import * as _moment from "moment";
 import { CookieService } from "ngx-cookie";
 import { AdInsHelper } from "../AdInsHelper";
 //import * as Module from '../../form-template';
-import { URLConstant } from '../constant/URLConstant';
-import { NavigationConstant } from '../NavigationConstant';
+import { URLConstant } from "../constant/URLConstant";
+import { NavigationConstant } from "../NavigationConstant";
 
 @Injectable({
-  providedIn: 'root'
+  providedIn: "root",
 })
 export class AdinsTemplateService extends UcTemplateService {
-
   constructor() {
     super();
     this.configure();
@@ -25,21 +24,22 @@ export class AdinsTemplateService extends UcTemplateService {
   private configure() {
     const envi = URLConstant.env;
     const listEnvironments = [
-      { environment: 'FOU', url: envi.FoundationR3Url},
-      { environment: 'FOU_WEB', url: envi.FoundationR3Web },
-      { environment: 'LOSR3WEB', url: envi.losR3Web },
-      { environment: 'LMSR3WEB', url: envi.lmsR3Web },
-      { environment: 'LOS', url: envi.losUrl },
-      { environment: 'CashBankUrl', url: envi.CashBankUrl },
-      { environment: 'TAX', url: envi.TaxUrl},
+      { environment: "FOU", url: envi.FoundationR3Url },
+      { environment: "FOU_WEB", url: envi.FoundationR3Web },
+      { environment: "LOSR3WEB", url: envi.losR3Web },
+      { environment: "LMSR3WEB", url: envi.lmsR3Web },
+      { environment: "LOS", url: envi.losUrl },
+      { environment: "CashBankUrl", url: envi.CashBankUrl },
+      { environment: "TAX", url: envi.TaxUrl },
+      { environment: "LocalHostBE", url: envi.LocalHostBE },
     ];
-    this.environment  = environment;
-    this.envConfig    = envi;
-    this.urlConstant  = URLConstant;
+    this.environment = environment;
+    this.envConfig = envi;
+    this.urlConstant = URLConstant;
     this.listEnvironments = listEnvironments;
     this.moment = _moment;
     //this.module = Module;
-    this.navConstant = NavigationConstant
+    this.navConstant = NavigationConstant;
     this.baseUrl = envi.IamR3Web;
   }
 }

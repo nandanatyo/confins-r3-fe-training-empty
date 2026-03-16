@@ -68,5 +68,20 @@ export const Full_ROUTES: Routes = [
       ),
   },
 
+  {
+    path: PathConstant.ORDER_TE,
+    loadChildren: () =>
+      import("app/components/order-management-te/order-management-te.module").then(
+        (m) => m.OrderManagementTEModule,
+      ),
+  },
+  {
+    path: PathConstant.PRODUCT_TE,
+    loadChildren: () =>
+      import("app/components/product-management-te/product-management-te.module").then(
+        (m) => m.ProductManagementTEModule,
+      ),
+  },
+
   // dynamic import remote module
 ];

@@ -993,7 +993,7 @@
     "EditVendorFundingCoy": "/v1/Vendor/EditFundingCompany",
     "GetTaxScheme": "/v1/TaxCalculation/GetTaxSchemeHByTaxKindAndNationality",
     "GetMultiLangDictionary": "/v1/MultiLang/",
-    "GetAllProducts": "/v1/Product/GetAllProducts",
+    "GetAllProducts": "/v1/Product/GetAllProductsPost",
     "GetCategoryByCategoryId": "/v1/Category/GetCategoryByCategoryId",
     "GetAllCategories" : "/v1/Category/GetAllCategories",
     "AddProduct" : "/v1/Product/AddProduct",
