@@ -489,6 +489,9 @@ export class NavigationConstant {
 
     //#endregiom
 
-
-    public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
+  //RSVP
+  public static RESERVATION_MANAGEMENT_TE_PAGING = "/" + PathConstant.RESERVATION_MANAGEMENT_TE + "/" + PathConstant.RESERVATION_MANAGEMENT_TE_PAGING;
+  public static RESERVATION_MANAGEMENT_TE_VIEW = "/" + PathConstant.RESERVATION_MANAGEMENT_TE + "/" + PathConstant.RESERVATION_MANAGEMENT_TE_VIEW;
+  //  public static ORDER_MANAGEMENT_TE_DETAIL = "/" + PathConstant.ORDER_MANAGEMENT_TE + "/" + PathConstant.ORDER_MANAGEMENT_TE_DETAIL;
+  public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
 }

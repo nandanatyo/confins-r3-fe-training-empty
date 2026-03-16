@@ -519,4 +519,9 @@ export const ROUTES: RouteInfo[] = [
   // },
   // { Path: 'https://pixinvent.com/apex-angular-4-bootstrap-admin-template/documentation', Title: 'Documentation', Icon: 'ft-book', Class: '', Badge: '', BadgeClass: '', IsExternalLink: true, Submenu: [] },
   // { Path: 'https://pixinvent.ticksy.com/', Title: 'Support', Icon: 'ft-life-buoy', Class: '', Badge: '', BadgeClass: '', IsExternalLink: true, Submenu: [] },
+  {
+    Path: NavigationConstant.RESERVATION_MANAGEMENT_TE_PAGING, Title: 'Reservation Te', Icon: 'ft-user', Class:
+      '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [],
+    Params: []
+  },
 ];

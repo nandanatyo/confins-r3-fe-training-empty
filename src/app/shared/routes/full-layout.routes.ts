@@ -33,6 +33,10 @@ export const Full_ROUTES: Routes = [
     path: PathConstant.LR_INTEGRATION,
     loadChildren: () => import('app/integration/integration.module').then(m => m.IntegrationModule)
   },
+  {
+    path: PathConstant.RESERVATION_MANAGEMENT_TE,
+    loadChildren: () => import('app/components/reservation-management-te/reservation-management-te.module').then(m => m.ReservationManagementTeModule)
+  },
   
 
   // dynamic import remote module
