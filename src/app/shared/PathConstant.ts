@@ -1,6 +1,12 @@
 export class PathConstant {
     // Notes: data yang di CombinePath itu arti ny ada lebih dari 1 Const dan ada /
 
+    // reservation
+    public static RESERVATION = "reservation-management"
+    public static RESERVATION_PAGING = "reservation-management-paging"
+    public static RESERVATION_VIEW = "reservation-management-view"
+    public static RESERVATON_ADD = "reservation-management-add"
+    
     // layout-routes
     //#region layout-routes
     public static LR_DASHBOARD = "Dashboard";

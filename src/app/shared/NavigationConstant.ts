@@ -3,6 +3,8 @@ import { PathConstant } from "./PathConstant";
 
 export class NavigationConstant {
 
+    public static RESERVATION_PAGING = "/" + PathConstant.RESERVATION + "/" + PathConstant.RESERVATION_PAGING;
+
     public static DASHEMPTY = "/" + PathConstant.LR_DASHBOARD + "/" + PathConstant.DASHEMPTY; //'/Dashboard/Dash-Empty'
     public static DASHBOARD = "/" + PathConstant.LR_DASHBOARD + "/" + PathConstant.DASHBOARD; //'/Dashboard/Dash-Board'
     public static BACK_TO_PAGING = '..' + "/" + PathConstant.PAGING; //'../Paging'
