@@ -3,6 +3,13 @@ import { PathConstant } from "./PathConstant";
 
 export class NavigationConstant {
 
+    // Quiz Reservation
+    public static RESERVATION_MANAGEMENT = "/" + PathConstant.RESERVATION + "/" + PathConstant.RESERVATION_PAGING;
+    public static RESERVATION_PAGING = "/" + PathConstant.RESERVATION + "/" + PathConstant.RESERVATION_PAGING;
+    public static RESERVATION_VIEW = "/" + PathConstant.RESERVATION + "/" + PathConstant.RESERVATION_VIEW;
+    public static RESERVATION_ADD = "/" + PathConstant.RESERVATION + "/" + PathConstant.RESERVATION_ADD;
+    public static RESERVATION_EDIT = "/" + PathConstant.RESERVATION + "/" + PathConstant.RESERVATION_EDIT;
+
     public static DASHEMPTY = "/" + PathConstant.LR_DASHBOARD + "/" + PathConstant.DASHEMPTY; //'/Dashboard/Dash-Empty'
     public static DASHBOARD = "/" + PathConstant.LR_DASHBOARD + "/" + PathConstant.DASHBOARD; //'/Dashboard/Dash-Board'
     public static BACK_TO_PAGING = '..' + "/" + PathConstant.PAGING; //'../Paging'

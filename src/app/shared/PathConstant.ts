@@ -825,4 +825,11 @@ export class PathConstant {
     // staff claim
     public static STAFF_CLAIM = "staff-claim";
     public static STAFF_CLAIM_VIEW = PathConstant.STAFF_CLAIM + "/" + PathConstant.VIEW;
+
+    // Quiz Reservation
+    public static RESERVATION = "reservation"
+    public static RESERVATION_PAGING = "reservation-paging"
+    public static RESERVATION_VIEW = "reservation-view"
+    public static RESERVATION_ADD = "reservation-add"
+    public static RESERVATION_EDIT = "reservation-edit"
 }
