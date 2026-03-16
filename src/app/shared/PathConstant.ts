@@ -822,6 +822,11 @@ export class PathConstant {
     public static NOTARY_COMPANY = "NotaryCompany";
     public static NOTARY_PERSONAL = "NotaryPersonal";
 
+    public static RESERVATION = "reservation";
+    public static RESERVATION_PAGING = "reservation-paging";
+    public static RESERVATION_VIEW = "reservation-view";
+    public static RESERVATION_ADD = "reservation-add";
+
     // staff claim
     public static STAFF_CLAIM = "staff-claim";
     public static STAFF_CLAIM_VIEW = PathConstant.STAFF_CLAIM + "/" + PathConstant.VIEW;
