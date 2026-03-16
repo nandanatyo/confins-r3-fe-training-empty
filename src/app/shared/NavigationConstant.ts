@@ -519,6 +519,7 @@ export class NavigationConstant {
   //order
   public static ORDER_MANAGEMENT_TE_PAGING = "/" + PathConstant.ORDER_MANAGEMENT_TE + "/" + PathConstant.ORDER_MANAGEMENT_TE_PAGING;
   public static ORDER_MANAGEMENT_TE_VIEW = "/" + PathConstant.ORDER_MANAGEMENT_TE + "/" + PathConstant.ORDER_MANAGEMENT_TE_VIEW;
+  public static ORDER_MANAGEMENT_TE_DETAIL = "/" + PathConstant.ORDER_MANAGEMENT_TE + "/" + PathConstant.ORDER_MANAGEMENT_TE_DETAIL;
 
   //product
   public static PRODUCT_MANAGEMENT_TE_PAGING = "/" + PathConstant.PRODUCT_MANAGEMENT_TE + "/" + PathConstant.PRODUCT_MANAGEMENT_TE_PAGING;

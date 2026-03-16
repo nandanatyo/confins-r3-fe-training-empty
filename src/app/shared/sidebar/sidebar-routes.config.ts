@@ -22,7 +22,7 @@ export const ROUTES: RouteInfo[] = [
     Params: []
   },
   {
-    Path: NavigationConstant.PRODUCT_MANAGEMENT_TE_PAGING, Title: 'Order Te', Icon: 'ft-user', Class:
+    Path: NavigationConstant.PRODUCT_MANAGEMENT_TE_PAGING, Title: 'Product Te', Icon: 'ft-user', Class:
       '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [],
     Params: []
   }
