@@ -39,7 +39,7 @@ export const Full_ROUTES: Routes = [
   },
   {
     path: PathConstant.RESERVATION_TE,
-    loadChildren: () => import('app/components/reservation-management-te/reservation-management-te-routing.module').then(m => m.ReservationManagementTERoutingModule)
+    loadChildren: () => import('app/components/reservation-management-te/reservation-management-te.module').then(m => m.ReservationManagementTEModule)
   }
   
 

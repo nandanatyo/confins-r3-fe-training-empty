@@ -9,7 +9,7 @@ export class ReservationManagementTeViewComponent implements OnInit {
   pageName: string;
 
   constructor() {
-    this.pageName = "Exercise2_nathanalexius_reservationpaging";
+    this.pageName = "Exercise2_nathanalexius_reservationview";
   }
 
   ngOnInit(): void {
