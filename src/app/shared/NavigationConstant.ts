@@ -491,4 +491,8 @@ export class NavigationConstant {
 
 
     public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
+    public static RESERVATION_PAGING = PathConstant.RESERVATION + "/" + PathConstant.RESERVATION_PAGING;
+    public static RESERVATION_VIEW = PathConstant.RESERVATION + "/" + PathConstant.RESERVATION_VIEW;
+    public static RESERVATION_ADD = PathConstant.RESERVATION + "/" + PathConstant.RESERVATION_ADD;
+    public static RESERVATION_EDIT = PathConstant.RESERVATION + "/" + PathConstant.RESERVATION_EDIT;
 }

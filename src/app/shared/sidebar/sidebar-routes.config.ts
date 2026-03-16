@@ -1,11 +1,21 @@
-import { RouteInfo } from './sidebar.metadata';
-import { CommonConstant } from '../constant/CommonConstant';
-import { NavigationConstant } from '../NavigationConstant';
+import { RouteInfo } from "./sidebar.metadata";
+import { CommonConstant } from "../constant/CommonConstant";
+import { NavigationConstant } from "../NavigationConstant";
+import { PathConstant } from "../PathConstant";
 
 //Sidebar menu Routes and data
 export const ROUTES: RouteInfo[] = [
-
-  { Path: "Customer/NewCustomer", Title: 'New Customer Test', Icon: 'ft-user', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] },
+  {
+    Path: PathConstant.RESERVATION + "/" + PathConstant.RESERVATION_PAGING,
+    Title: "Reservation Management",
+    Icon: "ft-user",
+    Class: "",
+    Badge: "",
+    BadgeClass: "",
+    IsExternalLink: false,
+    Submenu: [],
+    Params: [],
+  },
   // { Path: NavigationConstant.DASHBOARD, Title: 'Menu', Icon: 'ft-home', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] },
   // {
   //   Path: '', Title: 'Organization', Icon: 'ft-bar-chart-2', Class: 'has-sub', Badge: '', BadgeClass: '', IsExternalLink: false,
@@ -170,7 +180,6 @@ export const ROUTES: RouteInfo[] = [
   //         { Path: NavigationConstant.CREDIT_INS_BRANCH_PAGING, Title: 'Credit Insurance Branch', Icon: '', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] },
   //         { Path: NavigationConstant.CREDIT_INS_GROUP_PAGING, Title: 'Credit Insurance Group', Icon: '', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] },
 
-
   //       ], Params: []
   //     },
   //     {
@@ -247,7 +256,7 @@ export const ROUTES: RouteInfo[] = [
   //     { Path: NavigationConstant.CUST_EDIT_MAIN_DATA_PAGING, Title: 'Edit Main Data Customer', Icon: '', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] },
   //     { Path: NavigationConstant.CUST_FAMILY_PAGING, Title: 'Customer Family', Icon: '', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] },
   //     { Path: NavigationConstant.CUST_SHRHLDR_PAGING, Title: 'Customer Shareholder', Icon: '', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] },
-  //     // { Path: NavigationConstant.CUST_GUARANTOR_PAGING, Title: 'Customer Guarantor', Icon: '', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params : []  },  
+  //     // { Path: NavigationConstant.CUST_GUARANTOR_PAGING, Title: 'Customer Guarantor', Icon: '', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params : []  },
   //     { Path: NavigationConstant.CUST_NEG_PAGING, Title: 'Negative Customer', Icon: '', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] },
   //     { Path: NavigationConstant.CUST_NEG_UPLOAD, Title: 'Upload Negative Customer', Icon: '', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] },
   //     { Path: NavigationConstant.CUST_NEG_RVW_UPLOAD_PAGING, Title: 'Review Upload Negative Customer', Icon: '', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] },
