@@ -1,0 +1,163 @@
+{
+    "title": "Book Paging",
+    "sectionTitle": "Book Paging",
+    "exportExcel": "false",
+    "querystring": {
+        "name": "SearchBook"
+    },
+    "component": [
+        {
+            "type": "textbox",
+            "label": "Book Title",
+            "name": "BOOK_TITLE",
+            "id": "bookTitleId",
+            "placeholder": "Input Book Title",
+            "datatype": "text"
+        },
+        {
+            "type": "textbox",
+            "label": "Book Author Name",
+            "name": "BOOK_AUTHOR_NAME",
+            "id": "bookAuthorNameId",
+            "placeholder": "Input Book Author Name",
+            "datatype": "text"
+        },
+        {
+            "type": "textbox",
+            "label": "Book Publisher",
+            "name": "BOOK_PUBLISHER",
+            "id": "bookPublisherId",
+            "placeholder": "Input Book Publisher",
+            "datatype": "text"
+        },
+        {
+            "type": "datepicker",
+            "label": "Publish Date",
+            "name": "PUBLISH_DATE",
+            "id": "publishDateId",
+            "datatype": "text"
+        }
+    ],
+    "headerList": [
+        {
+            "type": "sort",
+            "postition": "center",
+            "label": "Book Title",
+            "name": "b.BOOK_TITLE"
+        },
+        {
+            "type": "sort",
+            "postition": "center",
+            "label": "Book Author Name",
+            "name": "b.BOOK_AUTHOR_NAME"
+        },
+        {
+            "type": "sort",
+            "postition": "center",
+            "label": "Book Publisher",
+            "name": "b.BOOK_PUBLISHER"
+        },
+        {
+            "type": "sort",
+            "postition": "center",
+            "label": "Book Category",
+            "name": "b.BOOK_CATEGORY"
+        },
+        {
+            "type": "sort",
+            "postition": "center",
+            "label": "Stock Available",
+            "name": "b.STOCK_AVAILABLE"
+        },
+        {
+            "type": "sort",
+            "postition": "center",
+            "label": "Publish Date",
+            "name": "b.PUBLISH_DATE"
+        },
+        {
+            "type": "label",
+            "postition": "center",
+            "label": "Action"
+        }
+    ],
+    "bodyList": [
+        {
+            "type": "link",
+            "position": "left",
+            "property": "BookTitle",
+            "target": "_self",
+            "path": "/book/book-view",
+            "param": [
+                {
+                    "type": "BookTitle",
+                    "property": "BookTitle"
+                },
+                {
+                    "type": "BookAuthorName",
+                    "property": "BookAuthorName"
+                }
+            ]
+        },
+        {
+            "type": "text",
+            "position": "left",
+            "property": "BookAuthorName"
+        },
+        {
+            "type": "text",
+            "position": "left",
+            "property": "BookPublisher"
+        },
+        {
+            "type": "text",
+            "position": "center",
+            "property": "BookCategory"
+        },
+        {
+            "type": "text",
+            "position": "center",
+            "property": "StockAvailable"
+        },
+        {
+            "type": "text",
+            "position": "center",
+            "property": "PublishDate"
+        },
+        {
+            "type": "action",
+            "position": "center",
+            "action": [
+                {
+                    "type": "edit",
+                    "path": "/book/book-details",
+                    "param": [
+                        {
+                            "type": "BookId",
+                            "property": "BookId"
+                        },
+                        {
+                            "type": "mode",
+                            "property": "Edit"
+                        }
+                    ],
+                    "icon": "ft-edit-2"
+                },
+                {
+                    "type": "delete",
+                    "param": [
+                        {
+                            "type": "BookTitle",
+                            "property": "BookTitle"
+                        },
+                        {
+                            "type": "BookAuthorName",
+                            "property": "BookAuthorName"
+                        }
+                    ],
+                    "icon": "ft-trash-2"
+                }
+            ]
+        }
+    ]
+}

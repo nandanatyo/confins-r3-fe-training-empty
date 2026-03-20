@@ -20,7 +20,7 @@ export const Full_ROUTES: Routes = [
     path: PathConstant.LR_COMPNT,
     loadChildren: () => import('app/components/ui-components.module').then(m => m.UIComponentsModule)
   },
-  
+
   {
     path: PathConstant.LR_PAGES,
     loadChildren: () => import('app/pages/full-pages/full-pages.module').then(m => m.FullPagesModule)
@@ -33,7 +33,11 @@ export const Full_ROUTES: Routes = [
     path: PathConstant.LR_INTEGRATION,
     loadChildren: () => import('app/integration/integration.module').then(m => m.IntegrationModule)
   },
-  
+  {
+    path: PathConstant.BOOK,
+    loadChildren: () => import('app/components/book/book.module').then(m => m.BookModule)
+  },
+
 
   // dynamic import remote module
 

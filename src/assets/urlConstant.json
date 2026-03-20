@@ -992,5 +992,9 @@
     "AddVendorFundingCoy": "/v1/Vendor/AddFundingCompany",
     "EditVendorFundingCoy": "/v1/Vendor/EditFundingCompany",
     "GetTaxScheme": "/v1/TaxCalculation/GetTaxSchemeHByTaxKindAndNationality",
-    "GetMultiLangDictionary": "/v1/MultiLang/"
+    "GetMultiLangDictionary": "/v1/MultiLang/",
+    "GetDetailBookByTitleAndAuthor": "/x1/Book/GetDetailBookByTitleAndAuthor",
+    "GetDetailBookById": "/x1/Book/GetDetailBookById",
+    "AddBook": "/x1/Book/AddBook",
+    "UpdBook": "/x1/Book/UpdBook"
 }

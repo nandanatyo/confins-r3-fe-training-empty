@@ -1,5 +1,6 @@
 import * as _urlConstant from "../../../assets/urlConstant.json";
 import * as _environment from "../../../assets/config/enviConfig.json";
+import { url } from "node:inspector";
 
 const urlConstant = _urlConstant;
 export class URLConstant {
@@ -547,7 +548,7 @@ export class URLConstant {
     public static GetListKvpVendorObjByCategoryCode = this.env.FoundationR3Url + urlConstant.GetListKvpVendorObjByCategoryCode;
     public static GetListVendorContactPersonWithoutJobPositionByVendorId = this.env.FoundationR3Url + urlConstant.GetListVendorContactPersonWithoutJobPositionByVendorId;
     public static GetVendorAddrByVendorIdOnly = this.env.FoundationR3Url + urlConstant.GetVendorAddrByVendorIdOnly;
-    
+
     //VENDOR FUNDING COY
     public static AddVendorFundingCoy = this.env.FoundationR3Url + urlConstant.AddVendorFundingCoy;
     public static EditVendorFundingCoy = this.env.FoundationR3Url + urlConstant.EditVendorFundingCoy;
@@ -1342,11 +1343,17 @@ export class URLConstant {
     //OCR 
     public static GetOCRKTPData = this.env.FoundationR3Url + urlConstant.GetOCRKTPData;
     public static GetOCRNPWPData = this.env.FoundationR3Url + urlConstant.GetOCRNPWPData;
-    
+
     //#region IDENTITY PROVIDER
     public static GetIdentityProviders = this.env.FoundationR3Url + urlConstant.GetIdentityProviders;
     //#endregion
 
     // MULTILANG
     public static GetMultiLangDictionary = this.env.FoundationR3Url + urlConstant.GetMultiLangDictionary;
+
+    // book
+    public static GetDetailBookByTitleAndAuthor = this.env.LocalHostBE + urlConstant.GetDetailBookByTitleAndAuthor;
+    public static GetDetailBookById = this.env.LocalHostBE + urlConstant.GetDetailBookById;
+    public static AddBook = this.env.LocalHostBE + urlConstant.AddBook;
+    public static UpdBook = this.env.LocalHostBE + urlConstant.UpdBook;
 }

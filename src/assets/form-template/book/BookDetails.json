@@ -1,0 +1,434 @@
+{
+    "title": "Book Details",
+    "hideTitle": false,
+    "id": "book_details",
+    "addButton": false,
+    "addLink": "",
+    "pathOption": "",
+    "backButton": false,
+    "component": [
+        {
+            "form": {
+                "subsection": {
+                    "title": "Book Information",
+                    "isVertical": true,
+                    "isSubsection": true,
+                    "isCollapsed": false,
+                    "isModeAdd": true,
+                    "formInput": [
+                        {
+                            "Action": [],
+                            "Type": "TEXT",
+                            "Label": "Book Title",
+                            "Variable": "BookTitle",
+                            "Value": "",
+                            "Pattern": "",
+                            "IsRequired": false,
+                            "IsUppercase": false,
+                            "IsCallback": false,
+                            "IsReadonly": true,
+                            "IsHide": true,
+                            "IsEditable": true,
+                            "Placeholder": ""
+                        },
+                        {
+                            "Action": [],
+                            "Type": "TEXT",
+                            "Label": "Book Author Name",
+                            "Variable": "BookAuthorName",
+                            "Value": "",
+                            "Pattern": "",
+                            "IsRequired": true,
+                            "IsUppercase": true,
+                            "IsCallback": false,
+                            "IsReadonly": true,
+                            "IsHide": true,
+                            "IsEditable": true,
+                            "Placeholder": ""
+                        },
+                        {
+                            "Action": [],
+                            "Type": "TEXT",
+                            "Label": "Book Publisher",
+                            "Variable": "BookPublisher",
+                            "Value": "",
+                            "Pattern": "",
+                            "IsRequired": true,
+                            "IsUppercase": true,
+                            "IsCallback": false,
+                            "IsReadonly": true,
+                            "IsHide": true,
+                            "IsEditable": true,
+                            "Placeholder": ""
+                        },
+                        {
+                            "Action": [],
+                            "Type": "TEXT",
+                            "Label": "Book Category",
+                            "Variable": "Book",
+                            "Value": "",
+                            "Pattern": "",
+                            "IsRequired": true,
+                            "IsUppercase": true,
+                            "IsCallback": false,
+                            "IsReadonly": true,
+                            "IsHide": true,
+                            "IsEditable": true,
+                            "Placeholder": ""
+                        },
+                        {
+                            "Action": [],
+                            "Type": "DATE",
+                            "Label": "Publish Date",
+                            "Variable": "PublishDate",
+                            "IsRequired": true,
+                            "IsCallback": false,
+                            "IsReadonly": false,
+                            "IsHide": false,
+                            "IsEditable": true,
+                            "Max": null,
+                            "MinDtCode": null,
+                            "MinOperator": null,
+                            "MinValue": null,
+                            "MaxDtCode": null,
+                            "MaxOperator": null,
+                            "MaxValue": null,
+                            "DtRestrictOptMin": "",
+                            "DtRestrictOptMax": "",
+                            "Value": ""
+                        }
+                    ],
+                    "onLoad": [
+                        {
+                            "conditions": [
+                                {
+                                    "property": "mode",
+                                    "restriction": "EQ",
+                                    "value": "Edit"
+                                }
+                            ],
+                            "isUseApi": true,
+                            "reqObj": [
+                                {
+                                    "propName": "bookTitle",
+                                    "propValue": "BookTitle"
+                                },
+                                {
+                                    "propName": "bookAuthorName",
+                                    "propValue": "BookAuthorName"
+                                }
+                            ],
+                            "environment": "LocalHostBE",
+                            "apiPath": "x1/Book/GetDetailBookByTitleAndAuthor"
+                        }
+                    ],
+                    "criteria": [],
+                    "mapCookie": [],
+                    "initAction": [
+                        {
+                            "type": "showField",
+                            "condition": [
+                                {
+                                    "variable": "mode",
+                                    "restriction": "Eq",
+                                    "value": "Edit"
+                                }
+                            ],
+                            "listField": [
+                                "BookId"
+                            ],
+                            "isRevertable": true
+                        }
+                    ]
+                }
+            },
+            "id": "07fba39e-4a2f-4292-b7ea-e0d375063f9f"
+        },
+        {
+            "formarray": {
+                "title": "Room Service",
+                "isSubsection": true,
+                "isModeAdd": true,
+                "formGroupName": "AddRoomServices",
+                "canAdd": true,
+                "isFromApi": true,
+                "resultData": "",
+                "customObjName": "RoomService",
+                "formInput": {
+                    "headerList": [
+                        {
+                            "Label": "Service Description",
+                            "IsHide": false
+                        },
+                        {
+                            "Label": "Date",
+                            "IsHide": false
+                        },
+                        {
+                            "Label": "Price",
+                            "IsHide": false
+                        }
+                    ],
+                    "bodyList": [
+                        {
+                            "Type": "TEXT",
+                            "Label": "Service Description",
+                            "Variable": "ServiceDescr",
+                            "Pattern": "",
+                            "IsRequired": true,
+                            "IsUppercase": false,
+                            "IsCallback": false,
+                            "IsReadonly": false,
+                            "IsHide": false,
+                            "IsEditable": true,
+                            "Placeholder": "",
+                            "Value": ""
+                        },
+                        {
+                            "Type": "DATE",
+                            "Label": "Date",
+                            "Variable": "ServiceDt",
+                            "IsRequired": true,
+                            "IsCallback": false,
+                            "IsReadonly": false,
+                            "IsHide": false,
+                            "IsEditable": true,
+                            "Max": null,
+                            "MinDtCode": null,
+                            "MinOperator": null,
+                            "MinValue": null,
+                            "MaxDtCode": null,
+                            "MaxOperator": null,
+                            "MaxValue": null,
+                            "DtRestrictOptMin": "",
+                            "DtRestrictOptMax": "",
+                            "Value": ""
+                        },
+                        {
+                            "Type": "CURRENCY",
+                            "Label": "Price",
+                            "Variable": "ServicePrice",
+                            "IsRequired": true,
+                            "IsCallback": false,
+                            "IsReadonly": false,
+                            "IsHide": false,
+                            "IsEditable": true,
+                            "Min": "",
+                            "Max": "",
+                            "CurrencyMaskConfig": {
+                                "precision": "2"
+                            }
+                        }
+                    ],
+                    "addBodyList": [],
+                    "footerList": []
+                },
+                "getData": {
+                    "environment": "LocalHostBE",
+                    "apiPath": "/x1/RoomService/GetRoomServiceByReservIdNo",
+                    "reqObj": {
+                        "Code": "ReservationIdNo"
+                    }
+                }
+            },
+            "id": "0a2dd585-b42f-449f-b297-5b5480282acc"
+        }
+    ],
+    "serviceUrl": {
+        "add": {
+            "environment": "",
+            "apiPath": "",
+            "apiUrl": ""
+        },
+        "edit": {
+            "environment": "",
+            "apiPath": "",
+            "apiUrl": ""
+        },
+        "createRfa": {
+            "environment": "",
+            "apiPath": "",
+            "apiUrl": ""
+        }
+    },
+    "isRedirect": false,
+    "redirectOption": "",
+    "redirectLink": "",
+    "hideSubmitButton": false,
+    "hideCancelButton": false,
+    "listBtn": [],
+    "onInit": [],
+    "isOverrideSubmit": true,
+    "onSubmit": [
+        {
+            "conditions": [
+                {
+                    "restriction": "NEQ",
+                    "value": "edit",
+                    "property": "mode"
+                }
+            ],
+            "result": {
+                "environment": "LocalHostBE",
+                "path": "/x1/Reservation/AddReservation",
+                "onError": {
+                    "type": "toaster",
+                    "message": ""
+                },
+                "type": "http",
+                "reqObj": [
+                    {
+                        "propName": "GuestIdNo",
+                        "propValue": "formRaw.GuestIdNo"
+                    },
+                    {
+                        "propName": "RoomNumber",
+                        "propValue": "formRaw.RoomNumber"
+                    },
+                    {
+                        "propName": "CheckInDt",
+                        "propValue": "formRaw.CheckInDt"
+                    },
+                    {
+                        "propName": "CheckOutDt",
+                        "propValue": "formRaw.CheckOutDt"
+                    },
+                    {
+                        "propName": "addRoomServices",
+                        "propValue": "formRaw.AddRoomServices"
+                    }
+                ],
+                "excObj": [],
+                "onSuccess": [
+                    {
+                        "conditions": [],
+                        "result": {
+                            "type": "toaster",
+                            "mode": "success",
+                            "message": "Add Reservation Succesfully"
+                        }
+                    },
+                    {
+                        "conditions": [],
+                        "result": {
+                            "type": "link",
+                            "target": "_self",
+                            "params": [],
+                            "path": "RESERVATION_PAGING"
+                        }
+                    }
+                ],
+                "mapResToDict": [
+                    {
+                        "propName": "Message",
+                        "propValue": "Message"
+                    }
+                ]
+            }
+        },
+        {
+            "conditions": [
+                {
+                    "value": "edit",
+                    "property": "mode",
+                    "restriction": "EQ"
+                }
+            ],
+            "result": {
+                "environment": "LocalHostBE",
+                "path": "/x1/Reservation/UpdReservation",
+                "onError": {
+                    "type": "toaster",
+                    "message": ""
+                },
+                "type": "http",
+                "reqObj": [
+                    {
+                        "propName": "ReservationIdNo",
+                        "propValue": "formRaw.ReservationIdNo"
+                    },
+                    {
+                        "propName": "GuestIdNo",
+                        "propValue": "formRaw.GuestIdNo"
+                    },
+                    {
+                        "propName": "RoomNumber",
+                        "propValue": "formRaw.RoomNumber"
+                    },
+                    {
+                        "propName": "CheckInDt",
+                        "propValue": "formRaw.CheckInDt"
+                    },
+                    {
+                        "propName": "CheckOutDt",
+                        "propValue": "formRaw.CheckOutDt"
+                    },
+                    {
+                        "propName": "AddRoomServices",
+                        "propValue": "formRaw.AddRoomServices"
+                    }
+                ],
+                "excObj": [],
+                "onSuccess": [
+                    {
+                        "conditions": [],
+                        "result": {
+                            "type": "toaster",
+                            "mode": "success",
+                            "message": "Edit Reservation Succesfully"
+                        }
+                    },
+                    {
+                        "conditions": [],
+                        "result": {
+                            "type": "link",
+                            "target": "_self",
+                            "params": [],
+                            "path": "RESERVATION_PAGING"
+                        }
+                    }
+                ],
+                "mapResToDict": [
+                    {
+                        "propName": "Message",
+                        "propValue": "Message"
+                    }
+                ]
+            }
+        }
+    ],
+    "isOverrideCancel": false,
+    "onCancel": {},
+    "conditionalTitle": [
+        {
+            "title": "Edit Reservation",
+            "conditions": [
+                {
+                    "property": "mode",
+                    "restriction": "EQ",
+                    "value": "edit"
+                }
+            ]
+        },
+        {
+            "title": "Add Reservation",
+            "conditions": [
+                {
+                    "property": "mode",
+                    "restriction": "NEQ",
+                    "value": "edit"
+                }
+            ]
+        }
+    ],
+    "persistData": false,
+    "overrideSubmitBtnText": "",
+    "isUpdated": false,
+    "metadata": {
+        "version": 36,
+        "createdAt": "20260316105900",
+        "updatedAt": "20260316152235",
+        "rowVersion": "20260316134918",
+        "updatedBy": "devanp"
+    }
+}
