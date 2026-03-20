@@ -6,10 +6,22 @@ import { Component, OnInit } from '@angular/core';
   styleUrls: ['./loan-paging.component.css']
 })
 export class LoanPagingComponent implements OnInit {
+  pageName: string;
 
-  constructor() { }
+  constructor() 
+  {
+    this.pageName = "Exercise_loan_paging"
+   }
 
   ngOnInit(): void {
+  }
+
+  handler = {
+    callback: ($event) => this.callback($event)
+  };
+
+  callback(ev) {
+    console.log(ev)
   }
 
 }
