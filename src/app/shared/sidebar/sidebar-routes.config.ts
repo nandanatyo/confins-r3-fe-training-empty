@@ -6,4 +6,5 @@ import { NavigationConstant } from '../NavigationConstant';
 export const ROUTES: RouteInfo[] = [
 
   { Path: NavigationConstant.BOOK_PAGING, Title: 'Book Management', Icon: 'ft-book', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] },
-  ];
+  { Path: NavigationConstant.LOAN_PAGING, Title: 'Loan Management', Icon: 'ft-book', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] },
+];

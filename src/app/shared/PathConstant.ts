@@ -831,4 +831,10 @@ export class PathConstant {
     public static BOOK_PAGING = "book-paging";
     public static BOOK_VIEW = "book-view";
     public static BOOK_DETAILS = "book-details";
+
+    // loan
+    public static LOAN = "loan";
+    public static LOAN_PAGING = "loan-paging";
+    public static LOAN_VIEW = "loan-view";
+    public static LOAN_DETAILS = "loan-details";
 }

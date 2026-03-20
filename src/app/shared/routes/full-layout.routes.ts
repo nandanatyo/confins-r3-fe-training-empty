@@ -37,6 +37,10 @@ export const Full_ROUTES: Routes = [
     path: PathConstant.BOOK,
     loadChildren: () => import('app/components/book/book.module').then(m => m.BookModule)
   },
+  {
+    path: PathConstant.LOAN,
+    loadChildren: () => import('app/components/loan/loan.module').then(m => m.LoanModule)
+  },
 
 
   // dynamic import remote module
