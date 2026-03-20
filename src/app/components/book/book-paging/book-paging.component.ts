@@ -1,9 +1,9 @@
-import { UcPagingObj } from '@adins/ucpaging/lib/model/uc-paging-obj.model';
 import { Component, OnInit } from '@angular/core';
-import { Router } from 'express';
+import { Router } from '@angular/router';
 import { AdInsHelper } from '../../../shared/AdInsHelper';
 import { NavigationConstant } from '../../../shared/NavigationConstant';
 import { URLConstant } from '../../../shared/constant/URLConstant';
+import { UcPagingObj } from '../../../shared/model/uc-paging-obj.model';
 
 @Component({
   selector: 'app-book-paging',
@@ -20,6 +20,6 @@ export class BookPagingComponent implements OnInit {
     this.inputPagingObj.deleteUrl = URLConstant.DeleteBook
   }
   Add() {
-    AdInsHelper.RedirectUrl(this.router, [NavigationConstant.GUEST_ADD])
+    AdInsHelper.RedirectUrl(this.router, [NavigationConstant.BOOK_ADD])
   }
 }

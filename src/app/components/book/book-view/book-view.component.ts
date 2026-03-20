@@ -1,4 +1,8 @@
 import { Component, OnInit } from '@angular/core';
+import { Router } from '@angular/router';
+import { AdInsHelper } from '../../../shared/AdInsHelper';
+import { NavigationConstant } from '../../../shared/NavigationConstant';
+import { UcViewGenericObj } from '../../../shared/model/uc-view-generic-obj.model';
 
 @Component({
   selector: 'app-book-view',
@@ -6,10 +10,14 @@ import { Component, OnInit } from '@angular/core';
   styleUrls: ['./book-view.component.css']
 })
 export class BookViewComponent implements OnInit {
-
-  constructor() { }
+  ucViewObj: UcViewGenericObj = new UcViewGenericObj();
+  constructor(private router: Router) { }
 
   ngOnInit(): void {
+    this.ucViewObj.viewInput = '../assets/ucviewgeneric/viewBook.json';
   }
 
+  back() {
+    AdInsHelper.RedirectUrl(this.router, [NavigationConstant.BOOK_PAGING])
+  }
 }
