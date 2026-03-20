@@ -1,0 +1,145 @@
+{
+  "title": "Book",
+  "exportExcel": false,
+
+  "component": [
+    {
+      "type": "textbox",
+      "label": "Book Title",
+      "name": "b.BOOK_TITLE",
+      "id": "BookTitle",
+      "value": "",
+      "placeholder": "Input Book Title"
+    },
+    {
+      "type": "textbox",
+      "label": "Author",
+      "name": "b.BOOK_AUTHOR",
+      "id": "BookAuthor",
+      "value": "",
+      "placeholder": "Input Author"
+    },
+    {
+      "type": "textbox",
+      "label": "Publisher",
+      "name": "b.BOOK_PUBLISHER",
+      "id": "BookPublisher",
+      "value": "",
+      "placeholder": "Input Publisher"
+    },
+    {
+      "type": "datepicker",
+      "label": "Publish Date",
+      "name": "b.PUBLISH_DATE",
+      "id": "PublishDate"
+    }
+  ],
+
+  "headerList": [
+    {
+      "type": "sort",
+      "position": "left",
+      "label": "Title",
+      "name": "BookTitle"
+    },
+    {
+      "type": "sort",
+      "position": "left",
+      "label": "Author",
+      "name": "BookAuthor"
+    },
+    {
+      "type": "sort",
+      "position": "left",
+      "label": "Publisher",
+      "name": "BookPublisher"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Stock",
+      "name": "StockAvailable"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Publish Date",
+      "name": "PublishDate"
+    },
+    {
+      "type": "label",
+      "position": "center",
+      "label": "Edit"
+    },
+    {
+      "type": "label",
+      "position": "center",
+      "label": "Delete"
+    }
+  ],
+
+  "bodyList": [
+    {
+      "type": "link",
+      "position": "left",
+      "property": "BookTitle",
+      "path": "/Book/BookView",
+      "param": [
+        {
+          "type": "BookId",
+          "property": "BookId"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "BookAuthor"
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "BookPublisher"
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "StockAvailable"
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "PublishDate"
+    },
+    {
+      "type": "action",
+      "position": "center",
+      "action": [
+        {
+          "type": "edit",
+          "path": "/Book/BookAdd",
+          "param": [
+            {
+              "type": "BookId",
+              "property": "BookId"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "action",
+      "position": "center",
+      "action": [
+        {
+          "type": "delete",
+          "property": "BookId"
+        }
+      ]
+    }
+  ],
+
+  "querystring": {
+    "name": "SearchBook"
+  }
+}

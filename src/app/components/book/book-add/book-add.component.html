@@ -1,0 +1,101 @@
+<div class="card" style="background-color: #f8fcff">
+
+  <div class="card-header header-title">
+    <h1 class="card-title">
+      {{ BookId > 0 ? 'Edit Book' : 'Add Book' }}
+    </h1>
+  </div>
+
+  <div class="card-body py-3">
+
+    <form
+      class="form form-horizontal"
+      [formGroup]="FormBook"
+      #enjiForm="ngForm"
+      (ngSubmit)="FormBook.valid && Save()"
+    >
+
+      <lib-ucSubsection
+        [id]="'formBookId'"
+        [title]="'Book Information'"
+        [panel]="'BookInformation'"
+      ></lib-ucSubsection>
+
+      <div class="form-body p-3" id="BookInformation">
+
+        <!-- Title -->
+        <div class="form-group row">
+          <label class="col-md-4">Title*</label>
+          <div class="col-md-8">
+            <input
+              type="text"
+              class="form-control"
+              formControlName="BookTitle"
+              [ngClass]="{'is-invalid': enjiForm.submitted && FormBook.controls.BookTitle.invalid}"
+            />
+            <lib-uc-show-errors
+              [control]="FormBook.controls.BookTitle"
+              [submit]="enjiForm.submitted"
+            ></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <!-- Author -->
+        <div class="form-group row">
+          <label class="col-md-4">Author*</label>
+          <div class="col-md-8">
+            <input class="form-control" formControlName="BookAuthor" />
+            <lib-uc-show-errors
+              [control]="FormBook.controls.BookAuthor"
+              [submit]="enjiForm.submitted"
+            ></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <!-- Publisher -->
+        <div class="form-group row">
+          <label class="col-md-4">Publisher*</label>
+          <div class="col-md-8">
+            <input class="form-control" formControlName="BookPublisher" />
+          </div>
+        </div>
+
+        <!-- Category -->
+        <div class="form-group row">
+          <label class="col-md-4">Category*</label>
+          <div class="col-md-8">
+            <input class="form-control" formControlName="BookCategory" />
+          </div>
+        </div>
+
+        <!-- Stock -->
+        <div class="form-group row">
+          <label class="col-md-4">Stock*</label>
+          <div class="col-md-8">
+            <input type="number" class="form-control" formControlName="StockAvailable" />
+          </div>
+        </div>
+
+        <!-- Publish Date -->
+        <div class="form-group row">
+          <label class="col-md-4">Publish Date*</label>
+          <div class="col-md-8">
+            <input type="date" class="form-control" formControlName="PublishDate" />
+          </div>
+        </div>
+
+        <!-- Action -->
+        <div class="form-action text-right pt-3">
+          <button type="button" class="btn btn-raised btn-danger mr-1" (click)="Back()">
+            Cancel
+          </button>
+
+          <button type="submit" class="btn btn-raised btn-primary">
+            Save
+          </button>
+        </div>
+
+      </div>
+    </form>
+  </div>
+</div>

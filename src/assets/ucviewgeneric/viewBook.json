@@ -1,0 +1,53 @@
+{
+  "title": "Book View",
+  "subsection": [
+    {
+      "subSectionId": "BookId",
+      "subSectionTitle": "Book Information",
+      "mainInfoPath": "/Generic/GetDataViewBySQL",
+
+      "mainInfo": [
+        {
+          "label": "Title",
+          "type": "text",
+          "position": "left",
+          "property": "BookTitle"
+        },
+        {
+          "label": "Author",
+          "type": "text",
+          "position": "left",
+          "property": "BookAuthor"
+        },
+        {
+          "label": "Publisher",
+          "type": "text",
+          "position": "left",
+          "property": "BookPublisher"
+        },
+        {
+          "label": "Category",
+          "type": "text",
+          "position": "left",
+          "property": "BookCategory"
+        },
+        {
+          "label": "Stock",
+          "type": "text",
+          "position": "left",
+          "property": "StockAvailable"
+        },
+        {
+          "label": "Publish Date",
+          "type": "text",
+          "position": "left",
+          "property": "PublishDate"
+        }
+      ],
+
+      "querystring": {
+        "name": "ViewBook"
+      }
+    }
+  ]
+}
