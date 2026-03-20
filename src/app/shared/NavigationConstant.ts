@@ -490,5 +490,16 @@ export class NavigationConstant {
     //#endregiom
 
 
-    public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
+  public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
+
+  public static BOOK_UC_MANAGEMENT = "/" + PathConstant.BOOK_UC + "/" + PathConstant.BOOK_PAGING;
+  public static BOOK_UC_PAGING = "/" + PathConstant.BOOK_UC + "/" + PathConstant.BOOK_PAGING;
+  public static BOOK_UC_ADD = "/" + PathConstant.BOOK_UC + "/" + PathConstant.BOOK_ADD;
+  public static BOOK_UC_VIEW = "/" + PathConstant.BOOK_UC + "/" + PathConstant.BOOK_VIEW;
+  public static BOOK_UC_EDIT = "/" + PathConstant.BOOK_UC + "/" + PathConstant.BOOK_EDIT;
+
+  public static LOAN_TE_MANAGEMENT = "/" + PathConstant.LOAN_TE + "/" + PathConstant.LOAN_TE_PAGING;
+  public static LOAN_TE_ADD = "/" + PathConstant.LOAN_TE + "/" + PathConstant.LOAN_TE_ADD;
+  public static LOAN_TE_VIEW = "/" + PathConstant.LOAN_TE + "/" + PathConstant.LOAN_TE_VIEW;
+  public static LOAN_TE_PAGING = "/" + PathConstant.LOAN_TE + "/" + PathConstant.LOAN_TE_PAGING;
 }

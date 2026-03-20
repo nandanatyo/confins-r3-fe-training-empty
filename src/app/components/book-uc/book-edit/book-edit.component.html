@@ -1,0 +1,74 @@
+<div class="card" style="background-color: #f8fcff;">
+  <div class="card-header header-title">
+    <h1 class="card-title">Add Book</h1>
+  </div>
+
+  <div class="card-body py-3">
+    <form class="form form-horizontal" [formGroup]="FormBook" #enjiForm="ngForm" (ngSubmit)="FormBook.valid && EditBook()">
+
+      <lib-ucSubsection [id]="'formBookId'" [title]="'Book Information'" [panel]="'BookInformation'"></lib-ucSubsection>
+
+      <div class="form-body p-3" id="BookInformation">
+        <div class="form-group row">
+          <label class="col-md-4">Book Title</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="BookTitle" name="BookTitle"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormBook.controls.BookTitle.invalid}">
+            <lib-uc-show-errors [control]="FormBook.controls.BookTitle" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <div class="form-group row">
+          <label class="col-md-4">Book Author</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="BookAuthorName" name="BookAuthorName"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormBook.controls.BookAuthorName.invalid}">
+            <lib-uc-show-errors [control]="FormBook.controls.BookAuthorName" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <div class="form-group row">
+          <label class="col-md-4">Book Publisher</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="BookPublisher" name="BookPublisher"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormBook.controls.BookPublisher.invalid}">
+            <lib-uc-show-errors [control]="FormBook.controls.BookPublisher" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <div class="form-group row">
+          <label class="col-md-4">Publish Date</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="PublishDate" name="PublishDate"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormBook.controls.PublishDate.invalid}">
+            <lib-uc-show-errors [control]="FormBook.controls.PublishDate" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <div class="form-group row">
+          <label class="col-md-4">Stock Available</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="StockAvailable" name="StockAvailable"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormBook.controls.StockAvailable.invalid}">
+            <lib-uc-show-errors [control]="FormBook.controls.StockAvailable" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <div class="form-group row">
+          <label class="col-md-4">Book Category</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="BookCategory" name="BookCategory"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormBook.controls.BookCategory.invalid}">
+            <lib-uc-show-errors [control]="FormBook.controls.BookCategory" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <!--action-->
+        <div class="form-action text-right pt-3">
+          <button type="button" class="btn btn-raised btn-danger mr-1" (click)="BackToPaging()">Cancel</button>
+          <button type="submit" class="btn btn-raised btn-primary">Save</button>
+        </div>
+      </div>
+    </form>
+  </div>
+</div>

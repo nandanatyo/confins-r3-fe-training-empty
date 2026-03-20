@@ -33,6 +33,14 @@ export const Full_ROUTES: Routes = [
     path: PathConstant.LR_INTEGRATION,
     loadChildren: () => import('app/integration/integration.module').then(m => m.IntegrationModule)
   },
+  {
+    path: PathConstant.BOOK_UC,
+    loadChildren: () => import('app/components/book-uc/book-uc.module').then(m => m.BookUcModule)
+  },
+  {
+    path: PathConstant.LOAN_TE,
+    loadChildren: () => import('app/components/loan-te/loan-te.module').then(m => m.LoanTeModule)
+  },
   
 
   // dynamic import remote module

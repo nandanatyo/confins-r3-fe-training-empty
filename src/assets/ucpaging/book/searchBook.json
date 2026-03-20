@@ -1,0 +1,139 @@
+{
+  "title": "Book Paging",
+  "sectionTitle": "Book Paging",
+  "exportExcel": false,
+  "querystring": {
+    "name": "SearchBook"
+  },
+  "component": [
+    {
+      "type": "textbox",
+      "label": "Select Book Title",
+      "name": "BOOK_TITLE",
+      "id": "BookTitle",
+      "placeholder": "Input Book Title",
+      "datatype": "text"
+    },
+    {
+      "type": "textbox",
+      "label": "Select Book Author",
+      "name": "BOOK_AUTHOR_NAME",
+      "id": "BookAuthorName",
+      "placeholder": "Input Author Name",
+      "datatype": "text"
+    },
+    {
+      "type": "textbox",
+      "label": "Select Book Publisher",
+      "name": "BOOK_PUBLISHER",
+      "id": "BookPublisher",
+      "placeholder": "Input Book Publisher",
+      "datatype": "text"
+    },
+    {
+      "type": "datepicker",
+      "label": "Select Book Publisher",
+      "name": "PUBLISH_DATE",
+      "id": "PublishDate",
+      "value": "",
+      "placeholder": "Input Publish Date",
+      "datatype": "date"
+    }
+  ],
+  "headerList": [
+    {
+      "type": "sort",
+      "position": "left",
+      "label": "Book Name",
+      "name": "BOOK_TITLE"
+    },
+    {
+      "type": "sort",
+      "position": "left",
+      "label": "Book Author",
+      "name": "BOOK_AUTHOR_NAME"
+    },
+    {
+      "type": "sort",
+      "position": "left",
+      "label": "Book Publisher",
+      "name": "BOOK_PUBLISHER"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Publish Date",
+      "name": "PUBLISH_DATE"
+    },
+    {
+      "type": "label",
+      "position": "center",
+      "label": "Edit"
+    },
+    {
+      "type": "label",
+      "position": "center",
+      "label": "Delete"
+    }
+  ],
+  "bodyList": [
+    {
+      "type": "link",
+      "position": "center",
+      "property": "BookTitle",
+      "target": "_self",
+      "path": "/book-uc/book-view",
+      "param": [
+        {
+          "type": "BookId",
+          "property": "BookId"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "BookAuthorName"
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "BookPublisher"
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "PublishDate"
+    },
+    {
+      "type": "action",
+      "position": "center",
+      "action": [
+        {
+          "type": "edit",
+          "path": "/book/book-edit",
+          "param": [
+            {
+              "type": "BookId",
+              "property": "BookId"
+            },
+            {
+              "type": "mode",
+              "property": "edit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "action",
+      "position": "center",
+      "action": [
+        {
+          "type": "delete",
+          "property": "BookId"
+        }
+      ]
+    }
+  ]
+}
