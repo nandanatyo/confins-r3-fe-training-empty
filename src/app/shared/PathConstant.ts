@@ -824,5 +824,19 @@ export class PathConstant {
 
     // staff claim
     public static STAFF_CLAIM = "staff-claim";
-    public static STAFF_CLAIM_VIEW = PathConstant.STAFF_CLAIM + "/" + PathConstant.VIEW;
+  public static STAFF_CLAIM_VIEW = PathConstant.STAFF_CLAIM + "/" + PathConstant.VIEW;
+
+  // Book
+    public static BOOK_PAGING = "book-paging";
+    public static BOOK_ADD = "book-add";
+    public static BOOK_EDIT = "book-edit";
+  public static BOOK_VIEW = "book-view";
+  public static BOOK = "book";
+
+  // Loan
+    public static LOAN = "loan";
+  public static LOAN_PAGING = "loan-paging";
+  public static LOAN_ADD = "loan-add";
+  public static LOAN_RETURN = "loan-return";
+  public static LOAN_VIEW = "loan-view";
 }
