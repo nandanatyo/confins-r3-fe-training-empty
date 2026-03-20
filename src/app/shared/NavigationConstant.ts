@@ -489,6 +489,14 @@ export class NavigationConstant {
 
     //#endregiom
 
+    public static BOOK_PAGING = "/" + PathConstant.BOOK + "/" + PathConstant.BOOK_PAGING;
+    public static BOOK_VIEW = "/" + PathConstant.BOOK + "/" + PathConstant.BOOK_VIEW;
+    public static BOOK_ADD = "/" + PathConstant.BOOK + "/" + PathConstant.BOOK_ADD;
+
+    public static LOAN_PAGING = "/" + PathConstant.LOAN + "/" + PathConstant.LOAN_PAGING;
+    public static LOAN_VIEW = "/" + PathConstant.LOAN + "/" + PathConstant.LOAN_VIEW;
+    public static LOAN_ADD = "/" + PathConstant.LOAN + "/" + PathConstant.LOAN_ADD;
+
 
     public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
 }
