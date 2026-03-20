@@ -832,4 +832,12 @@ export class PathConstant {
     public static GUEST_VIEW = "guest-view"
     public static GUEST_ADD = "guest-add";
     public static GUEST_EDIT = "guest-edit";
+
+    // reservation  
+    public static RESERVATION = "reservation-management-te";
+    public static RESERVATION_PAGING = "reservation-management-te-paging";
+    public static RESERVATION_VIEW = "reservation-management-te-view";
+    public static RESERVATION_DETAIL = "reservation-management-te-detail";
+    public static RESERVATION_ADD = "reservation-management-te-add";
+    public static RESERVATION_EDIT = "reservation-management-te-edit";
 }

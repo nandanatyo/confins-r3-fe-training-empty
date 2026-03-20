@@ -16,6 +16,10 @@ export const Full_ROUTES: Routes = [
     path: PathConstant.GUEST,
     loadChildren: () => import('app/components/guest/guest.module').then(m => m.GuestModule)
   },
+  {
+    path: PathConstant.RESERVATION,
+    loadChildren: () => import('app/components/reservation-management-te/reservation-management-te.module').then(m => m.ReservationManagementTeModule)
+  },
   // {
   //   path: PathConstant.LR_FORMS,
   //   loadChildren: () => import('app/forms/forms.module').then(m => m.FormModule)
