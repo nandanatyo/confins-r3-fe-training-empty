@@ -485,10 +485,18 @@ export class NavigationConstant {
     public static CREDIT_INS_BRANCH_PAGING = "/" + PathConstant.LR_VENDOR + "/" + PathConstant.VENDOR_CREDIT_INS + "/" + PathConstant.VENDOR_BRANCH + "/" + PathConstant.PAGING;
     public static CREDIT_INS_BRANCH_ADD_EDIT = "/" + PathConstant.LR_VENDOR + "/" + PathConstant.VENDOR_CREDIT_INS + "/" + PathConstant.VENDOR_BRANCH + "/" + PathConstant.ADD_EDIT;
     public static CREDIT_INS_GROUP_PAGING = "/" + PathConstant.LR_VENDOR + "/" + PathConstant.VENDOR_CREDIT_INS + "/" + PathConstant.GROUP + "/" + PathConstant.PAGING;
-    public static CREDIT_INS_GROUP_ADD_EDIT = "/" + PathConstant.LR_VENDOR + "/" + PathConstant.VENDOR_CREDIT_INS + "/" + PathConstant.GROUP + "/" + PathConstant.ADD_EDIT;
+  public static CREDIT_INS_GROUP_ADD_EDIT = "/" + PathConstant.LR_VENDOR + "/" + PathConstant.VENDOR_CREDIT_INS + "/" + PathConstant.GROUP + "/" + PathConstant.ADD_EDIT;
+
+  // book
+  public static BOOK_MANAGEMENT = "/" + PathConstant.BOOK + "/" + PathConstant.BOOK_PAGING;
+  public static BOOK_PAGING = "/" + PathConstant.BOOK + "/" + PathConstant.BOOK_PAGING;
+  public static BOOK_VIEW = "/" + PathConstant.BOOK + "/" + PathConstant.BOOK_VIEW;
+  public static BOOK_ADD = "/" + PathConstant.BOOK + "/" + PathConstant.BOOK_ADD;
 
     //#endregiom
 
 
-    public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
+  public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
+
+
 }
