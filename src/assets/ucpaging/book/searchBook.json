@@ -69,11 +69,6 @@
       "type": "label",
       "position": "center",
       "label": "Edit"
-    },
-    {
-      "type": "label",
-      "position": "center",
-      "label": "Delete"
     }
   ],
   "bodyList": [
@@ -111,7 +106,7 @@
       "action": [
         {
           "type": "edit",
-          "path": "/book/book-edit",
+          "path": "/book-uc/book-edit",
           "param": [
             {
               "type": "BookId",
@@ -122,16 +117,6 @@
               "property": "edit"
             }
           ]
-        }
-      ]
-    },
-    {
-      "type": "action",
-      "position": "center",
-      "action": [
-        {
-          "type": "delete",
-          "property": "BookId"
         }
       ]
     }

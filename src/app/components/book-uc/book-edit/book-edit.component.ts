@@ -57,8 +57,8 @@ export class BookEditComponent implements OnInit {
     reqObj.BookTitle = this.FormBook.controls.BookTitle.value;
     reqObj.BookAuthorName = this.FormBook.controls.BookAuthorName.value;
     reqObj.PublishDate = this.FormBook.controls.PublishDate.value;
-    reqObj.BookPublisher = this.FormBook.controls.IdNo.value;
-    reqObj.BookCategory = this.FormBook.controls.BookPublisher.value;
+    reqObj.BookPublisher = this.FormBook.controls.BookPublisher.value;
+    reqObj.BookCategory = this.FormBook.controls.BookCategory.value;
     reqObj.StockAvailable = this.FormBook.controls.StockAvailable.value;
 
     this.http.post(URLConstant.EditBook, reqObj, AdInsConstant.SpinnerOptions).subscribe(
