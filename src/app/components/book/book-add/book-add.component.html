@@ -1,0 +1,52 @@
+<div>
+  <div class="col-md-12 mt-3">
+    <form class="form" (ngSubmit)="AddBook()" [formGroup]="FormProduct" #enjiform="ngForm">
+
+      <div class="form-group">
+        <label for="bookTitle">Book Title</label>
+        <input type="text" class="form-control" id="bookTitle"
+               formControlName="BookTitle"
+               placeholder="Enter Book Title" />
+      </div>
+
+      <div class="form-group">
+        <label for="bookAuthor">Author Name</label>
+        <input type="text" class="form-control" id="bookAuthor"
+               formControlName="BookAuthorName"
+               placeholder="Enter Author Name" />
+      </div>
+
+      <div class="form-group">
+        <label for="bookPublisher">Publisher</label>
+        <input type="text" class="form-control" id="bookPublisher"
+               formControlName="BookPublisher"
+               placeholder="Enter Publisher" />
+      </div>
+
+      <div class="form-group">
+        <label for="bookCategory">Category</label>
+        <input type="text" class="form-control" id="bookCategory"
+               formControlName="BookCategory"
+               placeholder="Enter Category" />
+      </div>
+
+      <div class="form-group">
+        <label for="stockAvailable">Stock Available</label>
+        <input type="number" class="form-control" id="stockAvailable"
+               formControlName="StockAvailable"
+               placeholder="Enter Stock Amount" />
+      </div>
+
+      <div class="form-group">
+        <label for="publishDate">Publish Date</label>
+        <input type="date" class="form-control" id="publishDate"
+               formControlName="PublishDate" />
+      </div>
+
+      <div class="text-right p-3">
+        <button type="button" class="btn btn-raised btn-danger" (click)="BackToPaging()">Back</button>
+        <button type="submit" class="btn btn-raised btn-primary ml-2">Submit</button>
+      </div>
+    </form>
+  </div>
+</div>
