@@ -1348,5 +1348,9 @@ export class URLConstant {
     //#endregion
 
     // MULTILANG
-    public static GetMultiLangDictionary = this.env.FoundationR3Url + urlConstant.GetMultiLangDictionary;
+  public static GetMultiLangDictionary = this.env.FoundationR3Url + urlConstant.GetMultiLangDictionary;
+
+  public static GetBookData = this.env.LocalHostBE + urlConstant.GetBookData;
+  public static AddBook = this.env.LocalHostBE + urlConstant.AddBook;
+  public static EditBook = this.env.LocalHostBE + urlConstant.EditBook;
 }
