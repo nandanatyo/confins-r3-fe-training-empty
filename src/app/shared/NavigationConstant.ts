@@ -9,6 +9,10 @@ export class NavigationConstant {
   public static BOOK_ADD =
     "/" + PathConstant.BOOK + "/" + PathConstant.BOOK_ADD;
 
+  public static LOAN_PAGING = "/" + PathConstant.LOAN + "/" +PathConstant.LOAN_PAGING;
+  public static LOAN_ADD = "/" + PathConstant.LOAN + "/" +PathConstant.LOAN_ADD;
+  public static LOAN_VIEW = "/" + PathConstant.LOAN + "/" +PathConstant.LOAN_VIEW;
+
   public static DASHEMPTY =
     "/" + PathConstant.LR_DASHBOARD + "/" + PathConstant.DASHEMPTY; //'/Dashboard/Dash-Empty'
   public static DASHBOARD =

@@ -7,6 +7,12 @@ export class PathConstant {
   public static BOOK_ADD = "/BookAdd";
   public static BOOK_VIEW = "/BookView";
 
+  // loan
+  public static LOAN = "Loan";
+  public static LOAN_PAGING = "/LoanPaging";
+  public static LOAN_ADD = "/LoanAdd";
+  public static LOAN_VIEW = "/LoanView";
+
   // layout-routes
   //#region layout-routes
   public static LR_DASHBOARD = "Dashboard";
