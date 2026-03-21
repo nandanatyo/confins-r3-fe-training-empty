@@ -14,7 +14,7 @@ export class BookViewComponent implements OnInit {
   constructor(private router: Router) { }
 
   ngOnInit(): void {
-    this.ucViewObj.viewInput = '../assets/ucviewgeneric/viewBook.json';
+    this.ucViewObj.viewInput = '../assets/ucviewgeneric/book/viewBook.json';
   }
 
   back() {

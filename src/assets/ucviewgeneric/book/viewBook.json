@@ -6,7 +6,6 @@
       "subSectionTitle": "Book View",
       "mainInfoPath": "/Generic/GetDataViewBySQL",
       "mainInfo": [
-
         {
           "label": "Book Title",
           "type": "text",
@@ -26,6 +25,12 @@
           "property": "BookPublisher"
         },
         {
+          "label": "Book Category",
+          "type": "text",
+          "position": "left",
+          "property": "BookCategory"
+        },
+        {
           "label": "Stock Available",
           "type": "text",
           "position": "left",
@@ -36,24 +41,6 @@
           "type": "text",
           "position": "left",
           "property": "PublishDate"
-        }
-      ],
-
-
-      "gridViews": [
-        {
-          "getData": {
-            "environment": "LocalHostBE",
-            "apiPath": "v1/Book/GetBookById",
-            "customObjName": "ListBookObj",
-            "reqObj": [
-              {
-                "propName": "id",
-                "propValue": "BookId"
-              }
-            ]
-          }
-
         }
       ],
       "querystring": {

@@ -1,9 +1,10 @@
-import { Component, OnInit } from '@angular/core';
-import { Router } from '@angular/router';
-import { AdInsHelper } from '../../../shared/AdInsHelper';
-import { NavigationConstant } from '../../../shared/NavigationConstant';
-import { URLConstant } from '../../../shared/constant/URLConstant';
-import { UcPagingObj } from '../../../shared/model/uc-paging-obj.model';
+import { Component, OnInit } from "@angular/core";
+import { UcPagingObj } from "../../../shared/model/uc-paging-obj.model";
+import { Router } from "@angular/router";
+import { URLConstant } from "../../../shared/constant/URLConstant";
+import { AdInsHelper } from "../../../shared/AdInsHelper";
+import { NavigationConstant } from "../../../shared/NavigationConstant";
+
 
 @Component({
   selector: 'app-book-paging',
@@ -17,8 +18,8 @@ export class BookPagingComponent implements OnInit {
   ngOnInit(): void {
     this.inputPagingObj._url = "./assets/ucpaging/book/searchBook.json"
     this.inputPagingObj.pagingJson = "./assets/ucpaging/book/searchBook.json"
-    this.inputPagingObj.deleteUrl = URLConstant.DeleteBook
   }
+
   Add() {
     AdInsHelper.RedirectUrl(this.router, [NavigationConstant.BOOK_ADD])
   }
