@@ -487,6 +487,18 @@ export class NavigationConstant {
     public static CREDIT_INS_GROUP_PAGING = "/" + PathConstant.LR_VENDOR + "/" + PathConstant.VENDOR_CREDIT_INS + "/" + PathConstant.GROUP + "/" + PathConstant.PAGING;
     public static CREDIT_INS_GROUP_ADD_EDIT = "/" + PathConstant.LR_VENDOR + "/" + PathConstant.VENDOR_CREDIT_INS + "/" + PathConstant.GROUP + "/" + PathConstant.ADD_EDIT;
 
+    //Book
+    public static BOOK_MANAGEMENT = '/' + PathConstant.BOOK + '/' + PathConstant.BOOK_PAGING;
+    public static BOOK_PAGING = '/' + PathConstant.BOOK + "/" + PathConstant.BOOK_PAGING
+    public static BOOK_VIEW = '/' + PathConstant.BOOK + "/" + PathConstant.BOOK_VIEW
+    public static BOOK_ADD = '/' + PathConstant.BOOK + "/" + PathConstant.BOOK_ADD
+
+    //Book
+    public static LOAN_MANAGEMENT = '/' + PathConstant.LOAN + '/' + PathConstant.LOAN_PAGING;
+    public static LOAN_PAGING = '/' + PathConstant.LOAN + "/" + PathConstant.LOAN_PAGING
+    public static LOAN_VIEW = '/' + PathConstant.LOAN + "/" + PathConstant.LOAN_VIEW
+    public static LOAN_ADD = '/' + PathConstant.LOAN + "/" + PathConstant.LOAN_DETAIL
+
     //#endregiom
 
 

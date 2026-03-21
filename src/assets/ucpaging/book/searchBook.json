@@ -1,0 +1,144 @@
+{
+  "title": "Book Pagination",
+  "sectionTitle": "Search Book Training",
+  "exportExcel": false,
+  "querystring": {
+    "name": "SearchBook"
+  },
+  "component": [
+    {
+      "type": "textbox",
+      "label": "Book Title",
+      "name": "b.BOOK_TITLE",
+      "id": "BookTitle",
+      "placeholder": "Enter Book Title",
+      "datatype": "text"
+    },
+    {
+      "type": "textbox",
+      "label": "Author Name",
+      "name": "b.BOOK_AUTHOR_NAME",
+      "id": "AuthorName",
+      "placeholder": "Enter Author Name",
+      "datatype": "text"
+    },
+    {
+      "type": "textbox",
+      "label": "Publisher",
+      "name": "b.BOOK_PUBLISHER",
+      "id": "Publisher",
+      "placeholder": "Enter Publisher",
+      "datatype": "text"
+    },
+    {
+      "type": "datepicker",
+      "label": "Publish Date",
+      "name": "b.PUBLISH_DATE",
+      "id": "PublishDate",
+      "value": "",
+      "datatype": "date"
+    }
+  ],
+  "headerList": [
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Title",
+      "name": "BOOK_TITLE"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Author",
+      "name": "BOOK_AUTHOR_NAME"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Category",
+      "name": "BOOK_CATEGORY"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Stock",
+      "name": "STOCK_AVAILABLE"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Publisher",
+      "name": "BOOK_PUBLISHER"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Publish Date",
+      "name": "PUBLISH_DATE"
+    }
+  ],
+  "bodyList": [
+    {
+      "type": "link",
+      "position": "left",
+      "property": "BookTitle",
+      "target": "_self",
+      "path": "/book/book-view",
+      "param": [
+        {
+          "type": "BookId",
+          "property": "BookId"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "AuthorName"
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "Category"
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "Stock"
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "Publisher"
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "PublishDate"
+    },
+    {
+      "type": "action",
+      "position": "center",
+      "action": [
+        {
+          "type": "edit",
+          "path": "/book/book-add",
+          "param": [
+            {
+              "type": "BookId",
+              "property": "BookId"
+            },
+            {
+              "type": "mode",
+              "property": "edit"
+            }
+          ]
+        },
+        {
+          "type": "delete",
+          "property": "BookId"
+        }
+      ]
+    }
+  ]
+}
