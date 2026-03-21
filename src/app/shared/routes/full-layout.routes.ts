@@ -12,6 +12,14 @@ export const Full_ROUTES: Routes = [
     path: PathConstant.LR_DASHBOARD,
     loadChildren: () => import('app/dashboard/dashboard.module').then(m => m.DashboardModule)
   },
+  {
+    path: PathConstant.BOOK,
+    loadChildren: () => import('app/components/book-management/book-management.module').then(m => m.BookManagementModule)
+  },
+  {
+    path: PathConstant.LOAN,
+    loadChildren: () => import('app/components/loan-management/loan-management.module').then(m => m.LoanManagementModule)
+  },
   // {
   //   path: PathConstant.LR_FORMS,
   //   loadChildren: () => import('app/forms/forms.module').then(m => m.FormModule)

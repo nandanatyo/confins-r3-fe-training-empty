@@ -491,4 +491,15 @@ export class NavigationConstant {
 
 
     public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
+
+    //Book
+    public static BOOK_PAGING = "/" + PathConstant.BOOK + "/" + PathConstant.BOOK_PAGING;
+    public static BOOK_DETAIL = "/" + PathConstant.BOOK + "/" + PathConstant.BOOK_DETAIL;
+    public static BOOK_VIEW = "/" + PathConstant.BOOK + "/" + PathConstant.BOOK_VIEW;
+
+    //Loan
+    public static LOAN_PAGING = "/" + PathConstant.LOAN + "/" + PathConstant.LOAN_PAGING;
+    public static LOAN_DETAIL = "/" + PathConstant.LOAN + "/" + PathConstant.LOAN_DETAIL;
+    public static LOAN_VIEW = "/" + PathConstant.LOAN + "/" + PathConstant.LOAN_VIEW;
+
 }
