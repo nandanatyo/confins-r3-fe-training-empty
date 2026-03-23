@@ -490,5 +490,11 @@ export class NavigationConstant {
     //#endregiom
 
 
-    public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
+  public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
+
+  // Guest
+  public static BOOK_MANAGEMENT = "/" + PathConstant.BOOK + "/" + PathConstant.BOOK_MANAGEMENT
+  public static BOOK_PAGING = "/" + PathConstant.BOOK + "/" + PathConstant.BOOK_PAGING
+  public static BOOK_ADD = "/" + PathConstant.BOOK + "/" + PathConstant.BOOK_ADD
+  public static BOOK_EDIT = "/" + PathConstant.BOOK + "/" + PathConstant.BOOK_EDIT
 }
