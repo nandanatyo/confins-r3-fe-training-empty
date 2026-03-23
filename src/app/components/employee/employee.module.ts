@@ -6,6 +6,8 @@ import { EmployeePagingComponent } from './employee-paging/employee-paging.compo
 import { EmployeeViewComponent } from './employee-view/employee-view.component';
 import { EmployeeAddComponent } from './employee-add/employee-add.component';
 import { EmployeeEditComponent } from './employee-edit/employee-edit.component';
+import { UcpagingModule } from '@adins/ucpaging';
+import { UcviewgenericModule } from '@adins/ucviewgeneric';
 
 @NgModule({
   declarations: [
@@ -16,7 +18,9 @@ import { EmployeeEditComponent } from './employee-edit/employee-edit.component';
   ],
   imports: [
     CommonModule,
-    EmployeeRoutingModule
+    EmployeeRoutingModule,
+    UcpagingModule,
+    UcviewgenericModule
   ]
 })
 export class EmployeeModule { }

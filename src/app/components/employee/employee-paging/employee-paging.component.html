@@ -1,1 +1,9 @@
-<p>employee-paging works!</p>
+<div class="card" style="background-color: #f8fcff">
+  <div class="d-flex justify-content-between alignt-items-center m-3">
+    <h1>Employee</h1>
+    <button class="btn btn-raised btn-primary" (click)="Add()">Add Employee</button>
+  </div>
+  <div class="mt-3">
+    <lib-ucpaging [searchObj]="inputPagingObj"></lib-ucpaging>
+  </div>
+</div>

@@ -1,4 +1,8 @@
 import { Component, OnInit } from '@angular/core';
+import { Router } from '@angular/router';
+import { NavigationConstant } from '../../../shared/NavigationConstant';
+import { AdInsHelper } from '../../../shared/AdInsHelper';
+import { UcViewGenericObj } from '../../../shared/model/uc-view-generic-obj.model';
 
 @Component({
   selector: 'app-employee-view',
@@ -6,10 +10,14 @@ import { Component, OnInit } from '@angular/core';
   styleUrls: ['./employee-view.component.css']
 })
 export class EmployeeViewComponent implements OnInit {
-
-  constructor() { }
+  ucViewObj: UcViewGenericObj = new UcViewGenericObj();
+  constructor(private router: Router) { }
 
   ngOnInit(): void {
+    this.ucViewObj.viewInput = '../assets/ucviewgeneric/employee/viewEmployee.json';
+  }
+  back() {
+    AdInsHelper.RedirectUrl(this.router, [NavigationConstant.EMPLOYEE_MANAGEMENT]);
   }
 
 }
