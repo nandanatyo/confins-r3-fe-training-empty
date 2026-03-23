@@ -3,6 +3,7 @@ import { RouterModule, Routes } from '@angular/router';
 import { PathConstant } from 'app/shared/PathConstant';
 import { EmployeePagingComponent } from './employee-paging/employee-paging.component';
 import { EmployeeViewComponent } from './employee-view/employee-view.component';
+import { EmployeeAddEditComponent } from './employee-add-edit/employee-add-edit.component';
 
 const routes: Routes = [
   {
@@ -15,7 +16,7 @@ const routes: Routes = [
   },
   {
     path: PathConstant.EMPLOYEE_ADD_EDIT,
-    component: EmployeeViewComponent
+    component: EmployeeAddEditComponent
   }
 ];
 

@@ -150,8 +150,8 @@
           "path": "/employee/employee-add-edit",
           "param": [
             {
-              "type": "ProductCode",
-              "property": "ProductCode"
+              "type": "EmployeeCode",
+              "property": "EmployeeCode"
             }
           ]
         },
