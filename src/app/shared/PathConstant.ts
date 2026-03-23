@@ -825,4 +825,14 @@ export class PathConstant {
     // staff claim
     public static STAFF_CLAIM = "staff-claim";
     public static STAFF_CLAIM_VIEW = PathConstant.STAFF_CLAIM + "/" + PathConstant.VIEW;
+
+    public static EMPLOYEE = "employee";
+    public static EMPLOYEE_PAGING = this.EMPLOYEE + "-paging";
+    public static EMPLOYEE_VIEW = this.EMPLOYEE + "-view";
+    public static EMPLOYEE_ADD_EDIT = this.EMPLOYEE + "-add-edit";
+
+    public static OFFICE = "office";
+    public static OFFICE_PAGING = this.OFFICE + "-paging";
+    public static OFFICE_VIEW = this.OFFICE + "-view";
+    public static OFFICE_ADD_EDIT = this.OFFICE + "-add-edit";
 }

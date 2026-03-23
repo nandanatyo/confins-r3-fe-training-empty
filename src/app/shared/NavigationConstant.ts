@@ -491,4 +491,10 @@ export class NavigationConstant {
 
 
     public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
+
+    public static EMPLOYEE_PAGING = "/" + PathConstant.EMPLOYEE + "/" + PathConstant.EMPLOYEE_PAGING;
+    public static EMPLOYEE_ADD_EDIT = "/" + PathConstant.EMPLOYEE + "/" + PathConstant.EMPLOYEE_ADD_EDIT; 
+
+    public static OFFICE_EXAM_PAGING = "/" + PathConstant.OFFICE + "/" + PathConstant.OFFICE_PAGING;
+    public static OFFICE_EXAM_ADD_EDIT = "/" + PathConstant.OFFICE + "/" + PathConstant.OFFICE_ADD_EDIT; 
 }
