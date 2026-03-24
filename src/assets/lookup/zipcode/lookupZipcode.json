@@ -1,0 +1,108 @@
+{
+    "title": "Look Up Zipcode",
+    "sectionTitle": "Search Zipcode",
+    "component": [
+        {
+            "type": "textbox",
+            "name": "zipcode",
+            "id": "Zipcode",
+            "value": "",
+            "label": "Zipcode",
+            "placeholder": "Input Zipcode"
+        },
+        {
+            "type": "textbox",
+            "name": "kecamatan",
+            "id": "Kecamatan",
+            "value": "",
+            "label": "Kecamatan",
+            "placeholder": "Input kecamatan"
+        },
+        {
+            "type": "textbox",
+            "name": "kelurahan",
+            "id": "Kelurahan",
+            "value": "",
+            "label": "Kelurahan",
+            "placeholder": "Input kelurahan"
+        },
+        {
+            "type": "textbox",
+            "name": "kota",
+            "id": "Kota",
+            "value": "",
+            "label": "Kota",
+            "placeholder": "Input kota"
+        }
+    ],
+    "headerList": [
+        {
+            "type": "sort",
+            "position": "left",
+            "label": "Zipcode",
+            "name": "ZIPCODE"
+        },
+        {
+            "type": "sort",
+            "position": "left",
+            "label": "Kecamatan",
+            "name": "KECAMATAN"
+        },
+        {
+            "type": "sort",
+            "position": "left",
+            "label": "Kelurahan",
+            "name": "KELURAHAN"
+        },
+        {
+            "type": "sort",
+            "position": "left",
+            "label": "Kota",
+            "name": "KOTA"
+        },
+        {
+            "type": "label",
+            "position": "center",
+            "label": "Select"
+        }
+    ],
+    "bodyList": [
+        {
+            "type": "text",
+            "position": "left",
+            "property": "Zipcode"
+        
+        },
+        {
+            "type": "text",
+            "position": "left",
+            "property": "Kecamatan"
+        },
+        {
+            "type": "text",
+            "position": "left",
+            "property": "Kelurahan"
+        
+        },
+        {
+            "type": "text",
+            "position": "left",
+            "property": "Kota"
+        },
+        {
+            "type": "action",
+            "position": "center",
+            "action": [
+                {
+                    "type": "select",
+                    "property": "RefZipcodeId"
+                }
+            ]
+        }
+    ],
+    "querystring": {
+        "name": "SearchZipcodeLookup"
+    },
+    "propertyId": "RefZipcodeId",
+    "propertyName":"Zipcode"
+}

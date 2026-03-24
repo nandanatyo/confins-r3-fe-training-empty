@@ -996,5 +996,13 @@
  
  
     "GetEmployeeByEmployeeCode": "/x1/Employee/GetEmployeeByEmployeeCode",
-    "AddEmployeeAndEmployeeFamily": "/x1/Employee/AddEmployeeAndEmployeeFamily"
+    "GetEmployeeByEmployeeId":"/x1/Employee/GetEmployeeByEmployeeId",
+    "AddEmployeeAndEmployeeFamily": "/x1/Employee/AddEmployeeAndEmployeeFamily",
+
+    "GetAllRefZipcode":"/x1/RefZipcode/GetAllRefZipcode",
+    
+    "GetAllRefFamilyRelation":"/x1/RefFamilyRelation/GetAllRefFamilyRelation",
+
+    "GetAllRefTaxScheme":"/x1/RefTaxScheme/GetAllRefTaxScheme"
+
 }

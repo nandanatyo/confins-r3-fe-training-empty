@@ -106,8 +106,8 @@
             "type": "link",
             "position": "left",
             "property" : "EmployeeCode",
-            "target": "_self",
-            "path": "employee/employee-view",
+            "target": "_blank",
+            "path": "/employee/employee-view",
             "param": [
                 {
                     "type": "EmployeeId",
