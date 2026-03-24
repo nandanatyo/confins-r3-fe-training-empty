@@ -1,1 +1,205 @@
-<p>employee-add works!</p>
+<div class="card" style="background-color: #f8fcff;">
+  <div class="card-header header-title">
+    <h1 class="card-title">Add Employee</h1>
+  </div>
+
+  <div class="card-body py-3">
+    <form class="form form-horizontal" [formGroup]="FormEmployee" #enjiForm="ngForm" (ngSubmit)="FormEmployee.valid && AddEditEmployee()">
+
+      <lib-ucSubsection [id]="'formEmployeeId'" [title]="'Employee Information'" [panel]="'EmployeeInformation'"></lib-ucSubsection>
+
+      <div class="form-body p-3" id="EmployeeInformation">
+        <div class="form-group row">
+          <label class="col-md-4">Employee Name</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="EmployeeName" name="EmployeeName"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormEmployee.controls.EmployeeName.invalid}">
+            <lib-uc-show-errors [control]="FormEmployee.controls.EmployeeName" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <!--KTP Number-->
+        <div class="form-group row">
+          <label class="col-md-4">KTP Number</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="KtpNo" name="KtpNo"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormEmployee.controls.KtpNo.invalid}">
+            <lib-uc-show-errors [control]="FormEmployee.controls.IdNo" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <!--isMarried-->
+        <div class="form-group row">
+          <label class="col-md-4">Married?</label>
+          <div class="col-md-8">
+            <select class="form-control" formControlName="IsMarried"
+                    [ngClass]="{'is-invalid' : enjiForm.submitted && FormEmployee.controls.IsMarried.invalid}">
+              <option value="">Select One</option>
+              <option value=true>Yes</option>
+              <option value=false>No</option>
+            </select>
+            <lib-uc-show-errors [control]="FormCustomer.controls.Gender" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <!--gender-->
+        <div class="form-group row">
+          <label class="col-md-4">Gender</label>
+          <div class="col-md-8">
+            <select class="form-control" formControlName="Gender"
+                    [ngClass]="{'is-invalid' : enjiForm.submitted && FormEmployee.controls.Gender.invalid}">
+              <option value="">Select One</option>
+              <option value="F">Female</option>
+              <option value="M">Male</option>
+            </select>
+            <lib-uc-show-errors [control]="FormCustomer.controls.Gender" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <!--dob-->
+        <div class="form-group row">
+          <label class="col-md-4">Join Date</label>
+          <div class="col-md-8">
+            <input type="date" class="form-control" formControlName="JoinDt" name="JoinDt"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormEmployee.controls.JoinDt.invalid}">
+            <lib-uc-show-errors [control]="FormEmployee.controls.JoinDt" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <!--address-->
+        <div class="form-group row">
+          <label class="col-md-4">Address</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="Address" name="Address"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormEmployee.controls.Address.invalid}">
+            <lib-uc-show-errors [control]="FormEmployee.controls.Address" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <!--phone number-->
+        <div class="form-group row">
+          <label class="col-md-4">Phone Number</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="EmployeePhoneNo" name="EmployeePhoneNumber"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormEmployee.controls.EmployeePhoneNumber.invalid}">
+            <lib-uc-show-errors [control]="FormEmployee.controls.EmployeePhoneNumber" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <!--zipcode-->
+        <div class="form-group row">
+          <label class="col-md-4">Zipcode</label>
+          <div class="col-md-8">
+            <lib-uclookupgeneric [lookupInput]="lookupInput" [parentForm]="FormEmployee" [identifier]="'lookupZipcode'" [enjiForm]="enjiForm" (lookup)="GetLookupZipcodeValue($event)"></lib-uclookupgeneric>
+          </div>
+        </div>
+
+
+        <!--zipcode-->
+        <div class="form-group row">
+          <label class="col-md-4">Zipcode</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="Zipcode" name="Zipcode"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormEmployee.controls.Zipcode.invalid}">
+            <lib-uc-show-errors [control]="FormEmployee.controls.Zipcode" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <!--kecamatan-->
+        <div class="form-group row">
+          <label class="col-md-4">Kecamatan</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="Kecamatan" name="Kecamatan"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormEmployee.controls.Kecamatan.invalid}">
+            <lib-uc-show-errors [control]="FormEmployee.controls.Kecamatan" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <!--kelurahan-->
+        <div class="form-group row">
+          <label class="col-md-4">Kelurahan</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="Kelurahan" name="Kelurahan"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormEmployee.controls.Kelurahan.invalid}">
+            <lib-uc-show-errors [control]="FormEmployee.controls.Kelurahan" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+        <!--kota-->
+        <div class="form-group row">
+          <label class="col-md-4">Kota</label>
+          <div class="col-md-8">
+            <input type="text" class="form-control" formControlName="Kota" name="Kota"
+                   [ngClass]="{'is-invalid' : enjiForm.submitted && FormEmployee.controls.Kota.invalid}">
+            <lib-uc-show-errors [control]="FormEmployee.controls.Kota" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>
+
+
+        <!--contract stat-->
+        <!--<div class="form-group row">
+          <label class="col-md-4">Contract Status</label>
+          <div class="col-md-8">
+            <select class="form-control" formControlName="RefIdentityTypeId" (change)="UpdateValidationIdNo($event)"
+                    [ngClass]="{'is-invalid' : enjiForm.submitted && FormCustomer.controls.RefIdentityTypeId.invalid}">
+              <option value="">Select One</option>
+              <option *ngFor="let item of ListIdentityTypes" value="{{item.RefIdentityTypeId}}">{{item.IdentityTypeName}}</option>
+            </select>
+            <lib-uc-show-errors [control]="FormCustomer.controls.RefIdentityTypeId" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+          </div>
+        </div>-->
+
+
+        <!--button show arrray-->
+        <div class="text-left py-3">
+          <button type="button" class="btn btn-raised btn-primary" (click)="SetFormArray()">Add Family</button>
+        </div>
+
+        <!--form array-->
+        <div *ngIf="GetFormFamilyList.length">
+          <table class="table table-striped">
+            <thead style="background-color: #EEF8FF;">
+              <tr>
+                <th class="col-md-3">Address Type</th>
+                <th class="col-md-8">Address</th>
+                <th class="col-md-1">Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr formArrayName="FamilyList" *ngFor="let item of GetFormFamilyList.controls; let i = index">
+                <ng-container [formGroupName]="i">
+                  <td>
+                    <select class="form-control" formControlName="EmployeeFamilyId"
+                            [ngClass]="{'is-invalid' : enjiForm.submitted && FormEmployee.controls.FamilyList['controls'][i]['controls'].EmployeeFamilyId.invalid}">
+                      <option value="">Select One</option>
+                      <option *ngFor="let addrType of ListAddrType" value="{{addrType.Key}}">{{addrType.Value}}</option>
+                    </select>
+                    <lib-uc-show-errors [control]="FormCustomer.controls.AddressList['controls'][i]['controls'].RefAddrId" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+                  </td>
+                  <td>
+                    <input type="text" class="form-control" formControlName="Address"
+                           [ngClass]="{'is-invalid': enjiForm.submitted && FormCustomer.controls.AddressList['controls'][i]['controls'].Address.invalid}">
+                    <lib-uc-show-errors [control]="FormCustomer.controls.AddressList['controls'][i]['controls'].Address" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+                  </td>
+                  <td class="align-middle">
+                    <a class="danger" (click)="DeleteFormArray(i)">
+                      <i class="ft-medium-3 ft-trash-2"></i>
+                    </a>
+                  </td>
+                </ng-container>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+
+        <!--action-->
+        <div class="form-action text-right pt-3">
+          <button type="button" class="btn btn-raised btn-danger mr-1" (click)="BackToPaging()">Cancel</button>
+          <button type="submit" class="btn btn-raised btn-primary">Save</button>
+        </div>
+      </div>
+    </form>
+  </div>
+</div>
+
