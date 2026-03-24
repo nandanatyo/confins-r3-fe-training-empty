@@ -8,6 +8,11 @@ import { EmployeeAddComponent } from './employee-add/employee-add.component';
 import { EmployeeEditComponent } from './employee-edit/employee-edit.component';
 import { UcpagingModule } from '@adins/ucpaging';
 import { UcviewgenericModule } from '@adins/ucviewgeneric';
+import { FormsModule, ReactiveFormsModule } from '@angular/forms';
+import { UcformModule } from '@adins/ucform';
+import { UcShowErrorsModule } from '@adins/uc-show-errors';
+import { UcSubsectionModule } from '@adins/uc-subsection';
+import { UclookupgenericModule } from '@adins/uclookupgeneric';
 
 @NgModule({
   declarations: [
@@ -20,7 +25,13 @@ import { UcviewgenericModule } from '@adins/ucviewgeneric';
     CommonModule,
     EmployeeRoutingModule,
     UcpagingModule,
-    UcviewgenericModule
+    UclookupgenericModule,
+    UcviewgenericModule,
+    FormsModule,
+    UcformModule,
+    UcShowErrorsModule,
+    ReactiveFormsModule,
+    UcSubsectionModule,
   ]
 })
 export class EmployeeModule { }
