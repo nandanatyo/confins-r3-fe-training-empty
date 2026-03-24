@@ -1,0 +1,165 @@
+{
+    "title": "Employee Pagination",
+    "sectionTitle": "Employee Product",
+    "exportExcel" : false,
+    "querystring": {
+        "name": "SearchEmployee"
+    },
+
+    "component": [
+        {
+            "type": "textbox",
+            "label": "Search Employee Code",
+            "name": "EMPLOYEE_CODE",
+            "id": "EmployeeCode",
+            "placeholder": "Input Employee Code",
+            "datatype": "text"
+        },
+        {
+            "type": "textbox",
+            "label": "Search Employee Name",
+            "name": "EMPLOYEE_NAME",
+            "id": "EmployeeName",
+            "placeholder": "Input Employee Name",
+            "datatype": "text"
+        },
+        {
+            "type": "textbox",
+            "label": "Search KTP No.",
+            "name": "KTP_NO",
+            "id": "KtpNo",
+            "placeholder": "Input Identity Number",
+            "datatype": "text"
+        },
+        {
+            "type": "textbox",
+            "label": "Search Employee Address",
+            "name": "EMPLOYEE_ADDRESS",
+            "id": "EmployeeAddress",
+            "placeholder": "Input Employee Address",
+            "datatype": "text"
+        },
+        {
+            "type": "dropdown",
+            "label": "Gender",
+            "name": "GENDER",
+            "id": "Gender",
+            "isSelectOne": "false",
+            "value": "",
+            "items": [
+                {
+                "key": "M",
+                "value": "Male"
+                },
+                {
+                "key": "F",
+                "value": "Female"
+                }
+            ]
+        }
+    ],
+    "headerList": [
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "Employee Code",
+            "name": "EMPLOYEE_CODE"
+        },
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "Employee Name",
+            "name": "EMPLOYEE_NAME"
+        },
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "KTP No",
+            "name": "KTP_NO"
+        },
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "Address",
+            "name": "EMPLOYEE_ADDRESS"
+        },
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "Married",
+            "name": "IS_MARRIED"
+        },
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "Gender",
+            "name": "GENDER"
+        },
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "Action",
+            "name": "Edit"
+        }
+    ],
+    "bodyList": [
+        {
+            "type": "link",
+            "position": "center",
+            "property": "EmployeeCode",
+            "target": "_self",
+            "path": "/employee/employee-view",
+            "param": [
+                {
+                "type": "EmployeeCode",
+                "property": "EmployeeCode"
+                }
+            ]
+        },
+        {
+            "type": "text",
+            "position": "left",
+            "property": "EmployeeName"
+        },
+        {
+            "type": "text",
+            "position": "center",
+            "property": "KtpNo"
+        },
+        {
+            "type": "text",
+            "position": "left",
+            "property": "EmployeeAddress"
+        },
+        {
+            "type": "text",
+            "position": "left",
+            "property": "IsMarried"
+        },
+        {
+            "type": "text",
+            "position": "left",
+            "property": "Gender"
+        },
+        {
+            "type": "action",
+            "position": "center",
+            "action": [
+                {
+                    "type": "edit",
+                    "path": "/employee/employee-edit",
+                    "param": [
+                        {
+                        "type": "EmployeeId",
+                        "property": "EmployeeId"
+                        },
+                        {
+                        "type": "mode",
+                        "property": "edit"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
