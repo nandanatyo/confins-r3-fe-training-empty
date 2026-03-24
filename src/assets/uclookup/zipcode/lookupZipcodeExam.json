@@ -1,0 +1,110 @@
+{
+  "title": "Lookup Zipcode",
+  "sectionTitle": "Search",
+  "querystring": {
+    "name": "SearchZipcode"
+  },
+  "propertyId": "ZipcodeId",
+  "propertyName": "Zipcode",
+  "component": [
+    {
+      "type": "textbox",
+      "name": "zipcode",
+      "id": "Zipcode",
+      "value": "",
+      "label": "Zipcode",
+      "placeholder": "input zipcode",
+      "datatype": "text"
+    },
+    {
+      "type": "textbox",
+      "name": "kecamatan",
+      "id": "Kecamatan",
+      "value": "",
+      "label": "Kecamatan",
+      "placeholder": "input kecamatan",
+      "datatype": "text"
+    },
+    {
+      "type": "textbox",
+      "name": "kelurahan",
+      "id": "Kelurahan",
+      "value": "",
+      "label": "Kelurahan",
+      "placeholder": "input kelurahan",
+      "datatype": "text"
+    },
+    {
+      "type": "textbox",
+      "name": "kota",
+      "id": "Kota",
+      "value": "",
+      "label": "Kota",
+      "placeholder": "input kota",
+      "datatype": "text"
+    }
+  ],
+  "headerList": [
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Zipcode",
+      "name": "zipcode"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Kecamatan",
+      "name": "kecamatan"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Kelurahan",
+      "name": "kelurahan"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Kota",
+      "name": "kota"
+    },
+    {
+      "type": "label",
+      "position": "center",
+      "label": "Select"
+    }
+  ],
+  "bodyList": [
+    {
+      "type": "text",
+      "position": "center",
+      "property": "Zipcode"
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "Kecamatan"
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "Kelurahan"
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "Kota"
+    },
+    {
+      "type": "action",
+      "position": "center",
+      "action": [
+        {
+          "type": "select",
+          "property": "ZipcodeId"
+        }
+      ]
+    }
+  ]
+}

@@ -18,7 +18,7 @@ export const ROUTES: RouteInfo[] = [
   },
   {
     Path: PathConstant.OFFICE + "/" + PathConstant.OFFICE_PAGING,
-    Title: "Employee Management",
+    Title: "Office Management",
     Icon: "ft-user",
     Class: "",
     Badge: "",
