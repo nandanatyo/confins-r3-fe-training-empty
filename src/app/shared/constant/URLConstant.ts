@@ -3,10 +3,21 @@ import * as _environment from "../../../assets/config/enviConfig.json";
 
 const urlConstant = _urlConstant;
 export class URLConstant {
+    static GetGuestById(GetGuestById: any, arg1: { Id: number; }) {
+        throw new Error('Method not implemented.');
+    }
+    static AddAndEditGuest(AddAndEditGuest: any, reqObj: any, SpinnerOptions: { headers: import("@angular/common/http").HttpHeaders; }) {
+        throw new Error('Method not implemented.');
+    }
     public static get env() {
         const _env = JSON.parse(localStorage.getItem('envi'));
         return _env || _environment;
-    }
+  }
+
+    // Employee
+    public static AddEditEmployee = this.env.LocalHostBE + urlConstant.AddEditEmployee;
+    public static GetAllEmployees = this.env.LocalHostBE + urlConstant.GetAllEmployees;
+    public static GetEmployeeByEmployeeId = this.env.LocalHostBE + urlConstant.GetEmployeeByEmployeeId;
 
     // SYS CONFIG RESULT
     public static GetSysConfigResultByCode = this.env.FoundationR3Url + urlConstant.GetSysConfigResultByCode;

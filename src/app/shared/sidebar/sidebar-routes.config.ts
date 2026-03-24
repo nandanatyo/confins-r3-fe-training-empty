@@ -5,6 +5,6 @@ import { NavigationConstant } from '../NavigationConstant';
 //Sidebar menu Routes and data
 export const ROUTES: RouteInfo[] = [
 
-  { Path: NavigationConstant.EMPLOYEE_PAGING, Title: 'Employee Management', Icon: 'ft-user', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] },
+  { Path: NavigationConstant.EMPLOYEE_PAGING, Title: 'Employee Paging', Icon: 'ft-user', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] },
   
 ];
