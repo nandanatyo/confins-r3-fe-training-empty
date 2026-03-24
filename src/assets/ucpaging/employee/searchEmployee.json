@@ -1,0 +1,151 @@
+{
+  "title": "Employee",
+  "exportExcel": false,
+
+  "component": [
+    {
+      "type": "textbox",
+      "label": "Employee Code",
+      "name": "e.EMPLOYEE_CODE",
+      "id": "EmployeeCode",
+      "value": "",
+      "placeholder": "Input Employee Code"
+    },
+    {
+      "type": "textbox",
+      "label": "Employee Name",
+      "name": "e.EMPLOYEE_NAME",
+      "id": "EmployeeName",
+      "value": "",
+      "placeholder": "Input Employee Name"
+    },
+    {
+      "type": "textbox",
+      "label": "KTP No",
+      "name": "e.KTP_NO",
+      "id": "KtpNo",
+      "value": "",
+      "placeholder": "Input KTP No"
+    },
+    {
+      "type": "textbox",
+      "label": "Address",
+      "name": "e.EMPLOYEE_ADDRESS",
+      "id": "Address",
+      "value": "",
+      "placeholder": "Input Address"
+    },
+    {
+      "type": "textbox",
+      "label": "Gender",
+      "name": "e.GENDER",
+      "id": "Gender",
+      "value": "",
+      "placeholder": "Input Gender"
+    }
+  ],
+
+  "headerList": [
+    {
+      "type": "sort",
+      "position": "left",
+      "label": "Employee Code",
+      "name": "EmployeeCode"
+    },
+    {
+      "type": "sort",
+      "position": "left",
+      "label": "Employee Name",
+      "name": "EmployeeName"
+    },
+    {
+      "type": "sort",
+      "position": "left",
+      "label": "KTP No",
+      "name": "KtpNo"
+    },
+    {
+      "type": "sort",
+      "position": "left",
+      "label": "Address",
+      "name": "Address"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Married",
+      "name": "IsMarried"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Gender",
+      "name": "Gender"
+    },
+    {
+      "type": "label",
+      "position": "center",
+      "label": "Edit"
+    }
+  ],
+
+  "querystring": {
+    "name": "SearchEmployee"
+  },
+
+  "bodyList": [
+    {
+      "type": "link",
+      "position": "left",
+      "property": "EmployeeCode",
+      "path": "/employee/employee-view",
+      "param": [
+        {
+          "type": "EmployeeId",
+          "property": "EmployeeId"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "EmployeeName"
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "KtpNo"
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "Address"
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "IsMarried"
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "Gender"
+    },
+    {
+      "type": "action",
+      "position": "center",
+      "action": [
+        {
+          "type": "edit",
+          "path": "/employee/employee-edit",
+          "param": [
+            {
+              "type": "EmployeeId",
+              "property": "EmployeeId"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

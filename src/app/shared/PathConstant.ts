@@ -1,6 +1,14 @@
 export class PathConstant {
     // Notes: data yang di CombinePath itu arti ny ada lebih dari 1 Const dan ada /
 
+    // employee
+    public static EMPLOYEE = "employee";
+    public static EMPLOYEE_PAGING = "employee-paging";
+    public static EMPLOYEE_VIEW = "employee-view";
+    public static EMPLOYEE_ADD = "employee-add";
+    public static EMPLOYEE_EDIT = "employee-edit";
+
+
     // layout-routes
     //#region layout-routes
     public static LR_DASHBOARD = "Dashboard";

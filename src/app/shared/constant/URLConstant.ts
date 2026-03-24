@@ -8,6 +8,11 @@ export class URLConstant {
         return _env || _environment;
     }
 
+    // Employee
+    public static AddEmployee = this.env.LocalHostBE + urlConstant.AddEmployee;
+    public static GetEmployeeByEmployeeId = this.env.LocalHostBE + urlConstant.GetEmployeeByEmployeeId;
+    public static EditEmployee = this.env.LocalHostBE + urlConstant.EditEmployee;
+
     // SYS CONFIG RESULT
     public static GetSysConfigResultByCode = this.env.FoundationR3Url + urlConstant.GetSysConfigResultByCode;
 
