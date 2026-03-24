@@ -19,6 +19,6 @@ export class EmployeeViewComponent implements OnInit {
   }
 
   back() {
-    AdInsHelper.RedirectUrl(this.router, [NavigationConstant.EMPLOYEE_VIEW])
+    AdInsHelper.RedirectUrl(this.router, [NavigationConstant.EMPLOYEE_PAGING])
   };
 }

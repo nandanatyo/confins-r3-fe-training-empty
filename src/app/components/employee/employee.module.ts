@@ -13,6 +13,7 @@ import { UcShowErrorsModule } from '@adins/uc-show-errors';
 import { UclookupgenericModule } from '@adins/uclookupgeneric';
 import { UcTemplateModule } from '@adins/uctemplate';
 import { ReactiveFormsModule } from '@angular/forms';
+import { AdInsModule } from "app/components/adins-module/adins.module";
 
 
 @NgModule({
@@ -31,7 +32,8 @@ import { ReactiveFormsModule } from '@angular/forms';
     UcShowErrorsModule,
     UclookupgenericModule,
     UcTemplateModule,
-    ReactiveFormsModule
-  ]
+    ReactiveFormsModule,
+    AdInsModule
+]
 })
 export class EmployeeModule { }

@@ -148,8 +148,8 @@
                     "path": "/employee/employee-details",
                     "param": [
                         {
-                            "type": "EmployeeCOde",
-                            "property": "EmployeeCOde"
+                            "type": "EmployeeCode",
+                            "property": "EmployeeCode"
                         },
                         {
                             "type": "mode",

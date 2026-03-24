@@ -101,6 +101,6 @@
     "querystring": {
         "name": "SearchRefZipcode"
     },
-    "propertyId": "Zipcode",
+    "propertyId": "RefZipcodeId",
     "propertyName": "Zipcode"
 }
