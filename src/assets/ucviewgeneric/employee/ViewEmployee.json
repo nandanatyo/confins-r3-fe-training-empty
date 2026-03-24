@@ -1,0 +1,105 @@
+{
+    "title": "Employee View",
+    "subsection": [
+        {
+            "subSectionId": "EmployeeCode",
+            "subSectionTitle": "Employee View",
+            "mainInfoPath": "/Generic/GetDataViewBySQL",
+            "mainInfo": [
+                {
+                    "label": "Employee No",
+                    "type": "text",
+                    "position": "left",
+                    "property": "EmployeeCode"
+                },
+                {
+                    "label": "Employee Name",
+                    "type": "text",
+                    "position": "left",
+                    "property": "EmployeeName"
+                },
+                {
+                    "label": "Identity Number",
+                    "type": "text",
+                    "position": "left",
+                    "property": "KtpNo"
+                },
+                {
+                    "label": "Married",
+                    "type": "text",
+                    "position": "left",
+                    "property": "IsMarried"
+                },
+                {
+                    "label": "Gender",
+                    "type": "text",
+                    "position": "left",
+                    "property": "Gender"
+                },
+                {
+                    "label": "Join Date",
+                    "type": "text",
+                    "position": "left",
+                    "property": "JoinDt"
+                },
+                {
+                    "label": "Address",
+                    "type": "text",
+                    "position": "left",
+                    "property": "EmployeeAddress"
+                },
+                {
+                    "label": "Zip Code",
+                    "type": "text",
+                    "position": "left",
+                    "property": "Zipcode"
+                },
+                {
+                    "label": "Kecamatan",
+                    "type": "text",
+                    "position": "left",
+                    "property": "Kecamatan"
+                },
+                {
+                    "label": "Kelurahan",
+                    "type": "text",
+                    "position": "left",
+                    "property": "Kelurahan"
+                },
+                {
+                    "label": "Kota",
+                    "type": "text",
+                    "position": "left",
+                    "property": "Kota"
+                },
+                {
+                    "label": "Employee Status",
+                    "type": "text",
+                    "position": "left",
+                    "property": "EmployeeStatus"
+                },
+                {
+                    "label": "Contract Status",
+                    "type": "text",
+                    "position": "left",
+                    "property": "ContractStatus"
+                },
+                {
+                    "label": "Assigned Status",
+                    "type": "text",
+                    "position": "left",
+                    "property": "AssignedStatus"
+                },
+                {
+                    "label": "Office Placement",
+                    "type": "text",
+                    "position": "left",
+                    "property": "OfficeName"
+                }
+            ],
+            "querystring": {
+                "name": "ViewEmployee"
+            }
+        }
+    ]
+}

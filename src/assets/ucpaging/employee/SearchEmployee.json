@@ -1,0 +1,164 @@
+{
+    "title": "Employee Paging",
+    "sectionTitle": "Employee Paging",
+    "exportExcel": "false",
+    "querystring": {
+        "name": "SearchEmployee"
+    },
+    "component": [
+        {
+            "type": "textbox",
+            "label": "Search Employee Code",
+            "name": "e.EMPLOYEE_CODE",
+            "id": "EmployeeCodeId",
+            "placeholder": "Input Employee Code",
+            "datatype": "text"
+        },
+        {
+            "type": "textbox",
+            "label": "Search Employee Name",
+            "name": "e.EMPLOYEE_NAME",
+            "id": "EmployeeNameId",
+            "placeholder": "Input Employee Name",
+            "datatype": "text"
+        },
+        {
+            "type": "textbox",
+            "label": "Search KTP No.",
+            "name": "e.KTP_NO",
+            "id": "KtpNoId",
+            "placeholder": "Input Identity Number",
+            "datatype": "text"
+        },
+        {
+            "type": "textbox",
+            "label": "Search Address",
+            "name": "rz.EMPLOYEE_ADDRESS",
+            "id": "EmployeeAddressId",
+            "placeholder": "Input Address",
+            "datatype": "text"
+        },
+        {
+            "type": "dropdown",
+            "label": "Gender",
+            "name": "e.GENDER",
+            "id": "genderId",
+            "ddlType": "all",
+            "isSelectOne": "false",
+            "items": [
+                {
+                    "key": "F",
+                    "value": "Female"
+                },
+                {
+                    "key": "M",
+                    "value": "Male"
+                }
+            ]
+        }
+    ],
+    "headerList": [
+        {
+            "type": "sort",
+            "postition": "center",
+            "label": "Employee Code",
+            "name": "e.EMPLOYEE_CODE"
+        },
+        {
+            "type": "sort",
+            "postition": "center",
+            "label": "Employee Name",
+            "name": "e.EMPLOYEE_NAME"
+        },
+        {
+            "type": "sort",
+            "postition": "center",
+            "label": "KTP No",
+            "name": "e.KTP_NO"
+        },
+        {
+            "type": "sort",
+            "postition": "center",
+            "label": "Address",
+            "name": "rz.EMPLOYEE_ADDRESS"
+        },
+        {
+            "type": "sort",
+            "postition": "center",
+            "label": "Married",
+            "name": "e.IS_MARRIED"
+        },
+        {
+            "type": "sort",
+            "postition": "center",
+            "label": "Gender",
+            "name": "e.GENDER"
+        },
+        {
+            "type": "label",
+            "postition": "center",
+            "label": "Action"
+        }
+    ],
+    "bodyList": [
+        {
+            "type": "link",
+            "position": "left",
+            "property": "EmployeeCode",
+            "target": "_self",
+            "path": "/employee/employee-view",
+            "param": [
+                {
+                    "type": "EmployeeCode",
+                    "property": "EmployeeCode"
+                }
+            ]
+        },
+        {
+            "type": "text",
+            "position": "left",
+            "property": "EmployeeName"
+        },
+        {
+            "type": "text",
+            "position": "center",
+            "property": "KtpNo"
+        },
+        {
+            "type": "text",
+            "position": "left",
+            "property": "EmployeeAddress"
+        },
+        {
+            "type": "text",
+            "position": "center",
+            "property": "IsMarried"
+        },
+        {
+            "type": "text",
+            "position": "center",
+            "property": "Gender"
+        },
+        {
+            "type": "action",
+            "position": "center",
+            "action": [
+                {
+                    "type": "edit",
+                    "path": "/employee/employee-details",
+                    "param": [
+                        {
+                            "type": "EmployeeCOde",
+                            "property": "EmployeeCOde"
+                        },
+                        {
+                            "type": "mode",
+                            "property": "edit"
+                        }
+                    ],
+                    "icon": "ft-edit-2"
+                }
+            ]
+        }
+    ]
+}
