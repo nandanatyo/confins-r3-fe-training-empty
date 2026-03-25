@@ -9,7 +9,7 @@ export class OfficeAddEditComponent implements OnInit {
   PageName: string;
 
   constructor() {
-    this.PageName = "";
+    this.PageName = "Exam_kelvinlihandy_office-add-edit";
   }
 
   ngOnInit(): void {}
