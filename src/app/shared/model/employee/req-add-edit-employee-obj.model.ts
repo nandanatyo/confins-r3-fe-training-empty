@@ -17,7 +17,7 @@ export class ReqAddEditEmployeeObj {
   RefZipcodeId: number;
   OfficeName: string;
 
-  ListEmployeeFamily: ReqListEmployeeFamilyObj;
+  ListEmployeeFamilies: ReqListEmployeeFamilyObj;
 
   constructor() {
     this.EmployeeId = 0;

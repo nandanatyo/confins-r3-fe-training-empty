@@ -1,9 +1,9 @@
 import { ReqEmployeeFamilyObj } from './req-employee-family-obj.model'
 
 export class ReqListEmployeeFamilyObj {
-  ListEmployeeFamily: ReqEmployeeFamilyObj[];
+  ListEmployeeFamilyObj: ReqEmployeeFamilyObj[];
 
   constructor() {
-    this.ListEmployeeFamily = [];
+    this.ListEmployeeFamilyObj = [];
   }
 }

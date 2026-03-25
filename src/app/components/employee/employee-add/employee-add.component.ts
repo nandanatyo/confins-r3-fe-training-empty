@@ -11,6 +11,7 @@ import { AdInsConstant } from 'app/shared/AdInstConstant';
 import { NavigationConstant } from 'app/shared/NavigationConstant';
 import { URLConstant } from 'app/shared/constant/URLConstant';
 import { InputLookupObj } from 'app/shared/model/input-lookup-obj.model';
+import { ReqListEmployeeFamilyObj } from '../../../shared/model/employee/req-list-employee-family-obj.model';
 
 @Component({
   selector: 'app-employee-add',
@@ -23,7 +24,7 @@ export class EmployeeAddComponent implements OnInit {
 
   FormEmployee = this.fb.group({
     EmployeeName: ['', Validators.required],
-    EmployeeCode: ['', Validators.required],
+    EmployeeCode: [''],
     KtpNo: ['', Validators.required],
     Gender: ['', Validators.required],
     JoinDt: ['', Validators.required],
@@ -39,7 +40,7 @@ export class EmployeeAddComponent implements OnInit {
     EmployeeStatus: [''],
     AssignedStatus: [''],
     OfficeName: ['-'],
-    FamilyList: this.fb.array([]) 
+    FamilyList: this.fb.array([])
   });
 
   constructor(private fb: FormBuilder, private route: ActivatedRoute, private router: Router, private http: HttpClient, private toastr: NGXToastrService) {
@@ -97,12 +98,16 @@ export class EmployeeAddComponent implements OnInit {
   AddEditEmployee() {
     if (this.FormEmployee.invalid) {
       this.FormEmployee.markAllAsTouched();
-      return; 
+      return;
     }
 
     const req = new ReqAddEditEmployeeObj();
+
+    req.ListEmployeeFamilies = new ReqListEmployeeFamilyObj();
+
     req.EmployeeId = this.EmployeeId;
     req.EmployeeName = this.FormEmployee.controls.EmployeeName.value;
+    req.EmployeeCode = this.FormEmployee.controls.EmployeeCode.value;
     req.KtpNo = this.FormEmployee.controls.KtpNo.value;
     req.EmployeePhoneNumber = this.FormEmployee.controls.EmployeePhoneNumber.value;
     req.JoinDt = this.FormEmployee.controls.JoinDt.value;
@@ -119,13 +124,15 @@ export class EmployeeAddComponent implements OnInit {
       fam.FamilyAdress = x.value.FamilyAdress;
       fam.FamilyPhoneNumber = x.value.FamilyPhoneNumber;
       fam.RefFamilyRelationId = x.value.RefFamilyRelationId;
-      req.ListEmployeeFamily.ListEmployeeFamily.push(fam);
+
+      req.ListEmployeeFamilies.ListEmployeeFamilyObj.push(fam);
     });
 
-    this.http.post(URLConstant.AddEditEmployee, req, AdInsConstant.SpinnerOptions).subscribe((res: any) => {
-      this.toastr.successMessage(res.Message);
-      AdInsHelper.RedirectUrl(this.router, [NavigationConstant.EMPLOYEE_PAGING]);
-    });
+    this.http.post(URLConstant.AddEditEmployee, req, AdInsConstant.SpinnerOptions)
+      .subscribe((res: any) => {
+        this.toastr.successMessage(res.Message);
+        AdInsHelper.RedirectUrl(this.router, [NavigationConstant.EMPLOYEE_PAGING]);
+      });
   }
 
   get GetFormFamilyList(): FormArray {

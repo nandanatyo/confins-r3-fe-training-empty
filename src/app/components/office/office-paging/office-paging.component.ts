@@ -7,9 +7,21 @@ import { Component, OnInit } from '@angular/core';
 })
 export class OfficePagingComponent implements OnInit {
 
-  constructor() { }
+  pageName: string;
+
+  constructor() {
+    this.pageName = "Exam_jocelynameliawinatha_officepaging";
+  }
 
   ngOnInit(): void {
+  }
+
+  handler = {
+    callback: ($event) => this.callback($event)
+  };
+
+  callback(ev) {
+    console.log(ev)
   }
 
 }
