@@ -15,6 +15,7 @@ export class ReqAddEditEmployeeObj {
   Gender: string;
   IsMarried: boolean;
   RefZipcodeId: number;
+  OfficeName: string;
 
   ListEmployeeFamily: ReqListEmployeeFamilyObj;
 
@@ -33,5 +34,6 @@ export class ReqAddEditEmployeeObj {
     this.Gender = "";
     this.IsMarried = false;
     this.RefZipcodeId = 0;
+    this.OfficeName = "";
   }
 }
