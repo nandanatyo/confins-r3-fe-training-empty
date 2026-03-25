@@ -1,6 +1,6 @@
 <div class="card" style="background-color: #f8fcff">
   <div class="card-header header-title">
-    <h1 class="card-title">Add Employee</h1>
+    <h1 class="card-title">{{IsEdit ? "Edit Employee" : "Add Employee"}}</h1>
   </div>
 
   <div class="card-body py-3">
@@ -27,7 +27,7 @@
                   class="form-control"
                   formControlName="EmployeeCode"
                   name="EmployeeCode"
-                  [required]="true"
+                  [required]="IsEdit"
                   [ngClass]="{
                     'is-invalid':
                       enjiForm.submitted &&
@@ -315,7 +315,7 @@
                   class="form-control"
                   formControlName="EmployeeStatus"
                   name="EmployeeStatus"
-                  [required]="true"
+                  [required]="IsEdit"
                   [ngClass]="{
                     'is-invalid':
                       enjiForm.submitted &&
@@ -364,7 +364,7 @@
                   class="form-control"
                   formControlName="AssignedStatus"
                   name="AssignedStatus"
-                  [required]="true"
+                  [required]="IsEdit"
                   [ngClass]="{
                     'is-invalid':
                       enjiForm.submitted &&
@@ -400,13 +400,13 @@
               </div>
             </div>
 
-            <div class="form-group row">
-              <div class="col-md-4 text-center">
-                <button type="button" class="btn btn-danger btn-sm d-block mx-auto" (click)="Resign">
-                  Resign
-                </button>
+            <div class="form-group row" [hidden]="!IsEdit">
+              <div class="col-md-3 text-center">
+                <button type="button" class="btn btn-outline-danger mx-auto" (click)="Resign()">
+                    Resign
+                  </button>
               </div>
-              <div class="col-md-8">&nbsp;</div>
+              <div class="col-md-9">&nbsp;</div>
             </div>
           </div>
         </div>
@@ -481,9 +481,9 @@
                       <option value=""></option>
                       <option
                         *ngFor="let relation of FamilyRelations"
-                        value="{{ relation.RefFamilyRelationId }}"
+                        [value]="relation.RefFamilyRelationId"
                       >
-                        {{ relation.FamilyRelationName }}
+                        {{ relation.FamilyRelationName  }}
                       </option>
                     </select>
                     <lib-uc-show-errors
@@ -510,7 +510,7 @@
                     />
                     <lib-uc-show-errors
                       [control]="
-                        FormCustomer.controls.FamilyInfoList['controls'][i][
+                        FormEmployee.controls.FamilyInfoList['controls'][i][
                           'controls'
                         ].FamilyAddress
                       "
@@ -532,7 +532,7 @@
                     />
                     <lib-uc-show-errors
                       [control]="
-                        FormCustomer.controls.FamilyInfoList['controls'][i][
+                        FormEmployee.controls.FamilyInfoList['controls'][i][
                           'controls'
                         ].PhoneNumber
                       "
@@ -540,7 +540,7 @@
                     ></lib-uc-show-errors>
                   </td>
                   <td class="align-middle">
-                    <button type="button" class="btn btn-danger btn-sm d-block mx-auto" (click)="RemoveFamily(i)">
+                    <button type="button" class="btn btn-outline-danger d-block mx-auto" (click)="RemoveFamily(i)">
                       Delete
                     </button>
                   </td>

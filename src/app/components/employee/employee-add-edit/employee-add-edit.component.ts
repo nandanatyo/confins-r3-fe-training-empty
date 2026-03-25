@@ -52,10 +52,10 @@ export class EmployeeAddEditComponent implements OnInit {
     Kelurahan: [""],
     ContractStatus: ["", Validators.required],
     FamilyInfoList: this.fb.array([]),
-    EmployeeCode: ["", Validators.required],
-    EmployeeStatus: ["", Validators.required],
-    AssignedStatus: ["", Validators.required],
-    OfficePlacement: ["", Validators.required]
+    EmployeeCode: [""],
+    EmployeeStatus: [""],
+    AssignedStatus: [""],
+    OfficePlacement: [""]
   });
   constructor(
     private fb: FormBuilder,
@@ -74,7 +74,6 @@ export class EmployeeAddEditComponent implements OnInit {
   ngOnInit(): void {
     this.http.post(URLConstant.GetListFamilyRelation, {}).subscribe((res: any) => {
       this.FamilyRelations = res;
-      console.log(res);
     });
     this.LookupInput.urlJson =
       "./assets/uclookup/zipcode/lookupZipcodeExam.json";
@@ -91,7 +90,7 @@ export class EmployeeAddEditComponent implements OnInit {
           EmployeeCode: res.EmployeeCode,
           EmployeeName: res.EmployeeName,
           IsMarried: res.IsMarried,
-          JoinDate: res.JoinDate,
+          JoinDate: new Date(res.JoinDate).toISOString().split('T')[0],
           PhoneNumber: res.PhoneNumber,
           Kecamatan: res.Kecamatan,
           Kota: res.Kota,
@@ -115,16 +114,20 @@ export class EmployeeAddEditComponent implements OnInit {
               FamilyName: [e.FamilyName, Validators.required],
               RefFamilyRelationId: [e.FamilyRelationId, Validators.required],
               FamilyAddress: [e.Address, Validators.required],
-              FamilyPhoneNumber: [e.PhoneNumber, Validators.required]
+              PhoneNumber: [e.PhoneNumber, Validators.required]
             }));
           });
         }
       });
-      this.FormEmployee.get("EmployeeCode")?.disable();
-      this.FormEmployee.get("EmployeeStatus")?.disable();
-      this.FormEmployee.get("AssignedStatus")?.disable();
-      this.FormEmployee.get("OfficePlacement")?.disable();
+      this.FormEmployee.get("EmployeeCode")?.addValidators(Validators.required)
+      this.FormEmployee.get("EmployeeStatus")?.addValidators(Validators.required);
+      this.FormEmployee.get("AssignedStatus")?.addValidators(Validators.required);
+      this.FormEmployee.get("OfficePlacement")?.addValidators(Validators.required);
     };
+    this.FormEmployee.get("EmployeeCode")?.disable();
+    this.FormEmployee.get("EmployeeStatus")?.disable();
+    this.FormEmployee.get("AssignedStatus")?.disable();
+    this.FormEmployee.get("OfficePlacement")?.disable();
     this.FormEmployee.get("Kecamatan")?.disable();
     this.FormEmployee.get("Kota")?.disable();
     this.FormEmployee.get("Kelurahan")?.disable();
