@@ -831,4 +831,10 @@ export class PathConstant {
     public static EMPLOYEE_PAGING = "employee-paging";
     public static EMPLOYEE_VIEW = "employee-view";
     public static EMPLOYEE_DETAILS = "employee-details";
+
+    // office
+    public static OFFICE = "office";
+    public static OFFICE_PAGING = "office-paging";
+    public static OFFICE_VIEW = "office-view";
+    public static OFFICE_DETAILS = "office-details";
 }

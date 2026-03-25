@@ -125,7 +125,7 @@ export class EmployeeDetailsComponent implements OnInit {
     reqObj.RefZipcodeId = this.FormEmployee.controls.RefZipcodeId.value;
     reqObj.EmployeeFamilies = this.FormEmployee.get('FamilyList')?.value;
 
-    if (this.EmployeeCode == null && this.mode != 'edit') {
+    if (this.EmployeeCode == "" && this.mode != 'edit') {
       this.http.post(URLConstant.AddEmployee, reqObj, AdInsConstant.SpinnerOptions).subscribe(
         (response: any) => {
           this.toastr.successMessage(response.Message);
