@@ -68,7 +68,7 @@
       "type": "sort",
       "position": "left",
       "label": "Address",
-      "name": "Address"
+      "name": "EmployeeAddress"
     },
     {
       "type": "sort",
@@ -119,7 +119,7 @@
     {
       "type": "text",
       "position": "left",
-      "property": "Address"
+      "property": "EmployeeAddress"
     },
     {
       "type": "text",

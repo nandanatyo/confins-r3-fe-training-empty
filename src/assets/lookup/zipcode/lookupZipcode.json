@@ -14,10 +14,10 @@
     {
       "type": "textbox",
       "name": "KOTA",
-      "id": "City",
+      "id": "Kota",
       "value": "",
-      "label": "City",
-      "placeholder": "Enter City"
+      "label": "Kota",
+      "placeholder": "Enter Kota"
     },
     {
       "type": "textbox",
@@ -51,7 +51,7 @@
     {
       "type": "sort",
       "position": "left",
-      "label": "City",
+      "label": "Kota",
       "name": "KOTA"
     },
     {
@@ -80,7 +80,7 @@
     {
       "type": "text",
       "position": "left",
-      "property": "City"
+      "property": "Kota"
     },
     {
       "type": "action",

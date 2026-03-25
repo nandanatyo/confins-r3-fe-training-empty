@@ -95,7 +95,7 @@ export class EmployeeAddComponent implements OnInit {
       Zipcode: ev.Zipcode,
       Kecamatan: ev.Kecamatan,
       Kelurahan: ev.Kelurahan,
-      Kota: ev.City,
+      Kota: ev.Kota,
       RefZipcodeId: ev.RefZipcodeId,
     });
   }
