@@ -1347,6 +1347,14 @@ export class URLConstant {
     public static GetIdentityProviders = this.env.FoundationR3Url + urlConstant.GetIdentityProviders;
     //#endregion
 
+    //#region Employee
+    public static GetEmployeeDataById = this.env.LocalHostBE + urlConstant.GetEmployeeDataById;
+    public static GetAllContractStatus = this.env.LocalHostBE + urlConstant.GetAllContractStatus;
+    public static GetAllRefFamilyRelation = this.env.LocalHostBE + urlConstant.GetAllRefFamilyRelation;
+    public static AddEditEmployee = this.env.LocalHostBE + urlConstant.AddEditEmployee;
+    public static ResignEmployee = this.env.LocalHostBE + urlConstant.ResignEmployee;
+    //#endregion
+
     // MULTILANG
     public static GetMultiLangDictionary = this.env.FoundationR3Url + urlConstant.GetMultiLangDictionary;
 }

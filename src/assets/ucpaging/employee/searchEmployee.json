@@ -147,7 +147,7 @@
             "action": [
                 {
                     "type": "edit",
-                    "path": "/employee/employee-edit",
+                    "path": "/employee/employee-add-edit",
                     "param": [
                         {
                         "type": "EmployeeId",

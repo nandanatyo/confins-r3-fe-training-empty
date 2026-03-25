@@ -12,16 +12,14 @@ import { UcTemplateModule } from '@adins/uctemplate';
 import { UcviewgenericModule } from '@adins/ucviewgeneric';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { UcpagingModule } from '@adins/ucpaging';
-import { EmployeeAddComponent } from './employee-add/employee-add.component';
-import { EmployeeEditComponent } from './employee-edit/employee-edit.component';
+import { EmployeeAddEditComponent } from './employee-add-edit/employee-add-edit.component';
 
 
 @NgModule({
   declarations: [
     EmployeePagingComponent,
     EmployeeViewComponent,
-    EmployeeAddComponent,
-    EmployeeEditComponent,
+    EmployeeAddEditComponent,
   ],
   imports: [
     CommonModule,

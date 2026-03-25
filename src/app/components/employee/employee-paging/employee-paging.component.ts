@@ -20,7 +20,7 @@ export class EmployeePagingComponent implements OnInit {
   }
 
   Add(){
-    AdInsHelper.RedirectUrl(this.router, [NavigationConstant.EMPLOYEE_ADD])
+    AdInsHelper.RedirectUrl(this.router, [NavigationConstant.EMPLOYEE_ADD_EDIT])
   }
 
 }
