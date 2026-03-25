@@ -5,12 +5,16 @@ import { OfficeRoutingModule } from './office-routing.module';
 import { OfficeViewComponent } from './office-view/office-view.component';
 import { OfficePagingComponent } from './office-paging/office-paging.component';
 import { UcTemplateModule } from '@adins/uctemplate';
+import { OfficeAddComponent } from './office-add/office-add.component';
+import { OfficeEditComponent } from './office-edit/office-edit.component';
 
 
 @NgModule({
   declarations: [
     OfficeViewComponent,
-    OfficePagingComponent
+    OfficePagingComponent,
+    OfficeAddComponent,
+    OfficeEditComponent
   ],
   imports: [
     CommonModule,
