@@ -1,6 +1,6 @@
 {
   "title": "",
-  "sectionTitle": "EmployeePaging",
+  "sectionTitle": "Employee Paging",
   "exportExcel": false,
   "querystring": {
     "name": "SearchEmployee"
