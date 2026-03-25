@@ -109,7 +109,7 @@
       "type": "link",
       "position": "center",
       "property": "EmployeeCode",
-      "target": "_self",
+      "target": "_blank",
       "path": "/employee-uc/employee-uc-view",
       "param": [
         {
