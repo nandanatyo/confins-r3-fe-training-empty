@@ -21,6 +21,25 @@ export class ReqAddEditEmployeeObj {
   ListEmployeeFamily: ReqListEmployeeFamilyObj;
 
 
+  //constructor() {
+  //  this.EmployeeId = 0;
+  //  this.EmployeeName = "";
+  //  this.EmployeeCode = "";
+  //  this.KtpNo = "";
+  //  this.Gender = "";
+  //  this.IsMarried = false;
+  //  this.JoinDt = new Date();
+  //  this.Kelurahan = "";
+  //  this.Kecamatan = "";
+  //  this.Kota = "";
+  //  this.EmployeeAddress = "";
+  //  this.EmployeePhoneNumber = "";
+  //  this.EmployeeStatus = "";
+  //  this.ContractStatus = "";
+  //  this.AssignedStatus = "";
+  //  this.RefZipcodeId = 0;
+  //}
+
   constructor() {
     this.EmployeeId = 0;
     this.EmployeeName = "";
@@ -38,5 +57,9 @@ export class ReqAddEditEmployeeObj {
     this.ContractStatus = "";
     this.AssignedStatus = "";
     this.RefZipcodeId = 0;
-  }
+
+    // ==================== FIX ====================
+    this.ListEmployeeFamily = { ListEmployeeFamily: [] };  // ✅ Initialize object with array
+    // =============================================
+  } 
 }

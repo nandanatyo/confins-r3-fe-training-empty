@@ -25,6 +25,7 @@ export class EmployeeAddComponent implements OnInit {
 
 
   FormEmployee = this.fb.group({
+    EmployeeCode: [''],
     EmployeeName: ['', Validators.required],
     IsMarried: [false],
     JoinDt: ['', Validators.required],
@@ -36,7 +37,10 @@ export class EmployeeAddComponent implements OnInit {
     EmployeeAddress: ['', Validators.required],
     RefZipcodeId: ['', Validators.required],
     Kelurahan: [''],
+    EmployeeStatus: [''],
     ContractStatus: ['', Validators.required],
+    AssignedStatus: [''],
+    OfficeName: ['-'],
 
     FamilyList: this.fb.array([])
   })
@@ -62,16 +66,26 @@ export class EmployeeAddComponent implements OnInit {
       this.http.post(URLConstant.GetEmployeeByEmployeeId, { Id: this.EmployeeId }).subscribe(
         (response: any) => {
           this.FormEmployee.patchValue({
+            EmployeeCode: response.EmployeeCode,
             EmployeeName: response.EmployeeName,
             IsMarried: response.IsMarried,
             JoinDt: response.JoinDt,
             EmployeePhoneNumber: response.EmployeePhoneNumber,
+            Kecamatan: response.Kecamatan,
+            Kota: response.Kota,
             KtpNo: response.KtpNo,
             Gender: response.Gender,
             EmployeeAddress: response.EmployeeAddress,
             RefZipcodeId: response.RefZipcodeId,
+            Kelurahan: response.Kelurahan,
+            EmployeeStatus: response.EmployeeStatus,
             ContractStatus: response.ContractStatus,
+            AssignedStatus: response.AssignedStatus,
+            OfficeName: response.OfficeName
           })
+          if (response.EmployeeFamilyList?.ListEmployeeFamily?.length) {
+            response.EmployeeFamilyList.ListEmployeeFamily.forEach(fam => this.SetFormArray(fam));
+          }
         })
     }
   }
@@ -94,6 +108,8 @@ export class EmployeeAddComponent implements OnInit {
     reqObj.ContractStatus = this.FormEmployee.controls.ContractStatus.value;
 
 
+    reqObj.ListEmployeeFamily = { ListEmployeeFamily: [] };
+
     this.GetFormFamilyList.controls.forEach(x => {
       let family = new ReqEmployeeFamilyObj();
       family.EmployeeFamilyId = x.value.EmployeeFamilyId;
@@ -103,7 +119,7 @@ export class EmployeeAddComponent implements OnInit {
       family.FamilyPhoneNumber = x.value.FamilyPhoneNumber;
 
       reqObj.ListEmployeeFamily.ListEmployeeFamily.push(family);
-    })
+    });
 
 
     this.http.post(URLConstant.AddEditEmployee, reqObj, AdInsConstant.SpinnerOptions).subscribe(
@@ -149,15 +165,14 @@ export class EmployeeAddComponent implements OnInit {
   }
 
 
-  SetFormArray() {
+  SetFormArray(family?: any) {
     const familyForm = this.fb.group({
-      EmployeeFamilyId: [''],
-      FamilyName: ['', Validators.required],
-      RefFamilyRelationId: ['', Validators.required],
-      FamilyAdress: ['', Validators.required],
-      FamilyPhoneNumber: ['', Validators.required]
-    })
-
+      EmployeeFamilyId: [family?.EmployeeFamilyId || ''],
+      FamilyName: [family?.FamilyName || '', Validators.required],
+      RefFamilyRelationId: [family?.RefFamilyRelationId || '', Validators.required],
+      FamilyAdress: [family?.FamilyAdress || '', Validators.required],
+      FamilyPhoneNumber: [family?.FamilyPhoneNumber || '', Validators.required]
+    });
     this.GetFormFamilyList.push(familyForm);
   }
 
