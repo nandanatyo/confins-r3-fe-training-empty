@@ -37,6 +37,11 @@ export const Full_ROUTES: Routes = [
   {
     path: PathConstant.EMPLOYEE,
     loadChildren: () => import('app/components/employee/employee.module').then(m => m.EmployeeModule)
+  },
+
+  {
+    path: PathConstant.OFFICE,
+    loadChildren: () => import('app/components/office/office.module').then(m => m.OfficeModule)
   } 
   
 

@@ -7,7 +7,7 @@ import { EmployeeAddComponent } from './employee-add/employee-add.component';
 
 const routes: Routes =
   [
-    { path: PathConstant.EMPLOYEE_PAGING, component: EmployeePagingComponent, data: { title: 'Book' } },
+    { path: PathConstant.EMPLOYEE_PAGING, component: EmployeePagingComponent},
     { path: PathConstant.EMPLOYEE_VIEW, component: EmployeeViewComponent },
     { path: PathConstant.EMPLOYEE_ADD, component: EmployeeAddComponent }
 ];
