@@ -44,6 +44,7 @@ export class EmployeeUcAddEditComponent implements OnInit {
     EmployeeCode: [{ value: '', disabled: true }],
     AssignedStatus: [{ value: '', disabled: true }],
     EmployeeStatus: [{ value: '', disabled: true }],
+    OfficeName: [{ value: '', disabled: true }],
   })
 
   constructor(private router: Router, private fb: FormBuilder, private route: ActivatedRoute, private toastr: NGXToastrService, private http: HttpClient) {
@@ -81,7 +82,7 @@ export class EmployeeUcAddEditComponent implements OnInit {
             AssignedStatus: response.AssignedStatus,
             EmployeeStatus: response.EmployeeStatus,
             RefZipcodeId: response.RefZipcodeId,
-            OfficeName: response.OfficeName,
+            OfficeName: response.OfficeName ?? "-",
             Zipcode: response.Zipcode,
             Kecamatan: response.Kecamatan,
             Kelurahan: response.Kelurahan,
@@ -184,5 +185,18 @@ export class EmployeeUcAddEditComponent implements OnInit {
 
   DeleteFormArray(index) {
     this.GetFormEmployeeFamilyList.removeAt(index);
+  }
+
+  ResignEmployee() {
+    if (confirm("Are you sure this employee is resigning?")) {
+      const resObj = { employeeId: this.EmployeeId };
+
+      this.http.post(URLConstant.ResignEmployee, resObj, AdInsConstant.SpinnerOptions).subscribe(
+        (response: any) => {
+          this.toastr.successMessage("Employee has resigned.");
+          this.BackToPaging();
+        }
+      );
+    }
   }
 }
