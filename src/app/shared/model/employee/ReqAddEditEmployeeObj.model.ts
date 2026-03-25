@@ -8,6 +8,9 @@ export class ReqAddEditEmployeeObj {
   Gender: string;
   IsMarried: boolean;
   JoinDt: Date;
+  Kelurahan: string;
+  Kecamatan: string;
+  Kota: string;
   EmployeeAddress: string;
   EmployeePhoneNumber: string;
   EmployeeStatus: string;
@@ -26,6 +29,9 @@ export class ReqAddEditEmployeeObj {
     this.Gender = "";
     this.IsMarried = false;
     this.JoinDt = new Date();
+    this.Kelurahan = "";
+    this.Kecamatan = "";
+    this.Kota = "";
     this.EmployeeAddress = "";
     this.EmployeePhoneNumber = "";
     this.EmployeeStatus = "";

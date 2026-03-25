@@ -70,7 +70,7 @@ export class EmployeeAddComponent implements OnInit {
             Gender: response.Gender,
             EmployeeAddress: response.EmployeeAddress,
             RefZipcodeId: response.RefZipcodeId,
-            ContractStatus: response.ConstractStatus,
+            ContractStatus: response.ContractStatus,
           })
         })
     }
@@ -84,6 +84,9 @@ export class EmployeeAddComponent implements OnInit {
     reqObj.IsMarried = this.FormEmployee.controls.IsMarried.value;
     reqObj.JoinDt = this.FormEmployee.controls.JoinDt.value;
     reqObj.EmployeePhoneNumber = this.FormEmployee.controls.EmployeePhoneNumber.value;
+    reqObj.Kelurahan = this.FormEmployee.controls.Kelurahan.value;
+    reqObj.Kecamatan = this.FormEmployee.controls.Kecamatan.value;
+    reqObj.Kota = this.FormEmployee.controls.Kota.value;
     reqObj.KtpNo = this.FormEmployee.controls.KtpNo.value;
     reqObj.Gender = this.FormEmployee.controls.Gender.value;
     reqObj.EmployeeAddress = this.FormEmployee.controls.EmployeeAddress.value;
