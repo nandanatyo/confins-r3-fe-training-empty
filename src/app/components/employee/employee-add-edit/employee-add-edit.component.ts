@@ -141,7 +141,7 @@ export class EmployeeAddEditComponent implements OnInit {
       FamilyName: [data?.FamilyName || '', Validators.required],
       RefFamilyRelationId: [data?.RefFamilyRelationId || '', Validators.required],
       FamilyAddress: [data?.FamilyAddress || '', Validators.required],
-      FamilyPhoneNumber: [data?.FamilyPhoneNumber || '', Validators.required, Validators.pattern("^[0-9]+$")]
+      FamilyPhoneNumber: [data?.FamilyPhoneNumber || '']
     });
 
     this.GetFormFamilies.push(familyForm);
