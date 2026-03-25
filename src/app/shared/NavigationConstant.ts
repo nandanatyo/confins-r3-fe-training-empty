@@ -3,6 +3,13 @@ import { PathConstant } from "./PathConstant";
 
 export class NavigationConstant {
 
+
+     // Employee
+    public static EMPLOYEE_PAGING = "/" + PathConstant.EMPLOYEE + "/" + PathConstant.EMPLOYEE_PAGING
+    public static EMPLOYEE_VIEW = "/" + PathConstant.EMPLOYEE + "/" + PathConstant.EMPLOYEE_VIEW
+    public static EMPLOYEE_ADD = "/" + PathConstant.EMPLOYEE + "/" + PathConstant.EMPLOYEE_ADD
+
+
     public static DASHEMPTY = "/" + PathConstant.LR_DASHBOARD + "/" + PathConstant.DASHEMPTY; //'/Dashboard/Dash-Empty'
     public static DASHBOARD = "/" + PathConstant.LR_DASHBOARD + "/" + PathConstant.DASHBOARD; //'/Dashboard/Dash-Board'
     public static BACK_TO_PAGING = '..' + "/" + PathConstant.PAGING; //'../Paging'
@@ -491,10 +498,4 @@ export class NavigationConstant {
 
 
   public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
-
-  // Employee
-  public static EMPLOYEE_PAGING = "/" + PathConstant.EMPLOYEE + "/" + PathConstant.EMPLOYEE_PAGING
-  public static EMPLOYEE_VIEW = "/" + PathConstant.EMPLOYEE + "/" + PathConstant.EMPLOYEE_VIEW
-  public static EMPLOYEE_ADD = "/" + PathConstant.EMPLOYEE + "/" + PathConstant.EMPLOYEE_ADD
-    static GUEST_PAGING: string;
 }

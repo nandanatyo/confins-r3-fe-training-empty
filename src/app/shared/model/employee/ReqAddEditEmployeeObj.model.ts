@@ -1,0 +1,36 @@
+import { ReqListEmployeeFamilyObj } from "./ReqListEmployeeFamilyObj.model";
+
+export class ReqAddEditEmployeeObj {
+  EmployeeId: number;
+  EmployeeName: string;
+  EmployeeCode: string;
+  KtpNo: string;
+  Gender: string;
+  IsMarried: boolean;
+  JoinDt: Date;
+  EmployeeAddress: string;
+  EmployeePhoneNumber: string;
+  EmployeeStatus: string;
+  ContractStatus: string;
+  AssignedStatus: string;
+  RefZipcodeId: number;
+
+  ListEmployeeFamily: ReqListEmployeeFamilyObj;
+
+
+  constructor() {
+    this.EmployeeId = 0;
+    this.EmployeeName = "";
+    this.EmployeeCode = "";
+    this.KtpNo = "";
+    this.Gender = "";
+    this.IsMarried = false;
+    this.JoinDt = new Date();
+    this.EmployeeAddress = "";
+    this.EmployeePhoneNumber = "";
+    this.EmployeeStatus = "";
+    this.ContractStatus = "";
+    this.AssignedStatus = "";
+    this.RefZipcodeId = 0;
+  }
+}

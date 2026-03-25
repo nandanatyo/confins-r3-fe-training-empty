@@ -17,7 +17,7 @@ export class URLConstant {
     // Employee
     public static AddEditEmployee = this.env.LocalHostBE + urlConstant.AddEditEmployee;
     public static GetAllEmployees = this.env.LocalHostBE + urlConstant.GetAllEmployees;
-    public static GetEmployeeByEmployeeId = this.env.LocalHostBE + urlConstant.GetEmployeeByEmployeeId;
+    public static GetEmployeeByEmployeeId = this.env.LocalHostBE + urlConstant.GetEmployeeByEmpoyeeId;
 
     // SYS CONFIG RESULT
     public static GetSysConfigResultByCode = this.env.FoundationR3Url + urlConstant.GetSysConfigResultByCode;

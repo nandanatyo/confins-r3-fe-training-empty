@@ -1,9 +1,4 @@
 {
-
-  // Employee
-  "AddEditEmployee": "/v1/Employee/AddEditEmployee",
-  "GetAllEmployees": "/v1/Employee/GetAllEmployees",
-
   "GetListActiveRefMasterWithMappingCodeAll": "/v1/RefMaster/GetListActiveRefMasterWithMappingCodeAll",
   "LoginByRoleV2": "/v2/Authenticate/LoginByRole",
   "GetSysConfigResultByCode": "/v1/SysConfigResult/GetSysConfigResultByCode",
@@ -997,5 +992,10 @@
   "AddVendorFundingCoy": "/v1/Vendor/AddFundingCompany",
   "EditVendorFundingCoy": "/v1/Vendor/EditFundingCompany",
   "GetTaxScheme": "/v1/TaxCalculation/GetTaxSchemeHByTaxKindAndNationality",
-  "GetMultiLangDictionary": "/v1/MultiLang/"
+  "GetMultiLangDictionary": "/v1/MultiLang/",
+
+
+  "AddEditEmployee": "/v1/Employee/AddEditEmployee",
+  "GetAllEmployees": "/v1/Employee/GetAllEmployees",
+  "GetEmployeeByEmpoyeeId": "/v1/Employee/GetEmployeeByEmpoyeeId"
 }

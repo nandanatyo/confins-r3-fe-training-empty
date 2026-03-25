@@ -11,7 +11,8 @@ import { UclookupgenericModule } from '@adins/uclookupgeneric';
 import { UcpagingModule } from '@adins/ucpaging';
 import { UcTemplateModule } from '@adins/uctemplate';
 import { UcviewgenericModule } from '@adins/ucviewgeneric';
-import { ReactiveFormsModule } from '@angular/forms';
+import { FormsModule, ReactiveFormsModule } from '@angular/forms';
+import { UcformModule } from '@adins/ucform';
 
 
 @NgModule({
@@ -29,7 +30,9 @@ import { ReactiveFormsModule } from '@angular/forms';
     UcSubsectionModule,
     UcShowErrorsModule,
     UclookupgenericModule,
-    UcTemplateModule
+    UcTemplateModule,
+    FormsModule,
+    UcformModule
   ]
 })
 export class EmployeeModule { }

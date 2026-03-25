@@ -1,7 +1,15 @@
 export class PathConstant {
     // Notes: data yang di CombinePath itu arti ny ada lebih dari 1 Const dan ada /
 
-    // layout-routes
+   // layout-routes
+
+   // Employee
+    public static EMPLOYEE_PAGING = "employee-paging";
+    public static EMPLOYEE_VIEW = "employee-view";
+    public static EMPLOYEE_ADD = "employee-add";
+    public static EMPLOYEE = "employee";
+
+
     //#region layout-routes
     public static LR_DASHBOARD = "Dashboard";
     public static LR_FORMS = "forms";
@@ -825,10 +833,4 @@ export class PathConstant {
     // staff claim
     public static STAFF_CLAIM = "staff-claim";
   public static STAFF_CLAIM_VIEW = PathConstant.STAFF_CLAIM + "/" + PathConstant.VIEW;
-
-    // Employee
-    public static EMPLOYEE_PAGING = "employee-paging";
-    public static EMPLOYEE_VIEW = "employee-view";
-    public static EMPLOYEE_ADD = "employee-add";
-    public static EMPLOYEE = "employee";
 }

@@ -1,13 +1,16 @@
 import { Component, OnInit } from '@angular/core';
 import { InputLookupObj } from '../../../shared/model/input-lookup-obj.model';
-import { FormBuilder, Validators } from '@angular/forms';
-import { NGXToastrService } from '@adins/uctemplate/lib/services/toastr.service';
+import { FormArray, FormBuilder, Validators } from '@angular/forms';
 import { ActivatedRoute, Router } from '@angular/router';
-import { HttpClient } from '@microsoft/signalr';
 import { AdInsHelper } from '../../../shared/AdInsHelper';
 import { AdInsConstant } from '../../../shared/AdInstConstant';
 import { NavigationConstant } from '../../../shared/NavigationConstant';
 import { URLConstant } from '../../../shared/constant/URLConstant';
+import { HttpClient } from '@angular/common/http';
+import { ReqAddEditEmployeeObj } from '../../../shared/model/employee/ReqAddEditEmployeeObj.model';
+import { NGXToastrService } from '../../../shared/services/toastr.service';
+import { ReqEmployeeFamilyObj } from '../../../shared/model/employee/ReqEmployeeFamilyObj.model';
+
 
 @Component({
   selector: 'app-employee-add',
@@ -16,7 +19,9 @@ import { URLConstant } from '../../../shared/constant/URLConstant';
 })
 export class EmployeeAddComponent implements OnInit {
   EmployeeId: number = 0;
+  ListIdentityTypes: any[];
   lookupInput: InputLookupObj = new InputLookupObj();
+  ListFamily: any[] = [];
 
 
   FormEmployee = this.fb.group({
@@ -24,17 +29,17 @@ export class EmployeeAddComponent implements OnInit {
     IsMarried: [false],
     JoinDt: ['', Validators.required],
     EmployeePhoneNumber: ['', Validators.required],
-    Kecamatan: ['', Validators.required],
-    Kota: ['', Validators.required],
+    Kecamatan: [''],
+    Kota: [''],
     KtpNo: ['', Validators.required],
-    Gender  : [false],
+    Gender: ['', Validators.required],
     EmployeeAddress: ['', Validators.required],
-    Zipcode: ['', Validators.required],
-    Kelurahan: ['', Validators.required],
+    RefZipcodeId: ['', Validators.required],
+    Kelurahan: [''],
     ContractStatus: ['', Validators.required],
+
+    FamilyList: this.fb.array([])
   })
-    FormGuest: any;
-    GuestId: any;
 
 
   constructor(private fb: FormBuilder, private route: ActivatedRoute, private router: Router, private http: HttpClient, private toastr: NGXToastrService) {
@@ -46,54 +51,115 @@ export class EmployeeAddComponent implements OnInit {
 
   }
 
+
   ngOnInit(): void {
-    this.lookupInput.urlJson = "./assets/lookup/Zipcode/lookupZipcode.json";
-    this.lookupInput.genericJson = "./assets/lookup/Zipcode/lookupZipcode.json";
-    this.lookupInput.pagingJson = "./assets/lookup/Zipcode/lookupZipcode.json";
+    this.lookupInput.urlJson = "./assets/lookup/lookupZipcode2.json";
+    this.lookupInput.genericJson = "./assets/lookup/lookupZipcode2.json";
+    this.lookupInput.pagingJson = "./assets/lookup/lookupZipcode2.json";
+
+
     if (this.EmployeeId > 0) {
-      this.http.post(URLConstant.GetGuestById, { Id: this.EmployeeId }).subscribe(
+      this.http.post(URLConstant.GetEmployeeByEmployeeId, { Id: this.EmployeeId }).subscribe(
         (response: any) => {
           this.FormEmployee.patchValue({
-            EmployeeName: response.EmployeeFullName,
-            Email: response.Email,
-            IdNo: response.IdNo,
-            Phone: response.Phone,
-            IsVip: response.IsVip,
-            Address: response.Address,
-            Zipcode: response.Zipcode,
-            Kelurahan: response.Kelurahan,
-            Kecamatan: response.Kecamatan,
-            City: response.City
+            EmployeeName: response.EmployeeName,
+            IsMarried: response.IsMarried,
+            JoinDt: response.JoinDt,
+            EmployeePhoneNumber: response.EmployeePhoneNumber,
+            KtpNo: response.KtpNo,
+            Gender: response.Gender,
+            EmployeeAddress: response.EmployeeAddress,
+            RefZipcodeId: response.RefZipcodeId,
+            ContractStatus: response.ConstractStatus,
           })
         })
     }
-
   }
 
-  AddEditGuest() {
-    let reqObj = new ReqAddEditGuestObj();
-    reqObj.GuestId = this.GuestId;
-    reqObj.FullName = this.FormGuest.controls.FullName.value;
-    reqObj.Email = this.FormGuest.controls.Email.value;
-    reqObj.Phone = this.FormGuest.controls.Phone.value;
-    reqObj.Kecamatan = this.FormGuest.controls.Kecamatan.value;
-    reqObj.Kelurahan = this.FormGuest.controls.Kelurahan.value;
-    reqObj.City = this.FormGuest.controls.City.value;
-    reqObj.IdNo = this.FormGuest.controls.IdNo.value;
-    reqObj.Zipcode = this.FormGuest.controls.Zipcode.value;
-    reqObj.IsVip = this.FormGuest.controls.IsVip.value;
-    reqObj.Address = this.FormGuest.controls.Address.value;
+
+  AddEditEmployee() {
+    let reqObj = new ReqAddEditEmployeeObj();
+    reqObj.EmployeeId = this.EmployeeId;
+    reqObj.EmployeeName = this.FormEmployee.controls.EmployeeName.value;
+    reqObj.IsMarried = this.FormEmployee.controls.IsMarried.value;
+    reqObj.JoinDt = this.FormEmployee.controls.JoinDt.value;
+    reqObj.EmployeePhoneNumber = this.FormEmployee.controls.EmployeePhoneNumber.value;
+    reqObj.KtpNo = this.FormEmployee.controls.KtpNo.value;
+    reqObj.Gender = this.FormEmployee.controls.Gender.value;
+    reqObj.EmployeeAddress = this.FormEmployee.controls.EmployeeAddress.value;
+    reqObj.RefZipcodeId = this.FormEmployee.controls.RefZipcodeId.value;
+    reqObj.ContractStatus = this.FormEmployee.controls.ContractStatus.value;
 
 
+    this.GetFormFamilyList.controls.forEach(x => {
+      let family = new ReqEmployeeFamilyObj();
+      family.EmployeeFamilyId = x.value.EmployeeFamilyId;
+      family.FamilyName = x.value.FamilyName;
+      family.RefFamilyRelationId = x.value.RefFamilyRelationId;
+      family.FamilyAdress = x.value.FamilyAdress;
+      family.FamilyPhoneNumber = x.value.FamilyPhoneNumber;
 
-    this.http.post(URLConstant.AddAndEditGuest, reqObj, AdInsConstant.SpinnerOptions).subscribe(
+      reqObj.ListEmployeeFamily.ListEmployeeFamily.push(family);
+    })
+
+
+    this.http.post(URLConstant.AddEditEmployee, reqObj, AdInsConstant.SpinnerOptions).subscribe(
       (response: any) => {
         this.toastr.successMessage(response.Message);
-        AdInsHelper.RedirectUrl(this.router, [NavigationConstant.GUEST_PAGING]);
+        AdInsHelper.RedirectUrl(this.router, [NavigationConstant.EMPLOYEE_PAGING]);
       })
   }
 
+
   BackToPaging() {
-    AdInsHelper.RedirectUrl(this.router, [NavigationConstant.GUEST_PAGING])
+    AdInsHelper.RedirectUrl(this.router, [NavigationConstant.EMPLOYEE_PAGING])
+  }
+
+
+  Check() {
+    const invalid = [];
+    const controls = this.FormEmployee.controls;
+    for (const name in controls) {
+      if (controls[name].invalid) {
+        invalid.push(name);
+      }
+    }
+
+    console.log(invalid)
+    console.log(this.FormEmployee)
+
+  }
+
+
+  GetLookupZipcodeValue(ev) {
+    this.FormEmployee.patchValue({
+      RefZipcodeId: ev.RefZipcodeId,
+      Zipcode: ev.Zipcode,
+      Kecamatan: ev.Kecamatan,
+      Kelurahan: ev.Kelurahan,
+      Kota: ev.Kota
+    })
+  }
+
+  get GetFormFamilyList(): FormArray {
+    return this.FormEmployee.get('FamilyList') as FormArray;
+  }
+
+
+  SetFormArray() {
+    const familyForm = this.fb.group({
+      EmployeeFamilyId: [''],
+      FamilyName: ['', Validators.required],
+      RefFamilyRelationId: ['', Validators.required],
+      FamilyAdress: ['', Validators.required],
+      FamilyPhoneNumber: ['', Validators.required]
+    })
+
+    this.GetFormFamilyList.push(familyForm);
+  }
+
+
+  DeleteFormArray(index) {
+    this.GetFormFamilyList.removeAt(index);
   }
 }
