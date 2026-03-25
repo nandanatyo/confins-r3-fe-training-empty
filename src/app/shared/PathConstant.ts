@@ -7,7 +7,13 @@ export class PathConstant {
     public static EMPLOYEE_PAGING = "employee-paging";
     public static EMPLOYEE_VIEW = "employee-view";
     public static EMPLOYEE_ADD = "employee-add";
-    public static EMPLOYEE = "employee";
+     public static EMPLOYEE = "employee";
+
+    // Office
+    public static OFFICE_PAGING = "office-paging-te";
+    public static OFFICE_VIEW = "office-view-te";
+    public static OFFICE_ADD = "office-add-te";
+    public static OFFICE = "office-te";
 
 
     //#region layout-routes

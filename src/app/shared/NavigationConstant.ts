@@ -9,6 +9,10 @@ export class NavigationConstant {
     public static EMPLOYEE_VIEW = "/" + PathConstant.EMPLOYEE + "/" + PathConstant.EMPLOYEE_VIEW
     public static EMPLOYEE_ADD = "/" + PathConstant.EMPLOYEE + "/" + PathConstant.EMPLOYEE_ADD
 
+    // Employee
+    public static OFFICE_PAGING_TE = "/" + PathConstant.OFFICE + "/" + PathConstant.OFFICE_PAGING
+    public static OFFICE_VIEW_TE = "/" + PathConstant.OFFICE + "/" + PathConstant.OFFICE_VIEW
+    public static OFFICE_ADD_TE = "/" + PathConstant.OFFICE + "/" + PathConstant.OFFICE_ADD
 
     public static DASHEMPTY = "/" + PathConstant.LR_DASHBOARD + "/" + PathConstant.DASHEMPTY; //'/Dashboard/Dash-Empty'
     public static DASHBOARD = "/" + PathConstant.LR_DASHBOARD + "/" + PathConstant.DASHBOARD; //'/Dashboard/Dash-Board'

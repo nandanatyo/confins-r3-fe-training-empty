@@ -11,14 +11,20 @@ import { URLConstant } from '../../../shared/constant/URLConstant';
   styleUrls: ['./office-paging.component.css']
 })
 export class OfficePagingComponent implements OnInit {
-  inputPagingObj: UcPagingObj = new UcPagingObj();
-  constructor(private router: Router) { }
+  pageName: string;
+  constructor() {
+    this.pageName = "Officepaging_justinchristopherlim";
+  }
 
   ngOnInit(): void {
-    this.inputPagingObj._url = "./assets/ucpaging/employee/searchEmployee.json"
-    this.inputPagingObj.pagingJson = "./assets/ucpaging/employee/searchEmployee.json"
   }
-  Add() {
-    AdInsHelper.RedirectUrl(this.router, [NavigationConstant.EMPLOYEE_ADD])
+
+  handler = {
+    callback: ($event) => this.callback($event)
+  };
+
+  callback(ev) {
+    console.log(ev)
   }
 }
+

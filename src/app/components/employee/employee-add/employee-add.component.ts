@@ -53,9 +53,9 @@ export class EmployeeAddComponent implements OnInit {
 
 
   ngOnInit(): void {
-    this.lookupInput.urlJson = "./assets/lookup/lookupZipcode2.json";
-    this.lookupInput.genericJson = "./assets/lookup/lookupZipcode2.json";
-    this.lookupInput.pagingJson = "./assets/lookup/lookupZipcode2.json";
+    this.lookupInput.urlJson = "./assets/lookup/Zipcode/lookupZipcode.json";
+    this.lookupInput.genericJson = "./assets/lookup/Zipcode/lookupZipcode.json";
+    this.lookupInput.pagingJson = "./assets/lookup/Zipcode/lookupZipcode.json";
 
 
     if (this.EmployeeId > 0) {
