@@ -490,5 +490,15 @@ export class NavigationConstant {
     //#endregiom
 
 
-    public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
+  public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
+
+  public static EMPLOYEE_UC_MANAGEMENT = "/" + PathConstant.EMPLOYEE_UC + "/" + PathConstant.EMPLOYEE_UC_PAGING;
+  public static EMPLOYEE_UC_PAGING = "/" + PathConstant.EMPLOYEE_UC + "/" + PathConstant.EMPLOYEE_UC_PAGING;
+  public static EMPLOYEE_UC_ADD_EDIT = "/" + PathConstant.EMPLOYEE_UC + "/" + PathConstant.EMPLOYEE_UC_ADD_EDIT;
+  public static EMPLOYEE_UC_VIEW = "/" + PathConstant.EMPLOYEE_UC + "/" + PathConstant.EMPLOYEE_UC_VIEW;
+
+  public static OFFICE_TE_MANAGEMENT = "/" + PathConstant.OFFICE_TE + "/" + PathConstant.OFFICE_TE_PAGING;
+  public static OFFICE_TE_ADD_EDIT = "/" + PathConstant.OFFICE_TE + "/" + PathConstant.OFFICE_TE_ADD_EDIT;
+  public static OFFICE_TE_VIEW = "/" + PathConstant.OFFICE_TE + "/" + PathConstant.OFFICE_TE_VIEW;
+  public static OFFICE_TE_PAGING = "/" + PathConstant.OFFICE_TE + "/" + PathConstant.OFFICE_TE_PAGING;
 }
