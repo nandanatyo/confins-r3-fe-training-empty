@@ -5,6 +5,13 @@ import { UcTemplateComponent } from "@adins/uctemplate";
 //Route for content layout with sidebar, navbar and footer.
 export const Full_ROUTES: Routes = [
   {
+    path: PathConstant.OFFICE,
+    loadChildren: () =>
+      import("app/components/office/office.module").then(
+        (m) => m.OfficeModule,
+      ),
+  },
+  {
     path: PathConstant.EMPLOYEE,
     loadChildren: () =>
       import("app/components/employee/employee.module").then(

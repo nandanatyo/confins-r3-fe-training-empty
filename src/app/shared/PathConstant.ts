@@ -1,13 +1,20 @@
 export class PathConstant {
     // Notes: data yang di CombinePath itu arti ny ada lebih dari 1 Const dan ada /
 
+    // office
+    public static OFFICE = "Office";
+    public static OFFICE_PAGING = "OfficePaging";
+    public static OFFICE_VIEW = "OfficeView";
+    public static OFFICE_ADD = "OfficeAdd";
+    public static OFFICE_EDIT = "OfficeEdit";
+
+
     // employee
     public static EMPLOYEE = "employee";
     public static EMPLOYEE_PAGING = "employee-paging";
     public static EMPLOYEE_VIEW = "employee-view";
     public static EMPLOYEE_ADD = "employee-add";
     public static EMPLOYEE_EDIT = "employee-edit";
-
 
     // layout-routes
     //#region layout-routes
