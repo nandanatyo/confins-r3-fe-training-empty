@@ -837,6 +837,5 @@ export class PathConstant {
   public static EMPLOYEE = "employee";
   public static EMPLOYEE_PAGING = "employee-paging";
   public static EMPLOYEE_VIEW = "employee-view";
-  public static EMPLOYEE_ADD = "employee-add";
-  public static EMPLOYEE_EDIT = "employee-edit";
+  public static EMPLOYEE_ADD_EDIT = "employee-add-edit";
 }
