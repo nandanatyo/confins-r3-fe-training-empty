@@ -22,7 +22,7 @@ export function saveOfficeGroupMember(CenterGrpId: Number, RefOfficeId: Number, 
   http.post(url, reqObj, AdInsConstant.SpinnerOptions).subscribe(
     response => {
       toastr.successMessage(response['message']);
-      AdInsHelper.RedirectUrl(router,[NavigationConstant.CUSTOM_OFFICE_GROUP_MEMBER],{ "RefOfficeId": RefOfficeId, "CenterGrpId": CenterGrpId });
+      // AdInsHelper.RedirectUrl(router,[NavigationConstant.CUSTOM_OFFICE_GROUP_MEMBER],{ "RefOfficeId": RefOfficeId, "CenterGrpId": CenterGrpId });
     }
   );
 }

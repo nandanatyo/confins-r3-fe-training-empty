@@ -7,8 +7,8 @@ export class PathConstant {
     public static LR_FORMS = "forms";
     public static LR_COMPNT = "components";
     public static LR_PAGES = "Pages";
-    public static LR_OFFICE = "Office";
-    public static LR_OFFICE_BANK_ACC = "OfficeBankAcc";
+    // public static LR_OFFICE = "Office";
+    // public static LR_OFFICE_BANK_ACC = "OfficeBankAcc";
     public static LR_EMP = "Employee";
     public static LR_ORG = "Organization";
     public static LR_CUST = "Customer";
@@ -172,9 +172,9 @@ export class PathConstant {
     public static CS_HOLIDAY_DETAIL_ADD = PathConstant.CS_HOLIDAY + "/" + PathConstant.DETAIL + "/" + PathConstant.ADD;
     public static CS_HOLIDAY_DETAIL_EDIT = PathConstant.CS_HOLIDAY + "/" + PathConstant.DETAIL  + "/" + PathConstant.EDIT;
     public static CS_PROJECT = "Project";
-    public static CS_OFFICE_ZIPCODE_MBR = "OfficeZipcodeMember";
-    public static CS_OFFICE_ZIPCODE_MBR_PAGING = PathConstant.CS_OFFICE_ZIPCODE_MBR + "/" + PathConstant.PAGING;
-    public static CS_OFFICE_ZIPCODE_MBR_ADD = PathConstant.CS_OFFICE_ZIPCODE_MBR + "/" + PathConstant.ADD;
+    // public static CS_OFFICE_ZIPCODE_MBR = "OfficeZipcodeMember";
+    // public static CS_OFFICE_ZIPCODE_MBR_PAGING = PathConstant.CS_OFFICE_ZIPCODE_MBR + "/" + PathConstant.PAGING;
+    // public static CS_OFFICE_ZIPCODE_MBR_ADD = PathConstant.CS_OFFICE_ZIPCODE_MBR + "/" + PathConstant.ADD;
     public static CS_ECONOMIC_SECTOR = "EconomicSector";
     public static CS_ECONOMIC_SECTOR_PAGING = PathConstant.CS_ECONOMIC_SECTOR + "/" + PathConstant.PAGING;
     public static CS_ECONOMIC_SECTOR_DETAIL = PathConstant.CS_ECONOMIC_SECTOR + "/" + PathConstant.DETAIL;
@@ -202,9 +202,9 @@ export class PathConstant {
     public static CS_BANK = "Bank";
     public static CS_BANK_PAGING = PathConstant.CS_BANK + "/" + PathConstant.PAGING;
     public static CS_BANK_DETAIL = PathConstant.CS_BANK + "/" + PathConstant.DETAIL;
-    public static CS_OFFICE_BANK_ACCOUNT_PAGING = PathConstant.LR_OFFICE_BANK_ACC + "/" + PathConstant.PAGING;
-    public static CS_OFFICE_BANK_ACCOUNT_DETAIL = PathConstant.LR_OFFICE_BANK_ACC + "/" + PathConstant.DETAIL;
-    public static CS_OFFICE_BANK_ACCOUNT_ACC_DETAIL = PathConstant.LR_OFFICE_BANK_ACC + "/AccDetail";
+    // public static CS_OFFICE_BANK_ACCOUNT_PAGING = PathConstant.LR_OFFICE_BANK_ACC + "/" + PathConstant.PAGING;
+    // public static CS_OFFICE_BANK_ACCOUNT_DETAIL = PathConstant.LR_OFFICE_BANK_ACC + "/" + PathConstant.DETAIL;
+    // public static CS_OFFICE_BANK_ACCOUNT_ACC_DETAIL = PathConstant.LR_OFFICE_BANK_ACC + "/AccDetail";
     public static CS_ZIPCODE = "Zipcode";
     public static CS_ZIPCODE_PAGING = PathConstant.CS_ZIPCODE + "/" + PathConstant.PAGING;
     public static CS_ZIPCODE_DETAIL = PathConstant.CS_ZIPCODE + "/" + PathConstant.DETAIL;
@@ -238,9 +238,9 @@ export class PathConstant {
     public static CS_REF_TC = "RefTc";
     public static CS_REF_TC_PAGING = PathConstant.CS_REF_TC + "/" + PathConstant.PAGING;
     public static CS_REF_TC_DETAIL = PathConstant.CS_REF_TC + "/" + PathConstant.DETAIL;
-    public static CS_REF_TAX_OFFICE = "TaxOffice";
-    public static CS_REF_TAX_OFFICE_PAGING = PathConstant.CS_REF_TAX_OFFICE + "/" + PathConstant.PAGING;
-    public static CS_REF_TAX_OFFICE_DETAIL = PathConstant.CS_REF_TAX_OFFICE + "/" + PathConstant.DETAIL;
+    // public static CS_REF_TAX_OFFICE = "TaxOffice";
+    // public static CS_REF_TAX_OFFICE_PAGING = PathConstant.CS_REF_TAX_OFFICE + "/" + PathConstant.PAGING;
+    // public static CS_REF_TAX_OFFICE_DETAIL = PathConstant.CS_REF_TAX_OFFICE + "/" + PathConstant.DETAIL;
     public static CS_REF_INS_CLAIM_DOC = "RefInsClaimDoc";
     public static CS_REF_INS_CLAIM_DOC_PAGING = PathConstant.CS_REF_INS_CLAIM_DOC + "/" + PathConstant.PAGING;
     public static CS_REF_INS_CLAIM_DOC_DETAIL = PathConstant.CS_REF_INS_CLAIM_DOC + "/" + PathConstant.DETAIL;
@@ -290,17 +290,17 @@ export class PathConstant {
     public static CUSTOM_CS_REF_TC_DETAIL = PathConstant.SELF_CUSTOM + "/" + PathConstant.CS_REF_TC + "/" + PathConstant.DETAIL;
     public static CUSTOM_CS_REF_INS_CLAIM_DOC_PAGING = PathConstant.SELF_CUSTOM + "/" + PathConstant.CS_REF_INS_CLAIM_DOC + "/" + PathConstant.PAGING;
     public static CUSTOM_CS_REF_INS_CLAIM_DOC_DETAIL = PathConstant.SELF_CUSTOM + "/" + PathConstant.CS_REF_INS_CLAIM_DOC + "/" + PathConstant.DETAIL;
-    public static CUSTOM_CS_REF_TAX_OFFICE_PAGING = PathConstant.SELF_CUSTOM + "/" + PathConstant.CS_REF_TAX_OFFICE + "/" + PathConstant.PAGING;
-    public static CUSTOM_CS_REF_TAX_OFFICE_DETAIL = PathConstant.SELF_CUSTOM + "/" + PathConstant.CS_REF_TAX_OFFICE + "/" + PathConstant.DETAIL;
+    // public static CUSTOM_CS_REF_TAX_OFFICE_PAGING = PathConstant.SELF_CUSTOM + "/" + PathConstant.CS_REF_TAX_OFFICE + "/" + PathConstant.PAGING;
+    // public static CUSTOM_CS_REF_TAX_OFFICE_DETAIL = PathConstant.SELF_CUSTOM + "/" + PathConstant.CS_REF_TAX_OFFICE + "/" + PathConstant.DETAIL;
     public static CUSTOM_CS_ZIPCODE_PAGING = PathConstant.SELF_CUSTOM + "/" + PathConstant.CS_ZIPCODE + "/" + PathConstant.PAGING;
     public static CUSTOM_CS_ZIPCODE_DETAIL = PathConstant.SELF_CUSTOM + "/" + PathConstant.CS_ZIPCODE + "/" + PathConstant.DETAIL;
     public static CUSTOM_CS_CURRENCY_PAGING = PathConstant.SELF_CUSTOM + "/" + PathConstant.CS_CURRENCY + "/" + PathConstant.PAGING;
     public static CUSTOM_CS_CURRENCY_ADD = PathConstant.SELF_CUSTOM + "/" + PathConstant.CS_CURRENCY + "/" + PathConstant.ADD;
     public static CUSTOM_CS_COA_SCHM_PAGING = PathConstant.SELF_CUSTOM + "/" + PathConstant.CS_COA_SCHM + "/" + PathConstant.PAGING;
     public static CUSTOM_CS_COA_PAGING = PathConstant.SELF_CUSTOM + "/" + PathConstant.CS_COA + "/" + PathConstant.PAGING;
-    public static CUSTOM_CS_OFFICE_BANK_ACCOUNT_PAGING = PathConstant.SELF_CUSTOM + "/" + PathConstant.LR_OFFICE_BANK_ACC + "/" + PathConstant.PAGING;
-    public static CUSTOM_CS_OFFICE_BANK_ACCOUNT_DETAIL = PathConstant.SELF_CUSTOM + "/" + PathConstant.LR_OFFICE_BANK_ACC + "/" + PathConstant.DETAIL;
-    public static CUSTOM_CS_OFFICE_BANK_ACCOUNT_ACC_DETAIL = PathConstant.SELF_CUSTOM + "/" + PathConstant.LR_OFFICE_BANK_ACC + "/AccDetail";
+    // public static CUSTOM_CS_OFFICE_BANK_ACCOUNT_PAGING = PathConstant.SELF_CUSTOM + "/" + PathConstant.LR_OFFICE_BANK_ACC + "/" + PathConstant.PAGING;
+    // public static CUSTOM_CS_OFFICE_BANK_ACCOUNT_DETAIL = PathConstant.SELF_CUSTOM + "/" + PathConstant.LR_OFFICE_BANK_ACC + "/" + PathConstant.DETAIL;
+    // public static CUSTOM_CS_OFFICE_BANK_ACCOUNT_ACC_DETAIL = PathConstant.SELF_CUSTOM + "/" + PathConstant.LR_OFFICE_BANK_ACC + "/AccDetail";
     public static CUSTOM_CS_COA_DETAIL = PathConstant.SELF_CUSTOM + "/" + PathConstant.CS_COA + "/" + PathConstant.DETAIL;
     public static CUSTOM_CS_COA_DETAIL_EDIT = PathConstant.SELF_CUSTOM + "/" + PathConstant.CS_COA + "/" + PathConstant.DETAIL + "/" + PathConstant.EDIT;
     public static CUSTOM_CS_COA_SCHM_DETAIL = PathConstant.SELF_CUSTOM + "/" + PathConstant.CS_COA_SCHM + "/" + PathConstant.DETAIL;
@@ -424,23 +424,23 @@ export class PathConstant {
     //#endregion
 
     //#region Office-Module
-    public static OFFICE_EMP_POS = "OfficeEmpPos";
-    public static OFFICE_EMP_POS_ADD = "OfficeEmpPosAdd";
-    public static OFFICE_EMP_VIEW = "OfficeEmpView";
-    public static OFFICE_AREA = "OfficeArea";
-    public static OFFICE_AREA_DETAIL = PathConstant.OFFICE_AREA + "/" + PathConstant.DETAIL;
-    public static OFFICE_AREA_MEMBER = PathConstant.OFFICE_AREA + "/" + PathConstant.MEMBER;
-    public static OFFICE_AREA_MEMBER_ADD = PathConstant.OFFICE_AREA + "/" + PathConstant.MEMBER + "/" + PathConstant.ADD;
-    public static OFFICE_GROUP_MEMBER = PathConstant.GROUP + "/" + PathConstant.MEMBER;
-    public static OFFICE_GROUP_MEMBER_ADD = PathConstant.GROUP + "/" + PathConstant.MEMBER + "/" + PathConstant.ADD;
+    // public static OFFICE_EMP_POSOFFICE = "OfficeEmpPos";
+    // public static OFFICE_EMP_POS_ADD = "OfficeEmpPosAdd";
+    // public static OFFICE_EMP_VIEW = "OfficeEmpView";
+    // public static OFFICE_AREA = "OfficeArea";
+    // public static OFFICE_AREA_DETAIL = PathConstant.OFFICE_AREA + "/" + PathConstant.DETAIL;
+    // public static OFFICE_AREA_MEMBER = PathConstant.OFFICE_AREA + "/" + PathConstant.MEMBER;
+    // public static OFFICE_AREA_MEMBER_ADD = PathConstant.OFFICE_AREA + "/" + PathConstant.MEMBER + "/" + PathConstant.ADD;
+    // public static OFFICE_GROUP_MEMBER = PathConstant.GROUP + "/" + PathConstant.MEMBER;
+    // public static OFFICE_GROUP_MEMBER_ADD = PathConstant.GROUP + "/" + PathConstant.MEMBER + "/" + PathConstant.ADD;
 
-    public static SELF_CUSTOM_OFFICE_AREA = PathConstant.SELF_CUSTOM + PathConstant.OFFICE_AREA;
-    public static SELF_CUSTOM_OFFICE_AREA_MEMBER = PathConstant.SELF_CUSTOM + PathConstant.OFFICE_AREA_MEMBER;
-    public static SELF_CUSTOM_OFFICE_AREA_MEMBER_ADD = PathConstant.SELF_CUSTOM + PathConstant.OFFICE_AREA_MEMBER_ADD;
-    public static SELF_CUSTOM_OFFICE_AREA_DETAIL = PathConstant.SELF_CUSTOM + PathConstant.OFFICE_AREA_DETAIL;
-    public static CUSTOM_OFFICE_EMP_VIEW = PathConstant.SELF_CUSTOM + "/" + "OfficeEmpView";
-    public static CUSTOM_OFFICE_GROUP_MEMBER = PathConstant.SELF_CUSTOM + "/" + PathConstant.GROUP + "/" + PathConstant.MEMBER;
-    public static CUSTOM_OFFICE_GROUP_MEMBER_DETAIL = PathConstant.SELF_CUSTOM + "/" + PathConstant.GROUP + "/" + PathConstant.MEMBER + "/" + PathConstant.DETAIL;
+    // public static SELF_CUSTOM_OFFICE_AREA = PathConstant.SELF_CUSTOM + PathConstant.OFFICE_AREA;
+    // public static SELF_CUSTOM_OFFICE_AREA_MEMBER = PathConstant.SELF_CUSTOM + PathConstant.OFFICE_AREA_MEMBER;
+    // public static SELF_CUSTOM_OFFICE_AREA_MEMBER_ADD = PathConstant.SELF_CUSTOM + PathConstant.OFFICE_AREA_MEMBER_ADD;
+    // public static SELF_CUSTOM_OFFICE_AREA_DETAIL = PathConstant.SELF_CUSTOM + PathConstant.OFFICE_AREA_DETAIL;
+    // public static CUSTOM_OFFICE_EMP_VIEW = PathConstant.SELF_CUSTOM + "/" + "OfficeEmpView";
+    // public static CUSTOM_OFFICE_GROUP_MEMBER = PathConstant.SELF_CUSTOM + "/" + PathConstant.GROUP + "/" + PathConstant.MEMBER;
+    // public static CUSTOM__GROUP_MEMBER_DETAIL = PathConstant.SELF_CUSTOM + "/" + PathConstant.GROUP + "/" + PathConstant.MEMBER + "/" + PathConstant.DETAIL;
     //#endregion
 
     //#region Organization-Module
@@ -833,6 +833,10 @@ export class PathConstant {
     public static EMPLOYEE_ADD_EDIT = "employee-add-edit";
     //#endregion
 
-    //#region Office_Management
+    //#region OFFICE
+    public static OFFICE = "office";
+    public static OFFICE_PAGING = "office-paging";
+    public static OFFICE_VIEW = "office-view";
+    public static OFFICE_ADD_EDIT = "office-add-edit";
     //#endregion
 }

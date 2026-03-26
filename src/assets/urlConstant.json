@@ -993,6 +993,7 @@
     "EditVendorFundingCoy": "/v1/Vendor/EditFundingCompany",
     "GetTaxScheme": "/v1/TaxCalculation/GetTaxSchemeHByTaxKindAndNationality",
     "GetMultiLangDictionary": "/v1/MultiLang/",
+    
     "GetEmployeeDataById": "x1/Employee/GetEmployeeDataById",
     "GetAllRefFamilyRelation": "x1/RefFamilyRelation/GetAllRefFamilyRelation",
     "GetAllContractStatus": "x1/RefTaxScheme/GetAllContractStatus",

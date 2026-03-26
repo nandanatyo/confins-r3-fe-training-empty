@@ -61,7 +61,7 @@ export class NavigationConstant {
     //#region Common Setting
     public static CS_BANK_PAGING = "/" + PathConstant.LR_COMMON_SETTING + "/" + PathConstant.CS_BANK_PAGING; //'/CommonSetting/Bank/Paging'
     public static CS_BANK_DETAIL = "/" + PathConstant.LR_COMMON_SETTING + "/" + PathConstant.CS_BANK_DETAIL; //'/CommonSetting/Bank/Detail'
-    public static CS_OFFICE_BANK_ACCOUNT_PAGING = "/" + PathConstant.LR_COMMON_SETTING + "/" + PathConstant.CS_OFFICE_BANK_ACCOUNT_PAGING; //'/CommonSetting/OfficeBankAcc/Paging'
+    // public static CS_OFFICE_BANK_ACCOUNT_PAGING = "/" + PathConstant.LR_COMMON_SETTING + "/" + PathConstant.CS_OFFICE_BANK_ACCOUNT_PAGING; //'/CommonSetting/OfficeBankAcc/Paging'
     public static CS_COA_PAGING = "/" + PathConstant.LR_COMMON_SETTING + "/" + PathConstant.CS_COA_PAGING; //'/CommonSetting/Coa/Paging'
     public static CS_COA_DETAIL = "/" + PathConstant.LR_COMMON_SETTING + "/" + PathConstant.CS_COA_DETAIL; //'/CommonSetting/Coa/Detail'
     public static CS_COA_DETAIL_EDIT = "/" + PathConstant.LR_COMMON_SETTING + "/" + PathConstant.CS_COA_DETAIL_EDIT; //'/CommonSetting/Coa/Detail/Edit'
@@ -85,9 +85,9 @@ export class NavigationConstant {
     public static CS_HOLIDAY_DETAIL_EDIT = "/" + PathConstant.LR_COMMON_SETTING + "/" + PathConstant.CS_HOLIDAY_EDIT; //'/CommonSetting/Holiday/Edit'
     public static CS_MASTER = "/" + PathConstant.LR_COMMON_SETTING + "/" + PathConstant.CS_MASTER; //'/CommonSetting/Master'
     public static CS_MASTER_DETAIL = "/" + PathConstant.LR_COMMON_SETTING + "/" + PathConstant.CS_MASTER_DETAIL; //'/CommonSetting/Master/Detail'
-    public static CS_OFFICE_ZIPCODE_MBR = "/" + PathConstant.LR_COMMON_SETTING + "/" + PathConstant.CS_OFFICE_ZIPCODE_MBR; //'/CommonSetting/OfficeZipcodeMember'
-    public static CS_OFFICE_ZIPCODE_MBR_PAGING = "/" + PathConstant.LR_COMMON_SETTING + "/" + PathConstant.CS_OFFICE_ZIPCODE_MBR_PAGING; //'/CommonSetting/OfficeZipcodeMember/Paging'
-    public static CS_OFFICE_ZIPCODE_MBR_ADD = "/" + PathConstant.LR_COMMON_SETTING + "/" + PathConstant.CS_OFFICE_ZIPCODE_MBR_ADD; //'/CommonSetting/OfficeZipcodeMember/Add'
+    // public static CS_OFFICE_ZIPCODE_MBR = "/" + PathConstant.LR_COMMON_SETTING + "/" + PathConstant.CS_OFFICE_ZIPCODE_MBR; //'/CommonSetting/OfficeZipcodeMember'
+    // public static CS_OFFICE_ZIPCODE_MBR_PAGING = "/" + PathConstant.LR_COMMON_SETTING + "/" + PathConstant.CS_OFFICE_ZIPCODE_MBR_PAGING; //'/CommonSetting/OfficeZipcodeMember/Paging'
+    // public static CS_OFFICE_ZIPCODE_MBR_ADD = "/" + PathConstant.LR_COMMON_SETTING + "/" + PathConstant.CS_OFFICE_ZIPCODE_MBR_ADD; //'/CommonSetting/OfficeZipcodeMember/Add'
     public static CS_PAYMENT_ALLOC_PAGING = "/" + PathConstant.LR_COMMON_SETTING + "/" + PathConstant.CS_PAYMENT_ALLOC_PAGING; //'/CommonSetting/PaymentAlloc/Paging'
     public static CS_PAYMENT_ALLOC_DETAIL = "/" + PathConstant.LR_COMMON_SETTING + "/" + PathConstant.CS_PAYMENT_ALLOC_DETAIL; //'/CommonSetting/PaymentAlloc/Detail'
     public static CS_PAYMENT_ALLOC_GRP_PAGING = "/" + PathConstant.LR_COMMON_SETTING + "/" + PathConstant.CS_PAYMENT_ALLOC_GRP_PAGING; //'/CommonSetting/PaymentAllocGrp/Paging'
@@ -116,8 +116,8 @@ export class NavigationConstant {
     public static CS_REF_STATUS_PAGING = "/" + PathConstant.LR_COMMON_SETTING + "/" + PathConstant.CS_REF_STATUS_PAGING; //'/CommonSetting/RefStatus/Paging'
     public static CS_REF_TC_PAGING = "/" + PathConstant.LR_COMMON_SETTING + "/" + PathConstant.CS_REF_TC_PAGING; //'/CommonSetting/RefTc/Paging'
     public static CS_REF_TC_DETAIL = "/" + PathConstant.LR_COMMON_SETTING + "/" + PathConstant.CS_REF_TC_DETAIL; //'/CommonSetting/RefTc/Detail'
-    public static CS_REF_TAX_OFFICE_PAGING = "/" + PathConstant.LR_COMMON_SETTING + "/" + PathConstant.CS_REF_TAX_OFFICE + "/" + PathConstant.PAGING; //'/CommonSetting/TaxOffice/Paging'
-    public static CS_REF_TAX_OFFICE_DETAIL = "/" + PathConstant.LR_COMMON_SETTING + "/" + PathConstant.CS_REF_TAX_OFFICE + "/" + PathConstant.DETAIL; //'/CommonSetting/TaxOffice/Detail'
+    // public static CS_REF_TAX_OFFICE_PAGING = "/" + PathConstant.LR_COMMON_SETTING + "/" + PathConstant.CS_REF_TAX_OFFICE + "/" + PathConstant.PAGING; //'/CommonSetting/TaxOffice/Paging'
+    // public static CS_REF_TAX_OFFICE_DETAIL = "/" + PathConstant.LR_COMMON_SETTING + "/" + PathConstant.CS_REF_TAX_OFFICE + "/" + PathConstant.DETAIL; //'/CommonSetting/TaxOffice/Detail'
     public static CS_REF_INS_CLAIM_DOC_PAGING = "/" + PathConstant.LR_COMMON_SETTING + "/" + PathConstant.CS_REF_INS_CLAIM_DOC_PAGING; //'/CommonSetting/RefInsClaimDoc/Paging'
     public static CS_REF_INS_CLAIM_DOC_DETAIL = "/" + PathConstant.LR_COMMON_SETTING + "/" + PathConstant.CS_REF_INS_CLAIM_DOC_DETAIL; //'/CommonSetting/RefInsClaimDoc/Detail'
     public static CS_MASKING_WHITELIST_DETAIL = "/" + PathConstant.LR_COMMON_SETTING + "/" + PathConstant.CS_MASKING_WHITELIST_DETAIL; //'/CommonSetting/MaskingData/WhitelistRoleDetail'
@@ -324,22 +324,22 @@ export class NavigationConstant {
     //#endregion
 
     //#region Office
-    public static OFFICE = "/" + PathConstant.LR_OFFICE; //'/Office'
-    public static OFFICE_PAGING = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.PAGING; //'/Office/Paging'
-    public static OFFICE_ADD = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.ADD; //'/Office/Add'
-    public static OFFICE_AREA = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.OFFICE_AREA; //'/Office/OfficeArea'
-    public static OFFICE_AREA_DETAIL = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.OFFICE_AREA_DETAIL; //'/Office/OfficeArea/Detail'
-    public static OFFICE_AREA_MEMBER = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.OFFICE_AREA_MEMBER; //'/Office/OfficeArea/Member'
-    public static OFFICE_AREA_MEMBER_ADD = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.OFFICE_AREA_MEMBER_ADD; //'/Office/OfficeArea/Member/Add'
-    public static OFFICE_EMP_VIEW = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.OFFICE_EMP_VIEW; //'/Office/OfficeEmpView'
-    public static OFFICE_EMP_POS = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.OFFICE_EMP_POS; //'/Office/OfficeEmpPos'
-    public static OFFICE_EMP_POS_ADD = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.OFFICE_EMP_POS_ADD; //'/Office/OfficeEmpPosAdd'
-    public static OFFICE_GROUP_MEMBER = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.OFFICE_GROUP_MEMBER; //'/Office/Group/Member'
-    public static OFFICE_GROUP_MEMBER_ADD = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.OFFICE_GROUP_MEMBER_ADD; //'/Office/Group/Member/Add'
-    public static CUSTOM_OFFICE_GROUP_MEMBER = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.CUSTOM_OFFICE_GROUP_MEMBER;
+    // public static OFFICE = "/" + PathConstant.LR_OFFICE; //'/Office'
+    // public static OFFICE_PAGING = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.PAGING; //'/Office/Paging'
+    // public static OFFICE_ADD = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.ADD; //'/Office/Add'
+    // public static OFFICE_AREA = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.OFFICE_AREA; //'/Office/OfficeArea'
+    // public static OFFICE_AREA_DETAIL = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.OFFICE_AREA_DETAIL; //'/Office/OfficeArea/Detail'
+    // public static OFFICE_AREA_MEMBER = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.OFFICE_AREA_MEMBER; //'/Office/OfficeArea/Member'
+    // public static OFFICE_AREA_MEMBER_ADD = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.OFFICE_AREA_MEMBER_ADD; //'/Office/OfficeArea/Member/Add'
+    // public static OFFICE_EMP_VIEW = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.OFFICE_EMP_VIEW; //'/Office/OfficeEmpView'
+    // public static OFFICE_EMP_POS = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.OFFICE_EMP_POS; //'/Office/OfficeEmpPos'
+    // public static OFFICE_EMP_POS_ADD = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.OFFICE_EMP_POS_ADD; //'/Office/OfficeEmpPosAdd'
+    // public static OFFICE_GROUP_MEMBER = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.OFFICE_GROUP_MEMBER; //'/Office/Group/Member'
+    // public static OFFICE_GROUP_MEMBER_ADD = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.OFFICE_GROUP_MEMBER_ADD; //'/Office/Group/Member/Add'
+    // public static CUSTOM_OFFICE_GROUP_MEMBER = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.CUSTOM_OFFICE_GROUP_MEMBER;
 
-    public static CS_OFFICE_PAGING = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.CUSTOM_PAGING; //'/Office/Paging'
-    public static CS_OFFICE_DETAIL = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.CUSTOM_DETAIL; //'/Office/Detail'
+    // public static CS_OFFICE_PAGING = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.CUSTOM_PAGING; //'/Office/Paging'
+    // public static CS_OFFICE_DETAIL = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.CUSTOM_DETAIL; //'/Office/Detail'
 
     //#endregion
 
@@ -493,6 +493,12 @@ export class NavigationConstant {
     public static EMPLOYEE_PAGING = "/" + PathConstant.EMPLOYEE + "/" +PathConstant.EMPLOYEE_PAGING;
     public static EMPLOYEE_VIEW = "/" + PathConstant.EMPLOYEE + "/" +PathConstant.EMPLOYEE_VIEW;
     public static EMPLOYEE_ADD_EDIT = "/" + PathConstant.EMPLOYEE + "/" +PathConstant.EMPLOYEE_ADD_EDIT;
+    //#endregion
+
+    //#region Employee
+    public static OFFICE_PAGING = "/" + PathConstant.OFFICE + "/" +PathConstant.OFFICE_PAGING;
+    public static OFFICE_VIEW = "/" + PathConstant.OFFICE + "/" +PathConstant.OFFICE_VIEW;
+    public static OFFICE_ADD_EDIT = "/" + PathConstant.OFFICE + "/" +PathConstant.OFFICE_ADD_EDIT;
     //#endregion
 
     //#region Office_Management
