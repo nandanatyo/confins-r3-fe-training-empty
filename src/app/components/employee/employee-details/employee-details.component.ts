@@ -212,5 +212,6 @@ export class EmployeeDetailsComponent implements OnInit {
       event.preventDefault();
     }
   }
+  
 }
 
