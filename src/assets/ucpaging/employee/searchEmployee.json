@@ -97,7 +97,7 @@
     {
       "type": "sort",
       "position": "center",
-      "label": "Action"
+      "label": "Edit"
     }
   ],
   "bodyList": [
@@ -116,7 +116,7 @@
     },
     {
       "type": "text",
-      "position": "center",
+      "position": "left",
       "property": "EmployeeName"
     },
     {
@@ -126,17 +126,17 @@
     },
     {
       "type": "text",
-      "position": "center",
+      "position": "left",
       "property": "EmployeeAddress"
     },
     {
       "type": "text",
-      "position": "center",
+      "position": "left",
       "property": "IsMarried"
     },
     {
       "type": "text",
-      "position": "center",
+      "position": "left",
       "property": "Gender"
     },
     {

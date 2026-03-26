@@ -996,5 +996,6 @@
   "GetAllRefFamilyRelations": "x1/RefFamilyRelation/GetAllRefFamilyRelations",
   "AddEmployee": "x1/Employee/AddEmployee",
   "EditEmployee": "x1/Employee/EditEmployee",
+  "Resign": "x1/Employee/EmployeeResign",
   "GetEmployeeByEmployeeCode": "x1/Employee/GetEmployeeByEmployeeCode"
 }

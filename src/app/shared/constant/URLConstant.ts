@@ -1354,6 +1354,7 @@ export class URLConstant {
     public static GetAllRefFamilyRelations = this.env.LocalHostBE + urlConstant.GetAllRefFamilyRelations;
     public static AddEmployee = this.env.LocalHostBE + urlConstant.AddEmployee;
     public static EditEmployee = this.env.LocalHostBE + urlConstant.EditEmployee;
+    public static Resign = this.env.LocalHostBE + urlConstant.Resign;
     public static GetEmployeeByEmployeeCode = this.env.LocalHostBE + urlConstant.GetEmployeeByEmployeeCode;
 
 }

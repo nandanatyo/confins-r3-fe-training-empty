@@ -12,6 +12,7 @@ import { ReqAddEmployeeFamilyObj } from '../../../shared/model/employee/ReqAddEm
 import { AdInsConstant } from '../../../shared/AdInstConstant';
 import { NavigationConstant } from '../../../shared/NavigationConstant';
 import { AdInsHelper } from '../../../shared/AdInsHelper';
+import { ReqEmployeeResignObj } from '../../../shared/model/employee/ReqEmployeeResignObj.model';
 
 @Component({
   selector: 'app-employee-edit',
@@ -75,6 +76,8 @@ export class EmployeeEditComponent implements OnInit {
           JoinDt: formatDate(response.JoinDt, 'yyyy-MM-dd', 'en-US'),
           EmployeeAddress: response.EmployeeAddress,
           EmployeePhoneNumber: response.EmployeePhoneNumber,
+          RefZipCodeId: response.RefZipCodeId,
+          Zipcode: response.ZipCode,
           Kecamatan: response.Kecamatan,
           Kelurahan: response.Kelurahan,
           Kota: response.Kota,
@@ -106,7 +109,16 @@ export class EmployeeEditComponent implements OnInit {
 
   EditEmployee() {
     if (this.FormEmployee.invalid) {
-      this.FormEmployee.markAllAsTouched();
+      // --- MAGIC DEBUG CODE START ---
+      console.log("--- FORM IS INVALID. FINDING CULPRITS: ---");
+      const controls = this.FormEmployee.controls;
+      for (const name in controls) {
+        if (controls[name].invalid) {
+          console.error(`Invalid Field: ${name}`, controls[name].errors);
+        }
+      }
+
+      this.toastr.warningMessage("Check the console to see which field is invalid!");
       return;
     }
 
@@ -137,6 +149,17 @@ export class EmployeeEditComponent implements OnInit {
     this.http.post(URLConstant.EditEmployee, reqObj, AdInsConstant.SpinnerOptions).subscribe(
       ((response: any) => {
         this.toastr.successMessage("Employee successfully edited!");
+        this.router.navigate([NavigationConstant.EMPLOYEE_PAGING], {});
+      })
+    )
+  }
+
+  Resign() {
+    let reqObj = new ReqEmployeeResignObj();
+    reqObj.EmployeeNo = this.EmployeeCode
+    this.http.post(URLConstant.Resign, reqObj, AdInsConstant.SpinnerOptions).subscribe(
+      ((response: any) => {
+        this.toastr.successMessage("Employee successfully resigned!");
         this.router.navigate([NavigationConstant.EMPLOYEE_PAGING], {});
       })
     )
