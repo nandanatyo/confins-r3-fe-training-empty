@@ -3,7 +3,7 @@ export class ReqEmployeeFamilyObj {
   FamilyName: string;
   RefFamilyRelationId: number;
   EmployeeId: number;
-  FamilyAdress: string;
+  FamilyAddress: string;
   FamilyPhoneNumber: string;
 
   constructor() {
@@ -11,7 +11,7 @@ export class ReqEmployeeFamilyObj {
     this.FamilyName = "";
     this.RefFamilyRelationId = 0;
     this.EmployeeId = 0;
-    this.FamilyAdress = "";
+    this.FamilyAddress = "";
     this.FamilyPhoneNumber = "";
   }
 }

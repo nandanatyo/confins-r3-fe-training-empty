@@ -1,4 +1,4 @@
-<div class="card" style="background-color: #f8fcff;">
+<!--<div class="card" style="background-color: #f8fcff;">
   <div class="card-header header-title">
     <h1 class="card-title">{{EmployeeId > 0 ? 'EDIT EMPLOYEE' : 'ADD EMPLOYEE'}}</h1>
   </div>
@@ -13,10 +13,18 @@
 
           <div class="col-md-6">
 
+             Edit Employee only 
+            <div *ngIf="EmployeeId" class="form-group row">
+              <label class="col-md-4">Employee Code</label>
+              <div class="col-md-8">
+                <input type="text" class="form-control" formControlName="EmployeeCode" readonly>
+              </div>
+            </div>
+
             <div class="form-group row">
               <label class="col-md-4">Employee Name <span class="text-danger">*</span></label>
               <div class="col-md-8">
-                <input type="text" class="form-control" formControlName="EmployeeName" name="EmployeeName"
+                <input type="text" class="form-control" formControlName="EmployeeName"
                        [ngClass]="{'is-invalid' : enjiForm.submitted && FormEmployee.controls.EmployeeName.invalid}">
                 <lib-uc-show-errors [control]="FormEmployee.controls.EmployeeName" [submit]="enjiForm.submitted"></lib-uc-show-errors>
               </div>
@@ -34,7 +42,7 @@
             <div class="form-group row">
               <label class="col-md-4">Join Date <span class="text-danger">*</span></label>
               <div class="col-md-8">
-                <input type="date" class="form-control" formControlName="JoinDt" name="JoinDt"
+                <input type="date" class="form-control" formControlName="JoinDt"
                        [ngClass]="{'is-invalid' : enjiForm.submitted && FormEmployee.controls.JoinDt.invalid}">
                 <lib-uc-show-errors [control]="FormEmployee.controls.JoinDt" [submit]="enjiForm.submitted"></lib-uc-show-errors>
               </div>
@@ -43,7 +51,7 @@
             <div class="form-group row">
               <label class="col-md-4">Phone Number <span class="text-danger">*</span></label>
               <div class="col-md-8">
-                <input type="text" class="form-control" formControlName="EmployeePhoneNumber" name="EmployeePhoneNumber"
+                <input type="text" class="form-control" formControlName="EmployeePhoneNumber"
                        [ngClass]="{'is-invalid' : enjiForm.submitted && FormEmployee.controls.EmployeePhoneNumber.invalid}">
                 <lib-uc-show-errors [control]="FormEmployee.controls.EmployeePhoneNumber" [submit]="enjiForm.submitted"></lib-uc-show-errors>
               </div>
@@ -70,7 +78,7 @@
             <div class="form-group row">
               <label class="col-md-4">KTP Number <span class="text-danger">*</span></label>
               <div class="col-md-8">
-                <input type="text" class="form-control" formControlName="KtpNo" name="KtpNo"
+                <input type="text" class="form-control" formControlName="KtpNo"
                        [ngClass]="{'is-invalid' : enjiForm.submitted && FormEmployee.controls.KtpNo.invalid}">
                 <lib-uc-show-errors [control]="FormEmployee.controls.KtpNo" [submit]="enjiForm.submitted"></lib-uc-show-errors>
               </div>
@@ -88,7 +96,7 @@
             <div class="form-group row">
               <label class="col-md-4">Address <span class="text-danger">*</span></label>
               <div class="col-md-8">
-                <input type="text" class="form-control" formControlName="EmployeeAddress" name="EmployeeAddress"
+                <input type="text" class="form-control" formControlName="EmployeeAddress"
                        [ngClass]="{'is-invalid' : enjiForm.submitted && FormEmployee.controls.EmployeeAddress.invalid}">
                 <lib-uc-show-errors [control]="FormEmployee.controls.EmployeeAddress" [submit]="enjiForm.submitted"></lib-uc-show-errors>
               </div>
@@ -96,9 +104,13 @@
 
             <div class="form-group row">
               <label class="col-md-4">Zipcode <span class="text-danger">*</span></label>
-              <div class="col-md-8"
-                   [ngClass]="{'is-invalid': enjiForm.submitted && FormEmployee.controls.Zipcode?.invalid}">
-                <lib-uclookupgeneric [lookupInput]="lookupInput" [parentForm]="FormEmployee" [identifier]="'lookupZipcode'" [enjiForm]="enjiForm" (lookup)="GetLookupZipcodeValue($event)">
+              <div class="col-md-8">
+                <lib-uclookupgeneric formControlName="RefZipcodeId"
+                                     [lookupInput]="lookupInput"
+                                     [parentForm]="FormEmployee"
+                                     [identifier]="'lookupZipcode'"
+                                     [enjiForm]="enjiForm"
+                                     (lookup)="GetLookupZipcodeValue($event)">
                 </lib-uclookupgeneric>
               </div>
             </div>
@@ -109,7 +121,6 @@
                 <input type="text" class="form-control" formControlName="Kelurahan" readonly>
               </div>
             </div>
-
 
             <div class="form-group row">
               <label class="col-md-4">Contract Status <span class="text-danger">*</span></label>
@@ -125,25 +136,45 @@
               </div>
             </div>
 
+
+            Edit Employee
+            <div *ngIf="EmployeeId">
+
+              <div class="form-group row">
+                <label class="col-md-4">Employee Status</label>
+                <div class="col-md-8">
+                  <input type="text" class="form-control" formControlName="EmployeeStatus" readonly>
+                </div>
+              </div>
+
+              <div class="form-group row">
+                <label class="col-md-4">Assigned Status</label>
+                <div class="col-md-8">
+                  <input type="text" class="form-control" formControlName="AssignedStatus" readonly>
+                </div>
+              </div>
+
+              <div class="form-group row">
+                <label class="col-md-4">Office Placement</label>
+                <div class="col-md-8">
+                  <input type="text" class="form-control" formControlName="OfficeName" readonly>
+                </div>
+              </div>
+
+            </div>
+
           </div>
 
         </div>
-
       </div>
-
-
-
-
 
       <lib-ucSubsection [id]="'formEmployeeId'" [title]="'Family Information'" [panel]="'FamilyInformation'"></lib-ucSubsection>
 
       <div class="form-body p-3" id="FamilyInformation">
 
-        
         <div class="text-left py-3">
           <button type="button" class="btn btn-raised btn-primary" (click)="SetFormArray()">Add Family</button>
         </div>
-
 
         <div *ngIf="GetFormFamilyList.length">
           <table class="table table-striped">
@@ -176,9 +207,9 @@
                 </td>
 
                 <td>
-                  <input class="form-control" formControlName="FamilyAdress"
-                         [ngClass]="{'is-invalid' : enjiForm.submitted && item.get('FamilyAdress')?.invalid}">
-                  <lib-uc-show-errors [control]="item.get('FamilyAdress')" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+                  <input class="form-control" formControlName="FamilyAddress"
+                         [ngClass]="{'is-invalid' : enjiForm.submitted && item.get('FamilyAddress')?.invalid}">
+                  <lib-uc-show-errors [control]="item.get('FamilyAddress')" [submit]="enjiForm.submitted"></lib-uc-show-errors>
                 </td>
 
                 <td>
@@ -198,7 +229,235 @@
           </table>
         </div>
 
+        <div class="form-action text-right pt-3">
+          <button type="button" class="btn btn-raised btn-danger mr-1" (click)="BackToPaging()">Cancel</button>
+          <button type="submit" class="btn btn-raised btn-primary">Save</button>
+        </div>
 
+      </div>
+
+    </form>
+  </div>
+</div>-->
+
+
+<div class="card" style="background-color: #f8fcff;">
+  <div class="card-header header-title">
+    <h1 class="card-title">{{EmployeeId > 0 ? 'EDIT EMPLOYEE' : 'ADD EMPLOYEE'}}</h1>
+  </div>
+
+  <div class="card-body py-3">
+    <form class="form form-horizontal" [formGroup]="FormEmployee" #enjiForm="ngForm" (ngSubmit)="FormEmployee.valid && AddEditEmployee()">
+
+      <lib-ucSubsection [id]="'formEmployeeId'" [title]="'Employee Information'" [panel]="'EmployeeInformation'"></lib-ucSubsection>
+
+      <div class="form-body p-3" id="EmployeeInformation">
+        <div class="row">
+
+          <div class="col-md-6">
+
+            <!-- ✅ ALWAYS SHOWN -->
+            <div class="form-group row">
+              <label class="col-md-4">Employee Code</label>
+              <div class="col-md-8">
+                <input type="text" class="form-control" formControlName="EmployeeCode" readonly>
+              </div>
+            </div>
+
+            <div class="form-group row">
+              <label class="col-md-4">Employee Name <span class="text-danger">*</span></label>
+              <div class="col-md-8">
+                <input type="text" class="form-control" formControlName="EmployeeName"
+                       [ngClass]="{'is-invalid' : enjiForm.submitted && FormEmployee.controls.EmployeeName.invalid}">
+                <lib-uc-show-errors [control]="FormEmployee.controls.EmployeeName" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+              </div>
+            </div>
+
+            <div class="form-group row">
+              <label class="col-md-4">Married?<span class="text-danger">*</span></label>
+              <div class="col-md-8">
+                <label><input type="radio" formControlName="IsMarried" [value]="true"> Yes</label>
+                <label><input type="radio" formControlName="IsMarried" [value]="false"> No</label>
+              </div>
+            </div>
+
+            <div class="form-group row">
+              <label class="col-md-4">Join Date <span class="text-danger">*</span></label>
+              <div class="col-md-8">
+                <input type="date" class="form-control" formControlName="JoinDt"
+                       [ngClass]="{'is-invalid' : enjiForm.submitted && FormEmployee.controls.JoinDt.invalid}">
+                <lib-uc-show-errors [control]="FormEmployee.controls.JoinDt" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+              </div>
+            </div>
+
+            <div class="form-group row">
+              <label class="col-md-4">Phone Number <span class="text-danger">*</span></label>
+              <div class="col-md-8">
+                <input type="text" class="form-control" formControlName="EmployeePhoneNumber"
+                       [ngClass]="{'is-invalid' : enjiForm.submitted && FormEmployee.controls.EmployeePhoneNumber.invalid}">
+                <lib-uc-show-errors [control]="FormEmployee.controls.EmployeePhoneNumber" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+              </div>
+            </div>
+
+            <div class="form-group row">
+              <label class="col-md-4">Kecamatan</label>
+              <div class="col-md-8">
+                <input type="text" class="form-control" formControlName="Kecamatan" readonly>
+              </div>
+            </div>
+
+            <div class="form-group row">
+              <label class="col-md-4">Kota</label>
+              <div class="col-md-8">
+                <input type="text" class="form-control" formControlName="Kota" readonly>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="col-md-6">
+
+            <div class="form-group row">
+              <label class="col-md-4">KTP Number <span class="text-danger">*</span></label>
+              <div class="col-md-8">
+                <input type="text" class="form-control" formControlName="KtpNo"
+                       [ngClass]="{'is-invalid' : enjiForm.submitted && FormEmployee.controls.KtpNo.invalid}">
+                <lib-uc-show-errors [control]="FormEmployee.controls.KtpNo" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+              </div>
+            </div>
+
+            <div class="form-group row">
+              <label class="col-md-4">Gender <span class="text-danger">*</span></label>
+              <div class="col-md-8">
+                <label><input type="radio" formControlName="Gender" value="M"> Male</label>
+                <label><input type="radio" formControlName="Gender" value="F"> Female</label>
+              </div>
+            </div>
+
+            <div class="form-group row">
+              <label class="col-md-4">Address <span class="text-danger">*</span></label>
+              <div class="col-md-8">
+                <input type="text" class="form-control" formControlName="EmployeeAddress"
+                       [ngClass]="{'is-invalid' : enjiForm.submitted && FormEmployee.controls.EmployeeAddress.invalid}">
+                <lib-uc-show-errors [control]="FormEmployee.controls.EmployeeAddress" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+              </div>
+            </div>
+
+            <div class="form-group row">
+              <label class="col-md-4">Zipcode <span class="text-danger">*</span></label>
+              <div class="col-md-8">
+                <lib-uclookupgeneric [lookupInput]="lookupInput"
+                                     [parentForm]="FormEmployee"
+                                     [identifier]="'lookupZipcode'"
+                                     [enjiForm]="enjiForm"
+                                     (lookup)="GetLookupZipcodeValue($event)">
+                </lib-uclookupgeneric>
+              </div>
+            </div>
+
+            <div class="form-group row">
+              <label class="col-md-4">Kelurahan</label>
+              <div class="col-md-8">
+                <input type="text" class="form-control" formControlName="Kelurahan" readonly>
+              </div>
+            </div>
+
+            <div class="form-group row">
+              <label class="col-md-4">Contract Status <span class="text-danger">*</span></label>
+              <div class="col-md-8">
+                <select class="form-control" formControlName="ContractStatus"
+                        [ngClass]="{'is-invalid' : enjiForm.submitted && FormEmployee.controls.ContractStatus.invalid}">
+                  <option value="">-Select Status-</option>
+                  <option value="Intern">Intern</option>
+                  <option value="Tetap">Tetap</option>
+                  <option value="Kontrak">Kontrak</option>
+                </select>
+                <lib-uc-show-errors [control]="FormEmployee.controls.ContractStatus" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+              </div>
+            </div>
+
+            <!-- ✅ ALWAYS SHOWN + READONLY -->
+            <div class="form-group row">
+              <label class="col-md-4">Employee Status</label>
+              <div class="col-md-8">
+                <input type="text" class="form-control" formControlName="EmployeeStatus" readonly>
+              </div>
+            </div>
+
+            <div class="form-group row">
+              <label class="col-md-4">Assigned Status</label>
+              <div class="col-md-8">
+                <input type="text" class="form-control" formControlName="AssignedStatus" readonly>
+              </div>
+            </div>
+
+            <div class="form-group row">
+              <label class="col-md-4">Office Placement</label>
+              <div class="col-md-8">
+                <input type="text" class="form-control" formControlName="OfficeName" readonly>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+
+      <!-- FAMILY SECTION (UNCHANGED) -->
+      <lib-ucSubsection [id]="'formEmployeeId'" [title]="'Family Information'" [panel]="'FamilyInformation'"></lib-ucSubsection>
+
+      <div class="form-body p-3" id="FamilyInformation">
+
+        <div class="text-left py-3">
+          <button type="button" class="btn btn-raised btn-primary" (click)="SetFormArray()">Add Family</button>
+        </div>
+
+        <div *ngIf="GetFormFamilyList.length">
+          <table class="table table-striped">
+            <thead style="background-color: #EEF8FF;">
+              <tr>
+                <th>Family Name</th>
+                <th>Relation</th>
+                <th>Address</th>
+                <th>Phone</th>
+                <th></th>
+              </tr>
+            </thead>
+
+            <tbody formArrayName="FamilyList">
+              <tr *ngFor="let item of GetFormFamilyList.controls; let i = index" [formGroupName]="i">
+
+                <td>
+                  <input class="form-control" formControlName="FamilyName">
+                </td>
+
+                <td>
+                  <select class="form-control" formControlName="RefFamilyRelationId">
+                    <option value="1">Suami</option>
+                    <option value="2">Istri</option>
+                    <option value="3">Anak</option>
+                  </select>
+                </td>
+
+                <td>
+                  <input class="form-control" formControlName="FamilyAddress">
+                </td>
+
+                <td>
+                  <input class="form-control" formControlName="FamilyPhoneNumber">
+                </td>
+
+                <td>
+                  <a (click)="DeleteFormArray(i)">
+                    <i class="ft-trash-2"></i>
+                  </a>
+                </td>
+
+              </tr>
+            </tbody>
+
+          </table>
+        </div>
 
         <div class="form-action text-right pt-3">
           <button type="button" class="btn btn-raised btn-danger mr-1" (click)="BackToPaging()">Cancel</button>
@@ -207,7 +466,7 @@
 
       </div>
 
-
     </form>
   </div>
 </div>
+
