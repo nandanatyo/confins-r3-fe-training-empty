@@ -91,8 +91,8 @@ export class EmployeeAddComponent implements OnInit {
           this.lookupInput.nameSelect = res.Zipcode;
           this.lookupInput.idSelect = res.RefZipcodeId;
 
-          if (res.ListEmployeeFamily?.length) {
-            res.ListEmployeeFamily.forEach(fam => {
+          if (res.EmployeeFamilies?.length) {
+            res.EmployeeFamilies.forEach(fam => {
               this.SetFormArray(fam);
             });
           }
