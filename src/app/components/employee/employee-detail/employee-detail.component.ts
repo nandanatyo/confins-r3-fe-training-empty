@@ -29,7 +29,7 @@ export class EmployeeDetailComponent implements OnInit {
     EmployeeName: ['', Validators.required],
     EmployeeCode: [''],
     OfficeId: [null],
-    OfficeName: [''],
+    OfficeName: ['-'],
     KtpNo: ['', Validators.required],
     Gender: ['', Validators.required],
     IsMarried: [false],
