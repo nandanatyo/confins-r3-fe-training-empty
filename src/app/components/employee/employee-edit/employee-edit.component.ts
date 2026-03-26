@@ -196,6 +196,30 @@ export class EmployeeEditComponent implements OnInit {
       });
   }
 
+  ResignEmployee() {
+    if (!confirm("Are you sure want to resign this employee?")) return;
+
+    let reqObj: any = {
+      requestDateTime: new Date().toISOString(),
+      rowVersion: "",
+      employeeNo: this.FormEmployee.controls.EmployeeCode.value,
+    };
+
+    this.http
+      .post(
+        "http://localhost:5001/v1/Employee/DeleteAttendance",
+        reqObj,
+        AdInsConstant.SpinnerOptions,
+      )
+      .subscribe((response: any) => {
+        this.toastr.successMessage("Employee resigned successfully");
+        AdInsHelper.RedirectUrl(this.router, [
+          NavigationConstant.EMPLOYEE_PAGING,
+        ]);
+        this.BackToPaging();
+      });
+  }
+
   BackToPaging() {
     AdInsHelper.RedirectUrl(this.router, [NavigationConstant.EMPLOYEE_PAGING]);
   }

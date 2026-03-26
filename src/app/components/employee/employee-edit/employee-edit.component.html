@@ -153,6 +153,19 @@
               readonly
             />
           </div>
+
+          <!-- Resign Button Bottom Right -->
+          <div class="form-group row" *ngIf="EmployeeId > 0">
+            <div class="col-md-12 text-right">
+              <button
+                type="button"
+                class="btn btn-outline-danger"
+                (click)="ResignEmployee()"
+              >
+                Resign
+              </button>
+            </div>
+          </div>
         </div>
       </div>
 
