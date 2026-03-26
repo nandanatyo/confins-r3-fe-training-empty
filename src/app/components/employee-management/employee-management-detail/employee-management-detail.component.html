@@ -1,135 +1,242 @@
 <div class="card" style="background-color: #f8fcff;">
   <div class="card-header header-title">
-    <h1 class="card-title">{{ EmployeeId > 0 ? 'Edit Employee' : 'Add Employee' }}</h1>
+    <h1 class="card-title">{{ EmployeeCode ? 'Edit Employee' : 'Add Employee' }}</h1>
   </div>
 
   <div class="card-body py-3">
-    <form class="form form-horizontal" [formGroup]="FormEmployee" #enjiForm="ngForm" (ngSubmit)="FormEmployee.valid && AddEditEmployee()">
+    <form class="form form-horizontal"
+      [formGroup]="FormEmployee"
+      #enjiForm="ngForm"
+      (ngSubmit)="FormEmployee.valid && AddEditEmployee()">
 
-      <lib-ucSubsection [id]="'formEmployeeId'" [title]="'Employee Information'" [panel]="'EmployeeInformation'"></lib-ucSubsection>
+      <!-- ================= EMPLOYEE ================= -->
+      <lib-ucSubsection 
+        [id]="'formEmployeeId'" 
+        [title]="'Employee Information'" 
+        [panel]="'EmployeeInformation'">
+      </lib-ucSubsection>
 
       <div class="form-body p-3" id="EmployeeInformation">
 
-        <!-- Employee Name -->
-        <div class="form-group row">
-          <label class="col-md-4 adins-required-label">Employee Name</label>
-          <div class="col-md-8">
-            <input type="text" class="form-control" formControlName="EmployeeName">
+        <div class="row">
+
+          <!-- LEFT -->
+          <div class="col-md-6">
+
+            <div class="form-group row">
+              <label class="col-md-4">Employee Name</label>
+              <div class="col-md-8">
+                <input type="text" class="form-control" formControlName="EmployeeName">
+              </div>
+            </div>
+
+            <div class="form-group row">
+              <label class="col-md-4">Married</label>
+              <div class="col-md-8">
+                <input type="radio" [value]="true" formControlName="IsMarried"> Yes
+                <input type="radio" [value]="false" formControlName="IsMarried"> No
+              </div>
+            </div>
+
+            <div class="form-group row">
+              <label class="col-md-4">Join Date</label>
+              <div class="col-md-8">
+                <input type="date" class="form-control" formControlName="JoinDate">
+              </div>
+            </div>
+
+            <div class="form-group row">
+              <label class="col-md-4">Phone</label>
+              <div class="col-md-8">
+                <input type="text" class="form-control" formControlName="PhoneNumber">
+              </div>
+            </div>
+
+            <div class="form-group row">
+              <label class="col-md-4">Kecamatan</label>
+              <div class="col-md-8">
+                <input type="text" class="form-control" formControlName="Kecamatan" readonly>
+              </div>
+            </div>
+
+            <div class="form-group row">
+              <label class="col-md-4">Kota</label>
+              <div class="col-md-8">
+                <input type="text" class="form-control" formControlName="Kota" readonly>
+              </div>
+            </div>
+
           </div>
+
+          <!-- RIGHT -->
+          <div class="col-md-6">
+
+            <div class="form-group row">
+              <label class="col-md-4">KTP Number</label>
+              <div class="col-md-8">
+                <input type="text" class="form-control" formControlName="KtpNo">
+              </div>
+            </div>
+
+            <div class="form-group row">
+              <label class="col-md-4">Gender</label>
+              <div class="col-md-8">
+                <input type="radio" value="M" formControlName="Gender"> Male
+                <input type="radio" value="F" formControlName="Gender"> Female
+              </div>
+            </div>
+
+            <div class="form-group row">
+              <label class="col-md-4">Address</label>
+              <div class="col-md-8">
+                <textarea class="form-control" formControlName="EmployeeAddress"></textarea>
+              </div>
+            </div>
+
+            <div class="form-group row">
+              <label class="col-md-4">Zipcode</label>
+              <div class="col-md-8">
+                <lib-uclookupgeneric 
+                  [lookupInput]="lookupZipcode" 
+                  [parentForm]="FormEmployee"
+                  [identifier]="'lookupZipcode'"
+                  [enjiForm]="enjiForm"
+                  (lookup)="GetLookupZipcodeValue($event)">
+                </lib-uclookupgeneric>
+              </div>
+            </div>
+
+            <div class="form-group row">
+              <label class="col-md-4">Kelurahan</label>
+              <div class="col-md-8">
+                <input type="text" class="form-control" formControlName="Kelurahan" readonly>
+              </div>
+            </div>
+
+            <div class="form-group row">
+              <label class="col-md-4">Contract</label>
+              <div class="col-md-8">
+                <select class="form-control" formControlName="ContractStatus">
+                  <option value="Intern">Intern</option>
+                  <option value="Kontrak">Kontrak</option>
+                  <option value="Tetap">Tetap</option>
+                </select>
+              </div>
+            </div>
+
+            <ng-container *ngIf="EmployeeCode">
+
+              <div class="form-group row">
+                <label class="col-md-4">Employee Status</label>
+                <div class="col-md-8">
+                  <input type="text" class="form-control" formControlName="EmployeeStatus" readonly>
+                </div>
+              </div>
+
+              <div class="form-group row">
+                <label class="col-md-4">Assigned Status</label>
+                <div class="col-md-8">
+                  <input type="text" class="form-control" formControlName="AssignedStatus" readonly>
+                </div>
+              </div>
+
+              <div class="form-group row">
+                <label class="col-md-4">Office Placement</label>
+                <div class="col-md-8">
+                  <input type="text" class="form-control" formControlName="OfficeName" readonly>
+                </div>
+              </div>
+
+            </ng-container>
+
+            <div class="form-group row" *ngIf="EmployeeCode">
+              <label class="col-md-4"></label>
+              <div class="col-md-8">
+                <button type="button"
+                  class="btn btn-outline-danger btn-sm px-4"
+                  (click)="ResignEmployee()">
+                  Resign
+                </button>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ================= FAMILY ================= -->
+      <div class="mt-4"></div> <!-- 🔥 penting buat spacing -->
+
+      <lib-ucSubsection 
+        [id]="'formFamilyId'" 
+        [title]="'Family Information'" 
+        [panel]="'FamilyInformation'">
+      </lib-ucSubsection>
+
+      <div class="form-body p-3" id="FamilyInformation">
+
+        <!-- ADD -->
+        <div class="mb-2">
+          <button type="button" class="btn btn-dark btn-sm" (click)="addFamily()">
+            + Add Family
+          </button>
         </div>
 
-        <!-- KTP -->
-        <div class="form-group row">
-          <label class="col-md-4 adins-required-label">KTP Number</label>
-          <div class="col-md-8">
-            <input type="text" class="form-control" formControlName="KtpNo">
-          </div>
+        <!-- HEADER -->
+        <div class="row font-weight-bold mb-2">
+          <div class="col-md-3">Family Name</div>
+          <div class="col-md-2">Relation</div>
+          <div class="col-md-3">Address</div>
+          <div class="col-md-3">Phone</div>
+          <div class="col-md-1"></div>
         </div>
 
-        <!-- Married -->
-        <div class="form-group row">
-          <label class="col-md-4">Married</label>
-          <div class="col-md-8">
-            <label class="mr-2">
-              <input type="radio" value="true" formControlName="IsMarried"> Yes
-            </label>
-            <label>
-              <input type="radio" value="false" formControlName="IsMarried"> No
-            </label>
-          </div>
-        </div>
+        <!-- FORM ARRAY -->
+        <div formArrayName="FamilyList">
+          <div class="row mb-2"
+              *ngFor="let fam of FamilyList.controls; let i = index"
+              [formGroupName]="i">
 
-        <!-- Gender -->
-        <div class="form-group row">
-          <label class="col-md-4">Gender</label>
-          <div class="col-md-8">
-            <label class="mr-2">
-              <input type="radio" value="M" formControlName="Gender"> Male
-            </label>
-            <label>
-              <input type="radio" value="F" formControlName="Gender"> Female
-            </label>
-          </div>
-        </div>
+            <div class="col-md-3">
+              <input type="text" class="form-control" formControlName="FamilyName">
+            </div>
 
-        <!-- Join Date -->
-        <div class="form-group row">
-          <label class="col-md-4">Join Date</label>
-          <div class="col-md-8">
-            <input type="date" class="form-control" formControlName="JoinDate">
-          </div>
-        </div>
+            <div class="col-md-2">
+              <select class="form-control" formControlName="FamilyRelation">
+                <option *ngFor="let rel of listFamilyRelation" [value]="rel.RefFamilyRelationId">
+                  {{ rel.FamilyRelationName }}
+                </option>
+              </select>
+            </div>
 
-        <!-- Address -->
-        <div class="form-group row">
-          <label class="col-md-4">Employee Address</label>
-          <div class="col-md-8">
-            <textarea class="form-control" formControlName="EmployeeAddress"></textarea>
-          </div>
-        </div>
+            <div class="col-md-3">
+              <input type="text" class="form-control" formControlName="Address">
+            </div>
 
-        <!-- Phone -->
-        <div class="form-group row">
-          <label class="col-md-4">Phone Number</label>
-          <div class="col-md-8">
-            <input type="text" class="form-control" formControlName="PhoneNumber">
-          </div>
-        </div>
+            <div class="col-md-3">
+              <input type="text" class="form-control" formControlName="PhoneNumber">
+            </div>
 
-        <!-- ZIPCODE LOOKUP -->
-        <div class="form-group row">
-          <label class="col-md-4 adins-required-label">Zipcode</label>
-          <div class="col-md-8">
-            <lib-uclookupgeneric 
-              [lookupInput]="lookupZipcode" 
-              [parentForm]="FormEmployee"
-              [identifier]="'lookupZipcode'"
-              (lookup)="GetLookupZipcodeValue($event)">
-            </lib-uclookupgeneric>
-          </div>
-        </div>
+            <div class="col-md-1 text-center">
+              <button type="button"
+                class="btn btn-outline-danger btn-sm"
+                (click)="removeFamily(i)">
+                Cancel
+              </button>
+            </div>
 
-        <!-- AUTO FILL -->
-        <div class="form-group row">
-          <label class="col-md-4">Kelurahan</label>
-          <div class="col-md-8">
-            <input type="text" class="form-control" formControlName="Kelurahan" readonly>
           </div>
-        </div>
-
-        <div class="form-group row">
-          <label class="col-md-4">Kecamatan</label>
-          <div class="col-md-8">
-            <input type="text" class="form-control" formControlName="Kecamatan" readonly>
-          </div>
-        </div>
-
-        <div class="form-group row">
-          <label class="col-md-4">Kota</label>
-          <div class="col-md-8">
-            <input type="text" class="form-control" formControlName="Kota" readonly>
-          </div>
-        </div>
-
-        <!-- CONTRACT -->
-        <div class="form-group row">
-          <label class="col-md-4">Contract Status</label>
-          <div class="col-md-8">
-            <select class="form-control" formControlName="ContractStatus">
-              <option value="Intern">Intern</option>
-              <option value="Kontrak">Kontrak</option>
-              <option value="Tetap">Tetap</option>
-            </select>
-          </div>
-        </div>
-
-        <!-- BUTTON -->
-        <div class="form-action text-right pt-3">
-          <button type="button" class="btn btn-danger" (click)="BackToPaging()">Cancel</button>
-          <button type="submit" class="btn btn-primary">Save</button>
         </div>
 
       </div>
+
+      <!-- BUTTON -->
+      <div class="form-action text-right pt-3">
+        <button type="button" class="btn btn-raised btn-warning mr-1" (click)="BackToPaging()">Cancel</button>
+        <button type="submit" class="btn btn-raised btn-primary">Save</button>
+      </div>
+
     </form>
   </div>
 </div>

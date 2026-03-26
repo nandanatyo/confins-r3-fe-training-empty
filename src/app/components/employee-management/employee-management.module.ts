@@ -29,7 +29,7 @@ import { UcTemplateModule } from '@adins/uctemplate';
     UcSubsectionModule,
     UcShowErrorsModule,
     UclookupgenericModule,
-    UcTemplateModule
+    UcTemplateModule,
   ]
 })
 export class EmployeeManagementModule { }

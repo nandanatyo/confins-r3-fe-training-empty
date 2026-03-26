@@ -45,7 +45,8 @@
       "id": "Gender",
       "value": "All",
       "isSelectOne": "false",
-      "items": [    
+      "items": [
+        {"key": "", "value": "All" },
         { "key": "M", "value": "Male" },
         { "key": "F", "value": "Female" }
       ]

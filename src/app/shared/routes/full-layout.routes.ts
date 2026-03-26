@@ -16,6 +16,10 @@ export const Full_ROUTES: Routes = [
     path: PathConstant.EMPLOYEE,
     loadChildren: () => import('app/components/employee-management/employee-management.module').then(m => m.EmployeeManagementModule)
   },
+  {
+    path: PathConstant.OFFICE,
+    loadChildren: () => import('app/components/office-management/office-management.module').then(m => m.OfficeManagementModule)
+  },
   // {
   //   path: PathConstant.LR_FORMS,
   //   loadChildren: () => import('app/forms/forms.module').then(m => m.FormModule)
