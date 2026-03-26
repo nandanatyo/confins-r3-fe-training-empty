@@ -109,16 +109,7 @@ export class EmployeeEditComponent implements OnInit {
 
   EditEmployee() {
     if (this.FormEmployee.invalid) {
-      // --- MAGIC DEBUG CODE START ---
-      console.log("--- FORM IS INVALID. FINDING CULPRITS: ---");
-      const controls = this.FormEmployee.controls;
-      for (const name in controls) {
-        if (controls[name].invalid) {
-          console.error(`Invalid Field: ${name}`, controls[name].errors);
-        }
-      }
-
-      this.toastr.warningMessage("Check the console to see which field is invalid!");
+      this.FormEmployee.markAllAsTouched();
       return;
     }
 
