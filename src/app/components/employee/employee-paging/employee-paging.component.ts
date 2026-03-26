@@ -17,6 +17,7 @@ export class EmployeePagingComponent implements OnInit {
   ngOnInit(): void {
     this.inputPagingObj._url = "./assets/ucpaging/employee/searchEmployee.json";
     this.inputPagingObj.pagingJson = "./assets/ucpaging/employee/searchEmployee.json";
+
   }
   Add() {
     AdInsHelper.RedirectUrl(this.router, [NavigationConstant.EMPLOYEE_ADD])

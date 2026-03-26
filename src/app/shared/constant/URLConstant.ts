@@ -1352,4 +1352,5 @@ export class URLConstant {
 
   public static AddEditEmployee = this.env.LocalHostBE + urlConstant.AddEditEmployee;
   public static GetEmployeeData = this.env.LocalHostBE + urlConstant.GetEmployeeData;
+  public static ResignEmployee = this.env.LocalHostBE + urlConstant.ResignEmployee;
 }

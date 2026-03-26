@@ -188,6 +188,19 @@
             </div>
           </div>
 
+          <!-- Resign Button (edit mode only) -->
+          <div class="form-group row" *ngIf="EmployeeId > 0">
+            <div class="col-md-4"></div>
+
+            <div class="col-md-8">
+              <button type="button"
+                      class="btn btn-raised btn-warning"
+                      (click)="ResignEmployee()">
+                Resign Employee
+              </button>
+            </div>
+          </div>
+
         </div>
 
         <!-- family -->
