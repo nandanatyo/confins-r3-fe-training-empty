@@ -173,18 +173,30 @@ export class EmployeeEditComponent implements OnInit {
   }
 
   Resign() {
+    if (this.FormEmployee.controls.EmployeeStatus.value === "Inactive") {
+      this.toastr.errorMessage(
+        "Employee has already been resigned and cannot be resigned again.",
+      );
+      return;
+    }
+
     let reqObj = {
-      EmployeeNo: this.FormEmployee.controls.EmployeeCode.value
+      EmployeeNo: this.FormEmployee.controls.EmployeeCode.value,
     };
 
-    this.http
-      .post(URLConstant.DeleteAttendance, reqObj)
-      .subscribe((res: any) => {
-        this.toastr.successMessage(res.Message);
+    this.http.post(URLConstant.DeleteAttendance, reqObj).subscribe({
+      next: (res: any) => {
+        this.toastr.successMessage("Employee resigned successfully.");
 
         AdInsHelper.RedirectUrl(this.router, [
           NavigationConstant.EMPLOYEE_PAGING,
         ]);
-      });
+      },
+      error: (err) => {
+        this.toastr.errorMessage(
+          "Failed to resign employee. Please try again.",
+        );
+      },
+    });
   }
 }
