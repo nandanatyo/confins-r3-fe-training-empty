@@ -1,0 +1,106 @@
+{
+  "title": "Lookup - Zipcode - Exam",
+  "sectionTitle": "Search",
+  "component": [
+    {
+      "type": "textbox",
+      "name": "zipcode",
+      "id": "Zipcode",
+      "value": "",
+      "label": "Zipcode",
+      "placeholder": "Placeholder"
+    },
+    {
+      "type": "textbox",
+      "name": "Kecamatan",
+      "id": "Kecamatan",
+      "value": "",
+      "label": "Kecamatan",
+      "placeholder": "Placeholder"
+    },
+    {
+      "type": "textbox",
+      "name": "Kelurahan",
+      "id": "Kelurahan",
+      "value": "",
+      "label": "Kelurahan",
+      "placeholder": "Placeholder"
+    },
+    {
+      "type": "textbox",
+      "name": "Kota",
+      "id": "Kota",
+      "value": "",
+      "label": "Kota",
+      "placeholder": "Placeholder"
+    }
+  ],
+  "querystring": {
+    "name": "searchZipcode"
+  },
+  "headerList": [
+    {
+      "type": "sort",
+      "position": "left",
+      "label": "Zipcode",
+      "name": "ZIPCODE"
+    },
+    {
+      "type": "sort",
+      "position": "left",
+      "label": "Kecamatan",
+      "name": "KECAMATAN"
+    },
+    {
+      "type": "sort",
+      "position": "left",
+      "label": "Kelurahan",
+      "name": "KELURAHAN"
+    },
+    {
+      "type": "sort",
+      "position": "left",
+      "label": "Kota",
+      "name": "KOTA"
+    },
+    {
+      "type": "label",
+      "position": "center",
+      "label": "Select"
+    }
+  ],
+  "bodyList": [
+    {
+      "type": "text",
+      "position": "left",
+      "property": "Zipcode"
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "Kecamatan"
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "Kelurahan"
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "Kota"
+    },
+    {
+      "type": "action",
+      "position": "center",
+      "action": [
+        {
+          "type": "select",
+          "property": "RefZipcodeId"
+        }
+      ]
+    }
+  ],
+  "propertyId": "RefZipcodeId",
+  "propertyName": "Zipcode"
+}
