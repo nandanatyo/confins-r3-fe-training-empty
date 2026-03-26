@@ -994,6 +994,7 @@
   "GetTaxScheme": "/v1/TaxCalculation/GetTaxSchemeHByTaxKindAndNationality",
   "GetMultiLangDictionary": "/v1/MultiLang/",
   "AddEditEmployee": "x1/Employee/AddEditEmployee",
-  "GetListFamilyRelation": "v1/RefIdentityType/GetAllRefIdentityType",
-  "GetEmployeeById": "x1/Employee/GetEmployeeById"
+  "GetListFamilyRelation": "x1/Family/GetListFamilyRelations",
+  "GetEmployeeById": "x1/Employee/GetEmployeeById",
+  "ResignEmployee": "x1/Employee/DeleteAttendance"
 }

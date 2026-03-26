@@ -325,7 +325,6 @@ export class NavigationConstant {
 
     //#region Office
     public static OFFICE = "/" + PathConstant.LR_OFFICE; //'/Office'
-    public static OFFICE_PAGING = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.PAGING; //'/Office/Paging'
     public static OFFICE_ADD = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.ADD; //'/Office/Add'
     public static OFFICE_AREA = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.OFFICE_AREA; //'/Office/OfficeArea'
     public static OFFICE_AREA_DETAIL = "/" + PathConstant.LR_OFFICE + "/" + PathConstant.OFFICE_AREA_DETAIL; //'/Office/OfficeArea/Detail'
@@ -491,6 +490,9 @@ export class NavigationConstant {
     public static EMPLOYEE_PAGING = '/' + PathConstant.EMPLOYEE + "/" + PathConstant.EMPLOYEE_PAGING
     public static EMPLOYEE_VIEW = '/' + PathConstant.EMPLOYEE + "/" + PathConstant.EMPLOYEE_VIEW
     public static EMPLOYEE_ADD = '/' + PathConstant.EMPLOYEE + "/" + PathConstant.EMPLOYEE_ADD
+
+    public static OFFICE_MANAGEMENT = '/' + PathConstant.OFFICE + "/" + PathConstant.OFFICE_PAGING
+    public static OFFICE_PAGING = '/' + PathConstant.OFFICE + "/" + PathConstant.OFFICE_PAGING
     
     //#endregiom
 
