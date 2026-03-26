@@ -128,6 +128,8 @@
               </div>
             </div>
 
+
+
             <ng-container *ngIf="mode === 'edit'">
               <div class="form-group row">
                 <label class="col-md-4 adins-required-label">Employee Status</label>
@@ -135,19 +137,21 @@
                   <input type="text" class="form-control" formControlName="EmployeeStatus" readonly>
                 </div>
               </div>
-              <div class="form-group row">
-                <label class="col-md-4 adins-required-label">Contract Status</label>
-                <div class="col-md-8">
-                  <select class="form-control" formControlName="ContractStatus"
-                          [ngClass]="{'is-invalid' : enjiForm.submitted && FormEmployee.controls.ContractStatus.invalid}">
-                    <option value="">Select One</option>
-                    <option value="Intern">Intern</option>
-                    <option value="Kontrak">Kontrak</option>
-                    <option value="Tetap">Tetap</option>
-                  </select>
-                  <lib-uc-show-errors [control]="FormEmployee.controls.ContractStatus" [submit]="enjiForm.submitted"></lib-uc-show-errors>
-                </div>
+            </ng-container>
+            <div class="form-group row">
+              <label class="col-md-4 adins-required-label">Contract Status</label>
+              <div class="col-md-8">
+                <select class="form-control" formControlName="ContractStatus"
+                        [ngClass]="{'is-invalid' : enjiForm.submitted && FormEmployee.controls.ContractStatus.invalid}">
+                  <option value="">Select One</option>
+                  <option value="Intern">Intern</option>
+                  <option value="Kontrak">Kontrak</option>
+                  <option value="Tetap">Tetap</option>
+                </select>
+                <lib-uc-show-errors [control]="FormEmployee.controls.ContractStatus" [submit]="enjiForm.submitted"></lib-uc-show-errors>
               </div>
+            </div>
+            <ng-container *ngIf="mode === 'edit'">
               <div class="form-group row">
                 <label class="col-md-4 adins-required-label">Assigned Status</label>
                 <div class="col-md-8">

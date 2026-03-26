@@ -38,9 +38,9 @@ export class EmployeeAddEditComponent implements OnInit {
     Kecamatan: [''], // Auto bind
     Kota: [''], // Auto bind
     ContractStatus: ['', Validators.required],
-    EmployeeStatus: ['', Validators.required], // Readonly di Edit
-    AssignedStatus: ['', Validators.required], // Readonly di Edit
-    OfficeName: ['', Validators.required], // Readonly di Edit
+    EmployeeStatus: [''], // Readonly di Edit
+    AssignedStatus: [''], // Readonly di Edit
+    OfficeName: [''], // Readonly di Edit
     FamilyList: this.fb.array([]) // FormArray buat Family
   });
 
