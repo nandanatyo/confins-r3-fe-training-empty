@@ -5,43 +5,47 @@
   "component": [
     {
       "type": "textbox",
-      "label": "Employee Code",
+      "label": "Search Employee Code",
       "name": "e.EMPLOYEE_CODE",
       "id": "EmployeeCode",
       "value": "",
-      "placeholder": "Input Employee Code"
+      "placeholder": "Input employee code"
     },
     {
       "type": "textbox",
-      "label": "Employee Name",
+      "label": "Search Employee Name",
       "name": "e.EMPLOYEE_NAME",
       "id": "EmployeeName",
       "value": "",
-      "placeholder": "Input Employee Name"
+      "placeholder": "Input employee name"
     },
     {
       "type": "textbox",
-      "label": "KTP No",
+      "label": "Search KTP No.",
       "name": "e.KTP_NO",
       "id": "KtpNo",
       "value": "",
-      "placeholder": "Input KTP No"
+      "placeholder": "Input Identity Number"
     },
     {
       "type": "textbox",
-      "label": "Address",
+      "label": "Search Address",
       "name": "e.EMPLOYEE_ADDRESS",
       "id": "Address",
       "value": "",
-      "placeholder": "Input Address"
+      "placeholder": "Input employee address"
     },
     {
-      "type": "textbox",
+      "type": "dropdown",
       "label": "Gender",
-      "name": "e.GENDER",
+      "name": "GENDER",
       "id": "Gender",
-      "value": "",
-      "placeholder": "Input Gender"
+      "value": "All",
+      "isSelectOne": "false",
+      "items": [
+        { "key": "M", "value": "Male" },
+        { "key": "F", "value": "Female" }
+      ]
     }
   ],
 

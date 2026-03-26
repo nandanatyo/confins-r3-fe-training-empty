@@ -8,7 +8,7 @@
 
       "mainInfo": [
         {
-          "label": "Employee No",
+          "label": "Employee No.",
           "type": "text",
           "position": "left",
           "property": "EmployeeCode"

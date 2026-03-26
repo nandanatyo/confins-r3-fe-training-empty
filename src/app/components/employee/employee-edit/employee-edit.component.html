@@ -28,7 +28,7 @@
             />
           </div>
         </div>
-        
+
         <!-- Employee Name -->
         <div class="form-group row">
           <label class="col-md-3">Employee Name*</label>
@@ -114,15 +114,25 @@
           </div>
         </div>
 
-        <!-- City & Office -->
+        <!-- City & Employee Status -->
         <div class="form-group row">
           <label class="col-md-3">City</label>
           <div class="col-md-3">
             <input class="form-control" formControlName="Kota" readonly />
           </div>
+
+          <label class="col-md-3">Employee Status</label>
+          <div class="col-md-3">
+            <input
+              type="text"
+              class="form-control"
+              formControlName="EmployeeStatus"
+              readonly
+            />
+          </div>
         </div>
 
-        <!-- Contract Status -->
+        <!-- Contract Status & Assigned Status -->
         <div class="form-group row">
           <label class="col-md-3">Contract Status*</label>
           <div class="col-md-3">
@@ -132,6 +142,16 @@
               <option value="Kontrak">Kontrak</option>
               <option value="Intern">Intern</option>
             </select>
+          </div>
+
+          <label class="col-md-3">Assigned Status</label>
+          <div class="col-md-3">
+            <input
+              type="text"
+              class="form-control"
+              formControlName="AssignedStatus"
+              readonly
+            />
           </div>
         </div>
       </div>
