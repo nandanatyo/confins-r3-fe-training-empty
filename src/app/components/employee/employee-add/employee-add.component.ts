@@ -277,9 +277,8 @@ export class EmployeeAddComponent implements OnInit {
     }
   }
 
-  // =========================
-  // SUBMIT
-  // =========================
+
+
   AddEditEmployee() {
 
     let reqObj = new ReqAddEditEmployeeObj();
@@ -322,16 +321,12 @@ export class EmployeeAddComponent implements OnInit {
       });
   }
 
-  // =========================
-  // NAVIGATION
-  // =========================
+
   BackToPaging() {
     AdInsHelper.RedirectUrl(this.router, [NavigationConstant.EMPLOYEE_PAGING]);
   }
 
-  // =========================
-  // LOOKUP
-  // =========================
+
   GetLookupZipcodeValue(ev) {
     this.FormEmployee.patchValue({
       RefZipcodeId: ev.RefZipcodeId,
@@ -341,9 +336,7 @@ export class EmployeeAddComponent implements OnInit {
     });
   }
 
-  // =========================
-  // FORM ARRAY
-  // =========================
+
   get GetFormFamilyList(): FormArray {
     return this.FormEmployee.get('FamilyList') as FormArray;
   }
