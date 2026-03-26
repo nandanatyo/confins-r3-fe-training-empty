@@ -6,10 +6,21 @@ import { Component, OnInit } from '@angular/core';
   styleUrls: ['./office-detail.component.css']
 })
 export class OfficeDetailComponent implements OnInit {
+  pageName: string;
 
-  constructor() { }
+  constructor() {
+    this.pageName = "Exam_marcelloalvinskie_officedetail";
+  }
 
   ngOnInit(): void {
+  }
+
+  handler = {
+    callback: ($event) => this.callback($event)
+  };
+
+  callback(ev) {
+    console.log(ev)
   }
 
 }

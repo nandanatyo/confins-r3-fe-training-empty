@@ -35,7 +35,6 @@ export class EmployeeAddComponent implements OnInit {
     RefZipcodeId: ['', Validators.required],
     ContractStatus: ['', Validators.required],
 
-    // ✅ make these readonly like your friend's version
     Zipcode: [{ value: '', disabled: true }],
     Kecamatan: [{ value: '', disabled: true }],
     Kelurahan: [{ value: '', disabled: true }],
@@ -97,9 +96,12 @@ export class EmployeeAddComponent implements OnInit {
           this.lookupInput.nameSelect = res.Zipcode;
           this.lookupInput.idSelect = res.RefZipcodeId;
 
+          this.GetFormFamilyList.clear();
+
+
           // patch family list
-          if (res.ListEmployeeFamily?.length) {
-            res.ListEmployeeFamily.forEach(fam => {
+          if (res.EmployeeFamilies?.length) {
+            res.EmployeeFamilies.forEach(fam => {
               this.SetFormArray(fam);
             });
           }
@@ -118,6 +120,7 @@ export class EmployeeAddComponent implements OnInit {
 
     const req = new ReqAddEditEmployeeObj();
     req.ListEmployeeFamilies = new ReqListEmployeeFamilyObj();
+    
 
     req.EmployeeId = this.EmployeeId;
     req.EmployeeName = this.FormEmployee.controls.EmployeeName.value;
