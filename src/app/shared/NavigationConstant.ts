@@ -11,6 +11,7 @@ export class NavigationConstant {
 
     // Office
     public static OFFICE_PAGING_TE = "/" + PathConstant.OFFICE_TE + "/" + PathConstant.OFFICE_PAGING_TE
+    public static OFFICE_DETAIL_TE = "/" + PathConstant.OFFICE_TE + "/" + PathConstant.OFFICE_DETAIL_TE;
     public static OFFICE_VIEW_TE = "/" + PathConstant.OFFICE_TE + "/" + PathConstant.OFFICE_VIEW_TE
     public static OFFICE_ADD_TE = "/" + PathConstant.OFFICE_TE + "/" + PathConstant.OFFICE_ADD_TE
 

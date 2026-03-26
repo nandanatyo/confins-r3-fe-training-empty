@@ -40,13 +40,13 @@
           "label": "Join Date",
           "type": "date",
           "position": "left",
-          "property": "JoinDate"
+          "property": "JoinDt"
         },
         {
           "label": "Address",
           "type": "text",
           "position": "left",
-          "property": "Address"
+          "property": "EmployeeAddress"
         },
         {
           "label": "Zipcode",

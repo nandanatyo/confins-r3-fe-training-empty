@@ -6,5 +6,5 @@ import { NavigationConstant } from '../NavigationConstant';
 export const ROUTES: RouteInfo[] = [
 
   { Path: NavigationConstant.EMPLOYEE_PAGING, Title: 'Employee Paging', Icon: 'ft-user', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] },
-  { Path: NavigationConstant.OFFICE_PAGING, Title: 'Office Paging', Icon: 'ft-user', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] }
+  { Path: NavigationConstant.OFFICE_PAGING_TE, Title: 'Office Paging', Icon: 'ft-user', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] }
 ];

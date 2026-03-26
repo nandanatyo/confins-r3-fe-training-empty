@@ -7,10 +7,11 @@ export class PathConstant {
     public static EMPLOYEE_PAGING = "employee-paging";
     public static EMPLOYEE_VIEW = "employee-view";
     public static EMPLOYEE_ADD = "employee-add";
-     public static EMPLOYEE = "employee";
+    public static EMPLOYEE = "employee";
 
     // Office
     public static OFFICE_PAGING_TE = "office-paging-te";
+    public static OFFICE_DETAIL_TE = "office-detail-te";
     public static OFFICE_VIEW_TE = "office-view-te";
     public static OFFICE_ADD_TE = "office-add-te";
     public static OFFICE_TE = "office-te";
