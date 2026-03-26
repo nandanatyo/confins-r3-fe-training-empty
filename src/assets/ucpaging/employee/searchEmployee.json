@@ -110,8 +110,8 @@
             "path": "/employee/employee-view",
             "param": [
                 {
-                    "type": "EmployeeId",
-                    "property": "EmployeeId"
+                    "type": "EmployeeCode",
+                    "property": "EmployeeCode"
                 }
             ]
         },
@@ -149,8 +149,8 @@
                     "path": "/employee/employee-detail",
                     "param":[
                         {
-                            "type": "EmployeeId",
-                            "property" : "EmployeeId"
+                            "type": "EmployeeCode",
+                            "property" : "EmployeeCode"
                         },
                         {
                             "type":"mode",

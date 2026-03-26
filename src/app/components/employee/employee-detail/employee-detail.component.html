@@ -1,6 +1,7 @@
 <div class="card" style="background-color: #f8fcff">
   <div class="card-header header-title">
-    <h1 class="card-title">Add Customer</h1>
+    <h1 class="card-title" *ngIf="EmployeeCode == ''">Add Employee</h1>
+    <h1 class="card-title" *ngIf="EmployeeCode != ''">Edit Employee</h1>
   </div>
 
   <div class="card-body py-3">
@@ -17,7 +18,7 @@
       ></lib-ucSubsection>
 
       <div class="form-body p-3" id="EmployeeInformation">
-        <div class="form-group row" *ngIf="EmployeeId > 0">
+        <div class="form-group row" *ngIf="EmployeeCode != ''">
             <label class="col-md-4 adins-required-label">Employee Code</label>
             <div class="col-md-8">
                 <input type="text" class="form-control" formControlName="EmployeeCode" readonly>
@@ -313,23 +314,28 @@
           </div>
         </div>
 
-        <div class="form-group row" *ngIf="EmployeeId > 0">
+        <div class="form-group row" *ngIf="EmployeeCode != ''">
             <label class="col-md-4 adins-required-label">Employee Status</label>
             <div class="col-md-8">
                 <input type="text" class="form-control" formControlName="EmployeeStatus" readonly>
             </div>
         </div>
-        <div class="form-group row" *ngIf="EmployeeId > 0">
+        <div class="form-group row" *ngIf="EmployeeCode != ''">
             <label class="col-md-4 adins-required-label">Assigned Status</label>
             <div class="col-md-8">
                 <input type="text" class="form-control" formControlName="AssignedStatus" readonly>
             </div>
         </div>
-        <div class="form-group row" *ngIf="EmployeeId > 0">
+        <div class="form-group row" *ngIf="EmployeeCode != ''">
             <label class="col-md-4 adins-required-label">Office Placement</label>
             <div class="col-md-8">
                 <input type="text" class="form-control" formControlName="OfficeName" readonly>
             </div>
+        </div>
+        
+
+        <div class="text-right" *ngIf="EmployeeCode != ''">
+          <button type="button" (click)="Resign()" class="btn btn-raised btn-danger mr-1">Resign</button>
         </div>
 
         <!--button show arrray-->

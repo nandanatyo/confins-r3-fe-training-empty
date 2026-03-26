@@ -1003,6 +1003,8 @@
     
     "GetAllRefFamilyRelation":"/x1/RefFamilyRelation/GetAllRefFamilyRelation",
 
-    "GetAllRefTaxScheme":"/x1/RefTaxScheme/GetAllRefTaxScheme"
+    "GetAllRefTaxScheme":"/x1/RefTaxScheme/GetAllRefTaxScheme",
+
+    "DeleteAttendanceAndResign":"/x1/Employee/DeleteAttendanceAndResign"
 
 }

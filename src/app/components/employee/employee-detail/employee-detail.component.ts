@@ -19,7 +19,7 @@ import { ReqEmployeeFamilyObj } from 'app/shared/model/employee/req-employee-fam
   styleUrls: ['./employee-detail.component.css']
 })
 export class EmployeeDetailComponent implements OnInit {
-  EmployeeId: number = 0;
+  EmployeeCode: string = '';
   ListRefTaxSchemes: any[];
   lookupInput: InputLookupObj = new InputLookupObj();
   ListEmployeeFamily: any[] = [];
@@ -36,9 +36,9 @@ export class EmployeeDetailComponent implements OnInit {
     JoinDt: ['', Validators.required],
     EmployeeAddress: ['', Validators.required],
     EmployeePhoneNumber: ['', Validators.required],
-    EmployeeStatus: ['Active', Validators.required],
+    EmployeeStatus: [''],
     ContractStatus: ['', Validators.required],
-    AssignedStatus: ['Unassigned', Validators.required],
+    AssignedStatus: [''],
     RefZipcodeId: [0, Validators.required],
     Zipcode: ['', Validators.required],
     Kecamatan: ['', Validators.required],
@@ -50,8 +50,8 @@ export class EmployeeDetailComponent implements OnInit {
  
   constructor(private fb: FormBuilder, private route: ActivatedRoute, private router: Router, private http: HttpClient, private toastr: NGXToastrService) {
     this.route.queryParams.subscribe(params => {
-      if (params["EmployeeId"] != null) {
-        this.EmployeeId = params["EmployeeId"]
+      if (params["EmployeeCode"] != null) {
+        this.EmployeeCode = params["EmployeeCode"]
       }
     })
  
@@ -74,8 +74,8 @@ export class EmployeeDetailComponent implements OnInit {
     this.lookupInput.genericJson = "./assets/lookup/zipcode/lookupZipcode.json";
     this.lookupInput.pagingJson = "./assets/lookup/zipcode/lookupZipcode.json";
      
-    if (this.EmployeeId > 0) {
-      this.http.post(URLConstant.GetEmployeeByEmployeeId, { Id: this.EmployeeId }).subscribe(
+    if (this.EmployeeCode != '') {
+      this.http.post(URLConstant.GetEmployeeByEmployeeCode, { code: this.EmployeeCode }).subscribe(
         (response: any) => {
           this.FormEmployee.patchValue({
             EmployeeName: response.EmployeeName,
@@ -121,7 +121,6 @@ export class EmployeeDetailComponent implements OnInit {
  
   AddEditEmployee() {
     let reqObj = new ReqAddEditEmployeeObj();
-    reqObj.EmployeeId = this.EmployeeId;
     reqObj.EmployeeName = this.FormEmployee.controls.EmployeeName.value;
     reqObj.EmployeeCode= this.FormEmployee.controls.EmployeeCode.value;
     reqObj.OfficeId= this.FormEmployee.controls.OfficeId.value;
@@ -137,7 +136,6 @@ export class EmployeeDetailComponent implements OnInit {
     reqObj.RefZipcodeId = this.FormEmployee.controls.RefZipcodeId.value;
     this.FormEmployee.controls.EmployeeFamily.value.forEach(e => {
       var fam = new ReqEmployeeFamilyObj();
-      fam.EmployeeId= this.EmployeeId;
       fam.FamilyName= e.FamilyName;
       fam.RefFamilyRelationId = e.RefFamilyRelationId;
       fam.FamilyAddress = e.FamilyAddress;
@@ -206,5 +204,18 @@ export class EmployeeDetailComponent implements OnInit {
     this.GetFormFamilyList.removeAt(index);
   }
   
+
+  Resign() {
+    if (confirm("Resign this Employee?")) {
+    this.http.post(URLConstant.DeleteAttendanceAndResign, { EmployeeCode: this.EmployeeCode }).subscribe(
+      (response: any) => {
+        this.toastr.successMessage(response.Message);
+        this.BackToPaging();
+      },
+      (error) => {
+        this.toastr.errorMessage("An error has occurred");
+      }
+    );
+  }
+  }
 }
- 

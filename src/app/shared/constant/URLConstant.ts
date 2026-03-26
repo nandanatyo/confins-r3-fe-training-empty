@@ -1353,6 +1353,8 @@ export class URLConstant {
     public static GetAllRefZipcode = this.env.LocalHostBE + urlConstant.GetAllRefZipcode;
     public static GetAllRefFamilyRelation = this.env.LocalHostBE + urlConstant.GetAllRefFamilyRelation;
     public static GetEmployeeByEmployeeId = this.env.LocalHostBE + urlConstant.GetEmployeeByEmployeeId;
+    public static GetEmployeeByEmployeeCode = this.env.LocalHostBE + urlConstant.GetEmployeeByEmployeeCode;
     public static AddEmployeeAndEmployeeFamily = this.env.LocalHostBE + urlConstant.AddEmployeeAndEmployeeFamily;
     public static GetAllRefTaxScheme = this.env.LocalHostBE + urlConstant.GetAllRefTaxScheme;
+    public static DeleteAttendanceAndResign = this.env.LocalHostBE + urlConstant.DeleteAttendanceAndResign;
 }

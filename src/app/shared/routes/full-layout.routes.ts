@@ -37,6 +37,10 @@ export const Full_ROUTES: Routes = [
     path: PathConstant.EMPLOYEE,
     loadChildren: () => import('app/components/employee/employee.module').then(m => m.EmployeeModule)
   },
+  {
+    path: PathConstant.OFFICE_TE,
+    loadChildren: () => import('app/components/office-te/office-te.module').then(m => m.OfficeTeModule)
+  },
   
 
   // dynamic import remote module
