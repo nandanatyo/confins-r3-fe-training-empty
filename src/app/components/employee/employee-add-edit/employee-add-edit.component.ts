@@ -19,6 +19,7 @@ import { NGXToastrService } from "app/shared/services/toastr.service";
 export class EmployeeAddEditComponent implements OnInit {
   EmployeeCode: string = "";
   IsEdit: boolean = false;
+  IsAssigned: boolean = false;
   ListFamilyInformation: any[] = [];
   LookupInput: InputLookupObj = new InputLookupObj();
   RequestObj: any;
@@ -55,7 +56,7 @@ export class EmployeeAddEditComponent implements OnInit {
     EmployeeCode: [""],
     EmployeeStatus: [""],
     AssignedStatus: [""],
-    OfficePlacement: [""]
+    OfficePlacement: [""],
   });
   constructor(
     private fb: FormBuilder,
@@ -72,9 +73,11 @@ export class EmployeeAddEditComponent implements OnInit {
   }
 
   ngOnInit(): void {
-    this.http.post(URLConstant.GetListFamilyRelation, {}).subscribe((res: any) => {
-      this.FamilyRelations = res;
-    });
+    this.http
+      .post(URLConstant.GetListFamilyRelation, {})
+      .subscribe((res: any) => {
+        this.FamilyRelations = res;
+      });
     this.LookupInput.urlJson =
       "./assets/uclookup/zipcode/lookupZipcodeExam.json";
     this.LookupInput.genericJson =
@@ -83,47 +86,66 @@ export class EmployeeAddEditComponent implements OnInit {
       "./assets/uclookup/zipcode/lookupZipcodeExam.json";
     if (this.EmployeeCode && this.EmployeeCode.trim() !== "") {
       this.IsEdit = true;
-      this.http.post(URLConstant.GetEmployee, {
-        Code: this.EmployeeCode
-      }).subscribe((res: any) => {
-        this.FormEmployee.patchValue({
-          EmployeeCode: res.EmployeeCode,
-          EmployeeName: res.EmployeeName,
-          IsMarried: res.IsMarried,
-          JoinDate: new Date(res.JoinDate).toISOString().split('T')[0],
-          PhoneNumber: res.PhoneNumber,
-          Kecamatan: res.Kecamatan,
-          Kota: res.Kota,
-          KtpNumber: res.KtpNumber,
-          Gender: res.Gender,
-          Address: res.Address,
-          Zipcode: res.Zipcode,
-          ZipcodeId: res.ZipcodeId,
-          Kelurahan: res.Kelurahan,
-          ContractStatus: res.ContractStatus,
-          EmployeeStatus: res.EmployeeStatus,
-          AssignedStatus: res.AssignedStatus,
-          OfficePlacement: res.OfficePlacement
-        });
-        this.LookupInput.nameSelect = res.Zipcode;
-        this.LookupInput.idSelect = res.ZipcodeId;
-        if(res.FamilyInformationList?.length > 0){
-          this.FormFamilyInfoList.clear();
-          res.FamilyInformationList.forEach(e => {
-            this.FormFamilyInfoList.push(this.fb.group({
-              FamilyName: [e.FamilyName, Validators.required],
-              RefFamilyRelationId: [e.FamilyRelationId, Validators.required],
-              FamilyAddress: [e.Address, Validators.required],
-              PhoneNumber: [e.PhoneNumber, Validators.required]
-            }));
+      this.http
+        .post(URLConstant.GetEmployee, {
+          Code: this.EmployeeCode,
+        })
+        .subscribe((res: any) => {
+          if (
+            res.AssignedStatus === "Assigned" &&
+            res.OfficePlacement !== "-"
+          ) {
+            this.IsAssigned = true;
+          }
+          this.FormEmployee.patchValue({
+            EmployeeCode: res.EmployeeCode,
+            EmployeeName: res.EmployeeName,
+            IsMarried: res.IsMarried,
+            JoinDate: new Date(res.JoinDate).toISOString().split("T")[0],
+            PhoneNumber: res.PhoneNumber,
+            Kecamatan: res.Kecamatan,
+            Kota: res.Kota,
+            KtpNumber: res.KtpNumber,
+            Gender: res.Gender,
+            Address: res.Address,
+            Zipcode: res.Zipcode,
+            ZipcodeId: res.ZipcodeId,
+            Kelurahan: res.Kelurahan,
+            ContractStatus: res.ContractStatus,
+            EmployeeStatus: res.EmployeeStatus,
+            AssignedStatus: res.AssignedStatus,
+            OfficePlacement: res.OfficePlacement,
           });
-        }
-      });
-      this.FormEmployee.get("EmployeeCode")?.addValidators(Validators.required)
-      this.FormEmployee.get("EmployeeStatus")?.addValidators(Validators.required);
-      this.FormEmployee.get("AssignedStatus")?.addValidators(Validators.required);
-      this.FormEmployee.get("OfficePlacement")?.addValidators(Validators.required);
-    };
+          this.LookupInput.nameSelect = res.Zipcode;
+          this.LookupInput.idSelect = res.ZipcodeId;
+          if (res.FamilyInformationList?.length > 0) {
+            this.FormFamilyInfoList.clear();
+            res.FamilyInformationList.forEach((e) => {
+              this.FormFamilyInfoList.push(
+                this.fb.group({
+                  FamilyName: [e.FamilyName, Validators.required],
+                  RefFamilyRelationId: [
+                    e.FamilyRelationId,
+                    Validators.required,
+                  ],
+                  FamilyAddress: [e.Address, Validators.required],
+                  PhoneNumber: [e.PhoneNumber, Validators.required],
+                }),
+              );
+            });
+          }
+        });
+      this.FormEmployee.get("EmployeeCode")?.addValidators(Validators.required);
+      this.FormEmployee.get("EmployeeStatus")?.addValidators(
+        Validators.required,
+      );
+      this.FormEmployee.get("AssignedStatus")?.addValidators(
+        Validators.required,
+      );
+      this.FormEmployee.get("OfficePlacement")?.addValidators(
+        Validators.required,
+      );
+    }
     this.FormEmployee.get("EmployeeCode")?.disable();
     this.FormEmployee.get("EmployeeStatus")?.disable();
     this.FormEmployee.get("AssignedStatus")?.disable();
@@ -140,7 +162,7 @@ export class EmployeeAddEditComponent implements OnInit {
     }
 
     let reqObj: ReqAddEditEmployeeObj = new ReqAddEditEmployeeObj();
-    const form = this.FormEmployee.controls
+    const form = this.FormEmployee.controls;
     reqObj.EmployeeCode = this.EmployeeCode;
     reqObj.EmployeeName = form.EmployeeName.value;
     reqObj.IsMarried = form.IsMarried.value;
@@ -160,10 +182,20 @@ export class EmployeeAddEditComponent implements OnInit {
       reqObj.FamilyInformationList.push(info);
     });
 
-    this.http.post(URLConstant.AddEditEmployee, reqObj, AdInsConstant.SpinnerOptions).subscribe((res: any) => {
-      this.toastr.successMessage(res.Message);
-      this.BackToPaging();
-    });
+    this.http
+      .post(URLConstant.AddEditEmployee, reqObj, AdInsConstant.SpinnerOptions)
+      .subscribe((res: any) => {
+        this.toastr.successMessage(res.Message);
+        this.BackToPaging();
+      });
+    if (!this.IsEdit) {
+      this.http.post(URLConstant.AddAttendance, {
+        requestDateTime: new Date().toISOString(),
+        rowVersion: "",
+        employeeNo: reqObj.EmployeeCode,
+        employeeName: reqObj.EmployeeName,
+      }).subscribe();
+    }
   }
 
   GetLookupZipcodeValue(ev) {
@@ -173,7 +205,7 @@ export class EmployeeAddEditComponent implements OnInit {
       Kecamatan: ev.Kecamatan,
       Kota: ev.Kota,
       Kelurahan: ev.Kelurahan,
-      Zipcode: ev.Zipcode
+      Zipcode: ev.Zipcode,
     });
   }
 
@@ -197,13 +229,24 @@ export class EmployeeAddEditComponent implements OnInit {
     this.FormFamilyInfoList.removeAt(index);
   }
 
-  Resign (){
-    this.http.post(URLConstant.Resign, {
-      Code: this.EmployeeCode
-    }, AdInsConstant.SpinnerOptions).subscribe((res: any) => {
-      this.toastr.successMessage(res.Message);
-      this.BackToPaging();
-    })
+  Resign() {
+    this.http
+      .post(
+        URLConstant.Resign,
+        {
+          Code: this.EmployeeCode,
+        },
+        AdInsConstant.SpinnerOptions,
+      )
+      .subscribe((res: any) => {
+        this.toastr.successMessage(res.Message);
+        this.BackToPaging();
+      });
+    this.http.post(URLConstant.DeleteAttendance, {
+      requestDateTime: new Date().toISOString(),
+      rowVersion: "",
+      employeeNo: this.EmployeeCode,
+    }).subscribe();
   }
 
   BackToPaging() {

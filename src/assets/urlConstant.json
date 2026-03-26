@@ -997,5 +997,7 @@
     "GetListFamilyRelation": "/v1/FamilyRelation/GetListFamilyRelation",
     "AddEditEmployee": "/v1/Employee/AddEditEmployee",
     "GetEmployee": "/v1/Employee/GetEmployeeObjByEmployeeCode",
-    "Resign": "/v1/Employee/Resign"
+    "Resign": "/v1/Employee/Resign",
+    "AddAttendance": "/v1/Employee/AddAttendance",
+    "DeleteAttendance": "/v1/Employee/DeleteAttendance"
 }
