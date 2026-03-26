@@ -71,7 +71,7 @@
                             <label class="col-md-4">Phone Number <span class="text-danger">*</span></label>
                             <div class="col-md-8">
                                 <input type="text" class="form-control" formControlName="EmployeePhoneNumber"
-                                    name="EmployeePhoneNumber" autoUpperCase
+                                    name="EmployeePhoneNumber" autoUpperCase (keypress)="onlyNumber($event)"
                                     [ngClass]="{'is-invalid' : enjiForm.submitted && FormEmployee.controls.EmployeePhoneNumber.invalid}">
                                 <lib-uc-show-errors [control]="FormEmployee.controls.EmployeePhoneNumber"
                                     [submit]="enjiForm.submitted"></lib-uc-show-errors>
@@ -109,7 +109,7 @@
                             <label class="col-md-4">KTP Number <span class="text-danger">*</span></label>
                             <div class="col-md-8">
                                 <input type="text" class="form-control" formControlName="KtpNo" name="KtpNo"
-                                    autoUpperCase
+                                    autoUpperCase (keypress)="onlyNumber($event)"
                                     [ngClass]="{'is-invalid' : enjiForm.submitted && FormEmployee.controls.KtpNo.invalid}">
                                 <lib-uc-show-errors [control]="FormEmployee.controls.KtpNo"
                                     [submit]="enjiForm.submitted"></lib-uc-show-errors>
@@ -153,7 +153,7 @@
                             <label class="col-md-4">Zipcode <span class="text-danger">*</span></label>
                             <div class="col-md-8">
                                 <lib-uclookupgeneric [lookupInput]="lookupInput" [parentForm]="FormEmployee"
-                                    [identifier]="'lookupBankTraining'" [enjiForm]="enjiForm"
+                                    [identifier]="'lookupRefZipcode'" [enjiForm]="enjiForm"
                                     (lookup)="GetLookupRefZipcodeValue($event)"></lib-uclookupgeneric>
                             </div>
                         </div>
@@ -217,6 +217,12 @@
                                     [submit]="enjiForm.submitted"></lib-uc-show-errors>
                             </div>
                         </div>
+
+                        <!--button resign-->
+                        <div class="text-left" *ngIf="mode === 'edit'">
+                            <button type="button" class="btn btn-raised btn-danger" (click)="ConfirmResign()"
+                                [disabled]="FormEmployee.controls.EmployeeStatus.value === 'InActive'">Resign</button>
+                        </div>
                     </div>
                 </div>
 
@@ -238,9 +244,8 @@
                                 <th class="col-md-1">Action</th>
                             </tr>
                         </thead>
-                        <tbody>
-                            <tr formArrayName="FamilyList"
-                                *ngFor="let item of GetFormFamilyList.controls; let i = index">
+                        <tbody formArrayName="FamilyList">
+                            <tr *ngFor="let item of GetFormFamilyList.controls; let i = index">
                                 <ng-container [formGroupName]="i">
                                     <td>
                                         <input type="text" class="form-control" formControlName="FamilyName"
@@ -272,7 +277,7 @@
                                     </td>
                                     <td>
                                         <input type="text" class="form-control" formControlName="FamilyPhoneNumber"
-                                            autoUpperCase
+                                            autoUpperCase (keypress)="onlyNumber($event)"
                                             [ngClass]="{'is-invalid': enjiForm.submitted && FormEmployee.controls.FamilyList['controls'][i]['controls'].FamilyPhoneNumber.invalid}">
                                         <lib-uc-show-errors
                                             [control]="FormEmployee.controls.FamilyList['controls'][i]['controls'].FamilyPhoneNumber"

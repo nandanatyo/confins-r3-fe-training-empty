@@ -997,5 +997,6 @@
     "GetEmployeeAndEmployeFamilyByCode": "/x1/Employee/GetEmployeeAndEmployeFamilyByCode",
     "GetAllContractStatus": "/x1/RefTaxScheme/GetAllContractStatus",
     "AddEmployee": "/x1/Employee/AddEmployee",
-    "UpdEmployee": "/x1/Employee/UpdEmployee"
+    "UpdEmployee": "/x1/Employee/UpdEmployee",
+    "ResignEmployee": "/x1/Employee/ResignEmployee"
 }

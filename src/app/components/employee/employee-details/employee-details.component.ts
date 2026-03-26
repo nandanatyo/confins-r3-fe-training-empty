@@ -32,8 +32,8 @@ export class EmployeeDetailsComponent implements OnInit {
     EmployeeName: ['', Validators.required],
     IsMarried: [false, Validators.required],
     JoinDt: ['', Validators.required],
-    EmployeePhoneNumber: ['', Validators.required],
-    KtpNo: ['', Validators.required],
+    EmployeePhoneNumber: ['', [Validators.required, Validators.pattern('^[0-9]*$')]],
+    KtpNo: ['', [Validators.required, Validators.pattern('^[0-9]*$')]],
     Gender: ['', Validators.required],
     EmployeeAddress: ['', Validators.required],
     ContractStatus: ['', Validators.required],
@@ -94,6 +94,9 @@ export class EmployeeDetailsComponent implements OnInit {
             RefZipcodeId: response.RefZipcodeId
           });
 
+          this.lookupInput.idSelect = response.RefZipcodeId;
+          this.lookupInput.nameSelect = response.Zipcode;
+
           const familyArray = this.FormEmployee.get('FamilyList') as FormArray;
 
           response.ListEmployeeFamilies.ListEmployeeFamily.forEach((family: any) => {
@@ -144,6 +147,20 @@ export class EmployeeDetailsComponent implements OnInit {
     AdInsHelper.RedirectUrl(this.router, [NavigationConstant.EMPLOYEE_PAGING])
   }
 
+  ResignEmployee() {
+    this.http.post(URLConstant.ResignEmployee, { Code: this.EmployeeCode })
+      .subscribe((response: any) => {
+        this.toastr.successMessage(response.Message);
+        AdInsHelper.RedirectUrl(this.router, [NavigationConstant.EMPLOYEE_PAGING]);
+      });
+  }
+
+  ConfirmResign() {
+    if (confirm('Are you sure you want to resign this employee?')) {
+      this.ResignEmployee();
+    }
+  }
+
   Check() {
     const invalid = [];
     const controls = this.FormEmployee.controls;
@@ -177,7 +194,7 @@ export class EmployeeDetailsComponent implements OnInit {
       FamilyName: ['', Validators.required],
       RefFamilyRelationId: [0, Validators.required],
       FamilyAddress: ['', Validators.required],
-      FamilyPhoneNumber: ['', Validators.required]
+      FamilyPhoneNumber: ['', [Validators.required, Validators.pattern('^[0-9]*$')]]
     })
     this.GetFormFamilyList.push(familyForm);
 
@@ -186,6 +203,14 @@ export class EmployeeDetailsComponent implements OnInit {
 
   DeleteFormArray(index) {
     this.GetFormFamilyList.removeAt(index);
+  }
+
+  onlyNumber(event: KeyboardEvent) {
+    const charCode = event.which ? event.which : event.keyCode;
+
+    if (charCode < 48 || charCode > 57) {
+      event.preventDefault();
+    }
   }
 }
 
