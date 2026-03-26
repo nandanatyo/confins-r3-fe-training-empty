@@ -297,7 +297,9 @@
                         </tbody>
                     </table>
                 </div>
-
+                <div class="text-right" *ngIf="EmployeeCode != ''">
+                    <button type="button" (click)="Resign()" class="btn btn-raised btn-danger mr-1">Resign</button>
+                </div>
                 <!--action-->
                 <div class="form-action text-right pt-3">
                     <button type="button" class="btn btn-raised btn-danger mr-1"

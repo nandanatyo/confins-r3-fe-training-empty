@@ -35,8 +35,8 @@ export class EmployeeEditComponent implements OnInit {
     Kecamatan: [""],
     Kelurahan: [""],
     Kota: [""],
-    EmployeeStatus: [""], 
-    AssignedStatus: [""], 
+    EmployeeStatus: [""],
+    AssignedStatus: [""],
     OfficePlacement: [""],
     FamilyList: this.fb.array([]),
   });
@@ -88,29 +88,27 @@ export class EmployeeEditComponent implements OnInit {
             EmployeePhoneNumber: response.EmployeePhoneNumber,
             KtpNo: response.KtpNo,
             Gender: response.Gender,
-            Zipcode: response.Zipcode,
-            Kecamatan: response.Kecamatan,
-            Kelurahan: response.Kelurahan,
-            Kota: response.Kota,
+            Zipcode: response.RefZipCode?.ZipCode,
+            Kecamatan: response.RefZipCode?.Kecamatan,
+            Kelurahan: response.RefZipCode?.Kelurahan,
+            Kota: response.RefZipCode?.Kota,
             EmployeeAddress: response.EmployeeAddress,
             ContractStatus: response.ContractStatus,
-            RefZipcodeId: response.RefZipcodeId,
+            RefZipcodeId: response.RefZipCode?.RefZipCodeId,
           });
 
           const familyArray = this.FormEmployee.get("FamilyList") as FormArray;
 
-          response.EmployeeFamilies.forEach(
-            (family: any) => {
-              familyArray.push(
-                this.fb.group({
-                  FamilyName: [family.FamilyName],
-                  RefFamilyRelationId: [family.RefFamilyRelationId],
-                  FamilyAddress: [family.FamilyAddress],
-                  FamilyPhoneNumber: [family.FamilyPhoneNumber],
-                }),
-              );
-            },
-          );
+          response.EmployeeFamilies.forEach((family: any) => {
+            familyArray.push(
+              this.fb.group({
+                FamilyName: [family.FamilyName],
+                RefFamilyRelationId: [family.RefFamilyRelationId],
+                FamilyAddress: [family.FamilyAddress],
+                FamilyPhoneNumber: [family.FamilyPhoneNumber],
+              }),
+            );
+          });
         });
     }
   }
@@ -172,5 +170,21 @@ export class EmployeeEditComponent implements OnInit {
 
   BackToPaging() {
     AdInsHelper.RedirectUrl(this.router, [NavigationConstant.EMPLOYEE_PAGING]);
+  }
+
+  Resign() {
+    let reqObj = {
+      EmployeeNo: this.FormEmployee.controls.EmployeeCode.value
+    };
+
+    this.http
+      .post(URLConstant.DeleteAttendance, reqObj)
+      .subscribe((res: any) => {
+        this.toastr.successMessage(res.Message);
+
+        AdInsHelper.RedirectUrl(this.router, [
+          NavigationConstant.EMPLOYEE_PAGING,
+        ]);
+      });
   }
 }

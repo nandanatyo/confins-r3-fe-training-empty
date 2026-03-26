@@ -33,7 +33,7 @@
         {
             "type": "textbox",
             "label": "Search Address",
-            "name": "rz.EMPLOYEE_ADDRESS",
+            "name": "e.EMPLOYEE_ADDRESS",
             "id": "EmployeeAddressId",
             "placeholder": "Input Address",
             "datatype": "text"

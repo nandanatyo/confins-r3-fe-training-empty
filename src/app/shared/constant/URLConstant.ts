@@ -1356,4 +1356,5 @@ export class URLConstant {
     public static GetAllContractStatus = this.env.LocalHostBE + urlConstant.GetAllContractStatus;
     public static AddEmployeeAndEmployeeFamily = this.env.LocalHostBE + urlConstant.AddEmployeeAndEmployeeFamily;
     public static EditEmployeeAndEmployeeFamily = this.env.LocalHostBE + urlConstant.EditEmployeeAndEmployeeFamily;
+    public static DeleteAttendance = this.env.LocalHostBE + urlConstant.DeleteAttendance;
 }
