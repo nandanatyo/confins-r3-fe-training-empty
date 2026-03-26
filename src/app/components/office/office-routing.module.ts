@@ -7,13 +7,13 @@ import { OfficeViewComponent } from './office-view/office-view.component';
 
 const routes: Routes = [
   {
-    path: PathConstant.OFFICE_PAGING, component: OfficePagingComponent
+    path: PathConstant.OFFICE_PAGING_TE, component: OfficePagingComponent
   },
   {
-    path: PathConstant.OFFICE_VIEW, component: OfficeViewComponent
+    path: PathConstant.OFFICE_VIEW_TE, component: OfficeViewComponent
   },
   {
-    path: PathConstant.OFFICE_ADD, component: OfficeAddComponent
+    path: PathConstant.OFFICE_ADD_TE, component: OfficeAddComponent
   }
 ];
 

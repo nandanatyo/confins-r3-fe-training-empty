@@ -10,10 +10,10 @@ export class PathConstant {
      public static EMPLOYEE = "employee";
 
     // Office
-    public static OFFICE_PAGING = "office-paging-te";
-    public static OFFICE_VIEW = "office-view-te";
-    public static OFFICE_ADD = "office-add-te";
-    public static OFFICE = "office-te";
+    public static OFFICE_PAGING_TE = "office-paging-te";
+    public static OFFICE_VIEW_TE = "office-view-te";
+    public static OFFICE_ADD_TE = "office-add-te";
+    public static OFFICE_TE = "office-te";
 
 
     //#region layout-routes
