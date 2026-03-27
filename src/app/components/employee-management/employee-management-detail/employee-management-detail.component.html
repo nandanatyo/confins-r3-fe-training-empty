@@ -7,9 +7,8 @@
     <form class="form form-horizontal"
       [formGroup]="FormEmployee"
       #enjiForm="ngForm"
-      (ngSubmit)="FormEmployee.valid && AddEditEmployee()">
+      (ngSubmit)="AddEditEmployee()">
 
-      <!-- ================= EMPLOYEE ================= -->
       <lib-ucSubsection 
         [id]="'formEmployeeId'" 
         [title]="'Employee Information'" 
@@ -19,14 +18,15 @@
       <div class="form-body p-3" id="EmployeeInformation">
 
         <div class="row">
-
-          <!-- LEFT -->
           <div class="col-md-6">
 
             <div class="form-group row">
-              <label class="col-md-4">Employee Name</label>
+              <label class="col-md-4">Employee Name <span style="color: red;">*</span></label>
               <div class="col-md-8">
-                <input type="text" class="form-control" formControlName="EmployeeName">
+                <input type="text" class="form-control" [class.is-invalid]="FormEmployee.get('EmployeeName').invalid && FormEmployee.get('EmployeeName').touched" formControlName="EmployeeName">
+                <div class="invalid-feedback" *ngIf="FormEmployee.get('EmployeeName').invalid && FormEmployee.get('EmployeeName').touched">
+                  This field is required.
+                </div>
               </div>
             </div>
 
@@ -39,16 +39,23 @@
             </div>
 
             <div class="form-group row">
-              <label class="col-md-4">Join Date</label>
+              <label class="col-md-4">Join Date <span style="color: red;">*</span></label>
               <div class="col-md-8">
-                <input type="date" class="form-control" formControlName="JoinDate">
+                <input type="date" class="form-control" [class.is-invalid]="FormEmployee.get('JoinDate').invalid && FormEmployee.get('JoinDate').touched" formControlName="JoinDate">
+                <div class="invalid-feedback" *ngIf="FormEmployee.get('JoinDate').invalid && FormEmployee.get('JoinDate').touched">
+                  This field is required.
+                </div>
               </div>
             </div>
 
             <div class="form-group row">
-              <label class="col-md-4">Phone</label>
+              <label class="col-md-4">Phone <span style="color: red;">*</span></label>
               <div class="col-md-8">
-                <input type="text" class="form-control" formControlName="PhoneNumber">
+                <input type="number" class="form-control" [class.is-invalid]="FormEmployee.get('PhoneNumber').invalid && FormEmployee.get('PhoneNumber').touched" formControlName="PhoneNumber">
+                <div class="invalid-feedback" *ngIf="FormEmployee.get('PhoneNumber').invalid && FormEmployee.get('PhoneNumber').touched">
+                  <span *ngIf="FormEmployee.get('PhoneNumber').errors?.['required']">This field is required.</span>
+                  <span *ngIf="FormEmployee.get('PhoneNumber').errors?.['pattern']">Phone must contain only numbers.</span>
+                </div>
               </div>
             </div>
 
@@ -68,28 +75,37 @@
 
           </div>
 
-          <!-- RIGHT -->
           <div class="col-md-6">
 
             <div class="form-group row">
-              <label class="col-md-4">KTP Number</label>
+              <label class="col-md-4">KTP Number <span style="color: red;">*</span></label>
               <div class="col-md-8">
-                <input type="text" class="form-control" formControlName="KtpNo">
+                <input type="number" class="form-control" [class.is-invalid]="FormEmployee.get('KtpNo').invalid && FormEmployee.get('KtpNo').touched" formControlName="KtpNo">
+                <div class="invalid-feedback" *ngIf="FormEmployee.get('KtpNo').invalid && FormEmployee.get('KtpNo').touched">
+                  <span *ngIf="FormEmployee.get('KtpNo').errors?.['required']">This field is required.</span>
+                  <span *ngIf="FormEmployee.get('KtpNo').errors?.['pattern']">KTP Number must contain only numbers.</span>
+                </div>
               </div>
             </div>
 
             <div class="form-group row">
-              <label class="col-md-4">Gender</label>
+              <label class="col-md-4">Gender <span style="color: red;">*</span></label>
               <div class="col-md-8">
                 <input type="radio" value="M" formControlName="Gender"> Male
                 <input type="radio" value="F" formControlName="Gender"> Female
+                <div class="invalid-feedback d-block" *ngIf="FormEmployee.get('Gender').invalid && FormEmployee.get('Gender').touched">
+                  This field is required.
+                </div>
               </div>
             </div>
 
             <div class="form-group row">
-              <label class="col-md-4">Address</label>
+              <label class="col-md-4">Address <span style="color: red;">*</span></label>
               <div class="col-md-8">
-                <textarea class="form-control" formControlName="EmployeeAddress"></textarea>
+                <textarea class="form-control" [class.is-invalid]="FormEmployee.get('EmployeeAddress').invalid && FormEmployee.get('EmployeeAddress').touched" formControlName="EmployeeAddress"></textarea>
+                <div class="invalid-feedback" *ngIf="FormEmployee.get('EmployeeAddress').invalid && FormEmployee.get('EmployeeAddress').touched">
+                  This field is required.
+                </div>
               </div>
             </div>
 
@@ -165,8 +181,7 @@
         </div>
       </div>
 
-      <!-- ================= FAMILY ================= -->
-      <div class="mt-4"></div> <!-- 🔥 penting buat spacing -->
+      <div class="mt-4"></div>
 
       <lib-ucSubsection 
         [id]="'formFamilyId'" 
@@ -176,14 +191,12 @@
 
       <div class="form-body p-3" id="FamilyInformation">
 
-        <!-- ADD -->
         <div class="mb-2">
           <button type="button" class="btn btn-dark btn-sm" (click)="addFamily()">
             + Add Family
           </button>
         </div>
 
-        <!-- HEADER -->
         <div class="row font-weight-bold mb-2">
           <div class="col-md-3">Family Name</div>
           <div class="col-md-2">Relation</div>
@@ -192,7 +205,6 @@
           <div class="col-md-1"></div>
         </div>
 
-        <!-- FORM ARRAY -->
         <div formArrayName="FamilyList">
           <div class="row mb-2"
               *ngFor="let fam of FamilyList.controls; let i = index"
@@ -231,7 +243,6 @@
 
       </div>
 
-      <!-- BUTTON -->
       <div class="form-action text-right pt-3">
         <button type="button" class="btn btn-raised btn-warning mr-1" (click)="BackToPaging()">Cancel</button>
         <button type="submit" class="btn btn-raised btn-primary">Save</button>

@@ -2,6 +2,7 @@ import { ReqEmployeeFamily } from "./req-employee-family-obj.model";
 
 
 export class ReqAddEditEmployee {
+  employeeCode: string;
   requestDateTime: Date;
   rowVersion: string;
   employeeName: string;

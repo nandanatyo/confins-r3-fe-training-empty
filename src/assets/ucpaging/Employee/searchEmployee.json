@@ -100,7 +100,7 @@
       "type": "link",
       "position": "left",
       "property": "EmployeeCode",
-      "target": "_self",
+      "target": "_blank",
       "path": "/employee/employee-view",
       "param": [
         {

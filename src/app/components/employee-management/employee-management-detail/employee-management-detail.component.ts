@@ -24,12 +24,12 @@ export class EmployeeManagementDetailComponent implements OnInit {
 
   FormEmployee = this.fb.group({
     EmployeeName: ['', Validators.required],
-    KtpNo: ['', Validators.required],
+    KtpNo: ['', [Validators.required, Validators.pattern(/^\d+$/)]],
     IsMarried: [false],
     Gender: ['M', Validators.required],
     JoinDate: ['', Validators.required],
     EmployeeAddress: ['', Validators.required],
-    PhoneNumber: ['', Validators.required],
+    PhoneNumber: ['', [Validators.required, Validators.pattern(/^\d+$/)]],
     RefZipcodeId: [0],
     Zipcode: [''],
     Kelurahan: [''],
@@ -76,7 +76,7 @@ export class EmployeeManagementDetailComponent implements OnInit {
           KtpNo: res.KtpNo,
           IsMarried: res.IsMarried,
           Gender: res.Gender,
-          JoinDate: res.JoinDate,
+          JoinDate: res.JoinDt ? new Date(res.JoinDt).toISOString().substring(0, 10) : '',
           EmployeeAddress: res.EmployeeAddress,
           PhoneNumber: res.EmployeePhoneNumber,
           Zipcode: res.Zipcode.Zipcode,
@@ -145,11 +145,16 @@ export class EmployeeManagementDetailComponent implements OnInit {
   }
 
   AddEditEmployee() {
+    if (!this.FormEmployee.valid) {
+      this.FormEmployee.markAllAsTouched();
+      return;
+    }
 
     let reqObj = new ReqAddEditEmployee(); 
     
     reqObj.requestDateTime = new Date(); 
     reqObj.rowVersion = "";
+    reqObj.employeeCode = this.EmployeeCode;
     reqObj.employeeName = this.FormEmployee.value.EmployeeName;
     reqObj.contractStatus = this.FormEmployee.value.ContractStatus;
     reqObj.ktpNo = this.FormEmployee.value.KtpNo;
