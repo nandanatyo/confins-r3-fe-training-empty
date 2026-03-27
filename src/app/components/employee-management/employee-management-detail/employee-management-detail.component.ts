@@ -66,8 +66,6 @@ export class EmployeeManagementDetailComponent implements OnInit {
 
     this.getAllRefFamilyRelation();
 
-    this.addFamily();
-
     if (this.EmployeeCode) {
       this.http.post(URLConstant.GetEmployeeByCode, { code: this.EmployeeCode }).subscribe((res: any) => {
 
@@ -76,21 +74,21 @@ export class EmployeeManagementDetailComponent implements OnInit {
           KtpNo: res.KtpNo,
           IsMarried: res.IsMarried,
           Gender: res.Gender,
-          JoinDate: res.JoinDt ? new Date(res.JoinDt).toISOString().substring(0, 10) : '',
+         JoinDate: res.JoinDt ? res.JoinDt.split('T')[0] : '',
           EmployeeAddress: res.EmployeeAddress,
           PhoneNumber: res.EmployeePhoneNumber,
-          Zipcode: res.Zipcode.Zipcode,
-          Kelurahan: res.Zipcode.Kelurahan,
-          Kecamatan: res.Zipcode.Kecamatan,
-          Kota: res.Zipcode.Kota,
-          RefZipcodeId: res.Zipcode.RefZipcodeId, 
+          Kelurahan: res.Zipcodetest?.Kelurahan,
+          Kecamatan: res.Zipcodetest?.Kecamatan,
+          Kota: res.Zipcodetest?.Kota,
           ContractStatus: res.ContractStatus,
-
+          RefZipcodeId: res.RefZipcodeId,
           EmployeeStatus: res.EmployeeStatus,
           AssignedStatus: res.AssignedStatus,
           OfficeName: res.OfficeName
-        });
-
+        });     
+        setTimeout(() => {
+        this.lookupZipcode.nameSelect = res.Zipcodetest?.Zipcode;
+      }, 0);
        if (res.Families) {
         this.FamilyList.clear(); 
         res.Families.forEach((item: any) => {
@@ -155,8 +153,8 @@ export class EmployeeManagementDetailComponent implements OnInit {
     reqObj.requestDateTime = new Date(); 
     reqObj.rowVersion = "";
     reqObj.employeeCode = this.EmployeeCode;
-    reqObj.employeeName = this.FormEmployee.value.EmployeeName;
-    reqObj.contractStatus = this.FormEmployee.value.ContractStatus;
+    reqObj.employeeName = this.FormEmployee.value.EmployeeName.toUpperCase();
+    reqObj.contractStatus = this.FormEmployee.value.ContractStatus.toUpperCase();
     reqObj.ktpNo = this.FormEmployee.value.KtpNo;
     reqObj.gender = this.FormEmployee.value.Gender;
     reqObj.isMarried = this.FormEmployee.value.IsMarried;
@@ -165,7 +163,10 @@ export class EmployeeManagementDetailComponent implements OnInit {
     reqObj.refZipcodeId = this.FormEmployee.value.RefZipcodeId;
     reqObj.joinDt = new Date(this.FormEmployee.value.JoinDate);
 
-    reqObj.employeeFamilies = this.FormEmployee.value.FamilyList.map((fam: any) => {
+    const validFamilies = this.FormEmployee.value.FamilyList
+  .filter((fam: any) => fam.FamilyName && fam.FamilyName.trim() !== '');
+
+    reqObj.employeeFamilies = validFamilies.map((fam: any) => {
       let family = new ReqEmployeeFamily();
       family.refFamilyRelationId = fam.FamilyRelation;
       family.familyName = fam.FamilyName;

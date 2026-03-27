@@ -43,7 +43,6 @@
       "label": "Gender",
       "name": "GENDER",
       "id": "Gender",
-      "value": "All",
       "isSelectOne": "false",
       "items": [
         {"key": "", "value": "All" },
@@ -126,12 +125,12 @@
     },
     {
       "type": "text",
-      "position": "center",
+      "position": "left",
       "property": "IsMarried"
     },
     {
       "type": "text",
-      "position": "center",
+      "position": "left",
       "property": "Gender"
     },
     {
