@@ -142,6 +142,7 @@
         {
           "type": "edit",
           "path": "/employee/employee-add",
+          "icon":  "ft-edit-2",
           "param": [
             {
               "type": "EmployeeId",
