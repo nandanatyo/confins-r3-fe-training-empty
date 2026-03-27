@@ -187,4 +187,24 @@ export class EmployeeAddComponent implements OnInit {
       Kota: ev.Kota
     });
   }
+
+  ResignEmployee() {
+    if (!confirm('Are you sure you want to resign this employee?')) return;
+
+    const payload = {
+      Code: this.FormEmployee.value.EmployeeCode
+    };
+
+    this.http.post<any>(URLConstant.RemoveEmployeeFromOffice, payload)
+      .subscribe({
+        next: (res) => {
+          alert('Employee has been resigned successfully.');
+          this.router.navigate(['/employee/employee-paging']);
+        },
+        error: (err) => {
+          console.error(err);
+          alert('Failed to resign employee.');
+        }
+      });
+  }
 }
