@@ -221,10 +221,13 @@
                         <!--button resign-->
                         <div class="text-left" *ngIf="mode === 'edit'">
                             <button type="button" class="btn btn-raised btn-danger" (click)="ConfirmResign()"
-                                [disabled]="FormEmployee.controls.EmployeeStatus.value === 'InActive'">Resign</button>
+                                [disabled]="FormEmployee.controls.EmployeeStatus.value === 'InActive' || FormEmployee.controls.AssignedStatus.value === 'Unassigned' ">Resign</button>
                         </div>
                     </div>
                 </div>
+
+                <lib-ucSubsection [id]="'formFamilyId'" [title]="'Family Information'"
+                    [panel]="'FamilyInformation'"></lib-ucSubsection>
 
                 <!--button show arrray-->
                 <div class="text-left py-3">
