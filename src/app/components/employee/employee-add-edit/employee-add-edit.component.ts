@@ -90,6 +90,10 @@ export class EmployeeAddEditComponent implements OnInit {
       this.http.post(URLConstant.GetEmployeeDataById, { Id: this.EmployeeId })
         .subscribe((response: any) => {
 
+          // Binding data ke Lookup UI Biar muncul namanya pas pertama buka
+          this.lookupInput.nameSelect = response.Zipcode;
+          this.lookupInput.jsonSelect = { Zipcode: response.Zipcode };
+
           this.FormEmployee.patchValue({
             EmployeeId: response.EmployeeId,
             EmployeeCode: response.EmployeeCode,
