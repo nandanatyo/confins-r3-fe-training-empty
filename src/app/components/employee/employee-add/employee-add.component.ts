@@ -121,7 +121,7 @@ export class EmployeeAddComponent implements OnInit {
       RefFamilyRelationId: ['', Validators.required],
       FamilyName: ['', Validators.required],
       FamilyAddress: ['', Validators.required],
-      FamilyPhoneNumber: ['', Validators.required, Validators.pattern('^[0-9]+$')],
+      FamilyPhoneNumber: ['', Validators.required],
     })
     this.GetFormFamilyRelations.push(employeeForm);
   }
