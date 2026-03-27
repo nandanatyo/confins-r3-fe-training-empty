@@ -188,14 +188,6 @@ export class EmployeeAddEditComponent implements OnInit {
         this.toastr.successMessage(res.Message);
         this.BackToPaging();
       });
-    if (!this.IsEdit) {
-      this.http.post(URLConstant.AddAttendance, {
-        requestDateTime: new Date().toISOString(),
-        rowVersion: "",
-        employeeNo: reqObj.EmployeeCode,
-        employeeName: reqObj.EmployeeName,
-      }).subscribe();
-    }
   }
 
   GetLookupZipcodeValue(ev) {
