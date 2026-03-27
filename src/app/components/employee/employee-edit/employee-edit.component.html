@@ -22,7 +22,7 @@
           <label class="col-md-3">Employee Code</label>
           <div class="col-md-3">
             <input
-              class="form-control"
+              lass="form-control text-uppercase"
               formControlName="EmployeeCode"
               readonly
             />
@@ -35,14 +35,14 @@
           <div class="col-md-3">
             <input
               type="text"
-              class="form-control"
+              lass="form-control text-uppercase"
               formControlName="EmployeeName"
             />
           </div>
 
           <label class="col-md-3">KTP Number*</label>
           <div class="col-md-3">
-            <input type="text" class="form-control" formControlName="KtpNo" />
+            <input type="text" lass="form-control text-uppercase" formControlName="KtpNo" />
           </div>
         </div>
 
@@ -74,7 +74,7 @@
 
           <label class="col-md-3">Address*</label>
           <div class="col-md-3">
-            <textarea class="form-control" formControlName="Address"></textarea>
+            <textarea lass="form-control text-uppercase" formControlName="Address"></textarea>
           </div>
         </div>
 
@@ -84,7 +84,7 @@
           <div class="col-md-3">
             <input
               type="text"
-              class="form-control"
+              lass="form-control text-uppercase"
               formControlName="PhoneNumber"
             />
           </div>
@@ -193,7 +193,7 @@
           >
             <div class="col-md-3">
               <input
-                class="form-control"
+                lass="form-control text-uppercase"
                 placeholder="Family Name"
                 formControlName="FamilyName"
               />
@@ -207,7 +207,7 @@
                 <option value="">-- Select Relation --</option>
                 <option
                   *ngFor="let rel of familyRelations"
-                  [value]="rel.RefFamilyRelationId"
+                  [ngValue]="rel.RefFamilyRelationId"
                 >
                   {{ rel.FamilyRelationName }}
                 </option>
@@ -216,7 +216,7 @@
 
             <div class="col-md-3">
               <input
-                class="form-control"
+                lass="form-control text-uppercase"
                 placeholder="Address"
                 formControlName="FamilyAddress"
               />
@@ -224,7 +224,7 @@
 
             <div class="col-md-2">
               <input
-                class="form-control"
+                lass="form-control text-uppercase"
                 placeholder="Phone"
                 formControlName="FamilyPhoneNumber"
               />

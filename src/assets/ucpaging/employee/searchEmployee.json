@@ -40,9 +40,10 @@
       "label": "Gender",
       "name": "GENDER",
       "id": "Gender",
-      "value": "All",
+      "defaultValue": "",
       "isSelectOne": "false",
       "items": [
+        { "key": "", "value": "All" },
         { "key": "M", "value": "Male" },
         { "key": "F", "value": "Female" }
       ]

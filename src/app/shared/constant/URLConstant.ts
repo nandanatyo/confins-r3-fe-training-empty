@@ -8,6 +8,9 @@ export class URLConstant {
         return _env || _environment;
     }
 
+    public static ResignEmployee = this.env.LocalHostBE + urlConstant.ResignEmployee;
+    public static GetAllFamilyRelation = this.env.LocalHostBE + urlConstant.GetAllFamilyRelation;
+
     // Employee
     public static AddEmployee = this.env.LocalHostBE + urlConstant.AddEmployee;
     public static GetEmployeeByEmployeeId = this.env.LocalHostBE + urlConstant.GetEmployeeByEmployeeId;

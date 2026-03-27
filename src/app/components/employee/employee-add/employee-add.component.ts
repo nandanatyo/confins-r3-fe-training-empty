@@ -60,13 +60,11 @@ export class EmployeeAddComponent implements OnInit {
 
     // LOAD FAMILY RELATION FROM API (POST)
     this.http
-      .post("http://localhost:5001/v1/RefFamilyRelation/GetAllFamilyRelations", {})
+      .post(URLConstant.GetAllFamilyRelation, {})
       .subscribe((res: any) => {
         this.familyRelations = res.FamilyRelations;
       });
 
-    // Default 1 Family Row
-    this.AddFamily();
   }
 
   // ===== FAMILY ARRAY =====

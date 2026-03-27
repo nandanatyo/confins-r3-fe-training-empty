@@ -72,7 +72,7 @@ export class EmployeeEditComponent implements OnInit {
     // Load Family Relation Dropdown
     this.http
       .post(
-        "http://localhost:5001/v1/RefFamilyRelation/GetAllFamilyRelations",
+        URLConstant.GetAllFamilyRelation,
         {},
       )
       .subscribe((res: any) => {
@@ -207,7 +207,7 @@ export class EmployeeEditComponent implements OnInit {
 
     this.http
       .post(
-        "http://localhost:5001/v1/Employee/DeleteAttendance",
+        URLConstant.ResignEmployee,
         reqObj,
         AdInsConstant.SpinnerOptions,
       )

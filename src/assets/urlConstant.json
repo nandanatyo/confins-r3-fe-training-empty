@@ -1,4 +1,6 @@
 {
+    "ResignEmployee" : "/v1/Employee/DeleteAttendance",
+    "GetAllFamilyRelation":"/v1/RefFamilyRelation/GetAllFamilyRelations",
     "AddEmployee":"/v1/Employee/AddEmployee",
     "GetEmployeeByEmployeeId" : "/v1/Employee/GetEmployeeById",
     "EditEmployee": "/v1/Employee/EditEmployee",
