@@ -74,7 +74,7 @@ export class EmployeeManagementDetailComponent implements OnInit {
           KtpNo: res.KtpNo,
           IsMarried: res.IsMarried,
           Gender: res.Gender,
-         JoinDate: res.JoinDt ? res.JoinDt.split('T')[0] : '',
+          JoinDate: res.JoinDt ? res.JoinDt.split('T')[0] : '',
           EmployeeAddress: res.EmployeeAddress,
           PhoneNumber: res.EmployeePhoneNumber,
           Kelurahan: res.Zipcodetest?.Kelurahan,
