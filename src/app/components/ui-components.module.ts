@@ -19,6 +19,7 @@ import { AdInsSharedModule } from './adins-module/adins-shared.module';
         MatchHeightModule,
         TagInputModule,
         UiSwitchModule
-    ]
+    ],
+    declarations: []
 })
 export class UIComponentsModule { }

@@ -825,4 +825,8 @@ export class PathConstant {
     // staff claim
     public static STAFF_CLAIM = "staff-claim";
     public static STAFF_CLAIM_VIEW = PathConstant.STAFF_CLAIM + "/" + PathConstant.VIEW;
+
+    public static OBA = "OfficeBankAccount";
+    public static PA = "PaymentAllocation";
+    public static OT = "OtherTransaction";
 }
