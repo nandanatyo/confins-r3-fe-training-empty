@@ -500,6 +500,12 @@ export class NavigationConstant {
     public static PAYMENT_ALLOCATION_ADD_EDIT = "/" + PathConstant.PAYMENT_ALLOCATION  + "/" + PathConstant.PAYMENT_ALLOCATION_ADD_EDIT;
     //#endregion
 
+    //#region OTHER TRANSACTION
+    public static OTH_TRX_PAGING = "/" + PathConstant.OTH_TRX + "/" + PathConstant.OTH_TRX_PAGING;
+    public static OTH_TRX_H_ADD_EDIT = "/" + PathConstant.OTH_TRX + "/" + PathConstant.OTH_TRX_H_ADD_EDIT;
+    public static OTH_TRX_D_ADD_EDIT = "/" + PathConstant.OTH_TRX + "/" + PathConstant.OTH_TRX_D_ADD_EDIT;
+    //#endregion
+
 
     public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
 }

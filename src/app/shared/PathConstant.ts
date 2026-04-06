@@ -837,4 +837,11 @@ export class PathConstant {
     public static PAYMENT_ALLOCATION_PAGING = "payment-allocation-paging";
     public static PAYMENT_ALLOCATION_ADD_EDIT = "payment-allocation-add-edit";
     //#endregion
+
+    //#region Other Transaction
+    public static OTH_TRX = "oth-trx";
+    public static OTH_TRX_PAGING = "oth-trx-paging";
+    public static OTH_TRX_H_ADD_EDIT = "oth-trx-h-add-edit";
+    public static OTH_TRX_D_ADD_EDIT = "oth-trx-d-add-edit";
+    //#endregion
 }

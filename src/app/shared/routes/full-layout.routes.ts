@@ -42,6 +42,10 @@ export const Full_ROUTES: Routes = [
   {
     path: PathConstant.PAYMENT_ALLOCATION,
     loadChildren: () => import('app/components/payment-allocation/payment-allocation.module').then(m => m.PaymentAllocationModule)
+  },
+  {
+    path: PathConstant.OTH_TRX,
+    loadChildren: () => import('app/components/oth-trx/oth-trx.module').then(m => m.OthTrxModule)
   }
   
 
