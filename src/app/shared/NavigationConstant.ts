@@ -489,6 +489,11 @@ export class NavigationConstant {
 
     //#endregiom
 
+    //#region OFFICE BANK ACCOUNT
+    public static OFFICE_BANK_ACCOUNT_PAGING = "/" + PathConstant.OFFICE_BANK_ACCOUNT + "/" + PathConstant.OFFICE_BANK_ACCOUNT_PAGING;
+    public static OFFICE_BANK_ACCOUNT_ADD_EDIT = "/" + PathConstant.OFFICE_BANK_ACCOUNT + "/" + PathConstant.OFFICE_BANK_ACCOUNT_ADD_EDIT;
+    //#endregion
+
 
     public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
 }

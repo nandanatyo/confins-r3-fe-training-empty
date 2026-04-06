@@ -33,6 +33,10 @@ export const Full_ROUTES: Routes = [
     path: PathConstant.LR_INTEGRATION,
     loadChildren: () => import('app/integration/integration.module').then(m => m.IntegrationModule)
   },
+  {
+    path: PathConstant.OFFICE_BANK_ACCOUNT,
+    loadChildren: () => import('app/components/office-bank-account/office-bank-account.module').then(m => m.OfficeBankAccountModule)
+  }
   
 
   // dynamic import remote module
