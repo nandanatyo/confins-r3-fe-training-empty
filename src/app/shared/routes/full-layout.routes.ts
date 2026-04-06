@@ -1,6 +1,8 @@
 import { Routes } from '@angular/router';
 import { PathConstant } from '../PathConstant';
 import { UcTemplateComponent } from '@adins/uctemplate';
+import { Component } from '@angular/core';
+import { PaymentAllocationModule } from 'app/components/payment-allocation/payment-allocation.module';
 
 //Route for content layout with sidebar, navbar and footer.
 export const Full_ROUTES: Routes = [
@@ -36,6 +38,10 @@ export const Full_ROUTES: Routes = [
   {
     path: PathConstant.OFFICE_BANK_ACCOUNT,
     loadChildren: () => import('app/components/office-bank-account/office-bank-account.module').then(m => m.OfficeBankAccountModule)
+  },
+  {
+    path: PathConstant.PAYMENT_ALLOCATION,
+    loadChildren: () => import('app/components/payment-allocation/payment-allocation.module').then(m => m.PaymentAllocationModule)
   }
   
 

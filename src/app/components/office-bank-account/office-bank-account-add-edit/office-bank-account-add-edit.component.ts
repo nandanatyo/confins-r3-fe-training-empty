@@ -16,10 +16,10 @@ export class OfficeBankAccountAddEditComponent implements OnInit {
   }
 
   handler = {
-    callback: ($event) => this.callback($event)
+    callback: ($event: any) => this.callback($event)
   }
 
-  callback(ev){
+  callback(ev: any){
     console.log(ev)
   }
 

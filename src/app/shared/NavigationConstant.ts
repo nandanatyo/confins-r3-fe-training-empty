@@ -1,5 +1,6 @@
 import { environment } from "environments/environment";
 import { PathConstant } from "./PathConstant";
+import path from "path";
 
 export class NavigationConstant {
 
@@ -492,6 +493,11 @@ export class NavigationConstant {
     //#region OFFICE BANK ACCOUNT
     public static OFFICE_BANK_ACCOUNT_PAGING = "/" + PathConstant.OFFICE_BANK_ACCOUNT + "/" + PathConstant.OFFICE_BANK_ACCOUNT_PAGING;
     public static OFFICE_BANK_ACCOUNT_ADD_EDIT = "/" + PathConstant.OFFICE_BANK_ACCOUNT + "/" + PathConstant.OFFICE_BANK_ACCOUNT_ADD_EDIT;
+    //#endregion
+
+    //#region PAYMENT ALLOCATION
+    public static PAYMENT_ALLOCATION_PAGING = "/" + PathConstant.PAYMENT_ALLOCATION + "/" + PathConstant.PAYMENT_ALLOCATION_PAGING;
+    public static PAYMENT_ALLOCATION_ADD_EDIT = "/" + PathConstant.PAYMENT_ALLOCATION  + "/" + PathConstant.PAYMENT_ALLOCATION_ADD_EDIT;
     //#endregion
 
 

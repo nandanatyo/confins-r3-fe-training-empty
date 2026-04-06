@@ -831,4 +831,10 @@ export class PathConstant {
     public static OFFICE_BANK_ACCOUNT_PAGING = "office-bank-account-paging";
     public static OFFICE_BANK_ACCOUNT_ADD_EDIT = "office-bank-account-add-edit";
     //#endregion
+
+    //#region Payment Allocation
+    public static PAYMENT_ALLOCATION = "payment-allocation";
+    public static PAYMENT_ALLOCATION_PAGING = "payment-allocation-paging";
+    public static PAYMENT_ALLOCATION_ADD_EDIT = "payment-allocation-add-edit";
+    //#endregion
 }
