@@ -840,8 +840,7 @@ export class PathConstant {
 
     //#region Other Transaction
     public static OTH_TRX = "oth-trx";
-    public static OTH_TRX_PAGING = "oth-trx-paging";
-    public static OTH_TRX_H_ADD_EDIT = "oth-trx-h-add-edit";
-    public static OTH_TRX_D_ADD_EDIT = "oth-trx-d-add-edit";
+    public static OTH_TRX_H_ADD = "oth-trx-h-add";
+    public static OTH_TRX_D_ADD = "oth-trx-d-add";
     //#endregion
 }

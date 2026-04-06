@@ -1,11 +1,11 @@
 import { Component, OnInit } from '@angular/core';
 
 @Component({
-  selector: 'app-oth-trx-d-add-edit',
-  templateUrl: './oth-trx-d-add-edit.component.html',
-  styleUrls: ['./oth-trx-d-add-edit.component.css']
+  selector: 'app-oth-trx-h-add',
+  templateUrl: './oth-trx-h-add.component.html',
+  styleUrls: ['./oth-trx-h-add.component.css']
 })
-export class OthTrxDAddEditComponent implements OnInit {
+export class OthTrxHAddComponent implements OnInit {
   pageName : string;
 
   constructor() {

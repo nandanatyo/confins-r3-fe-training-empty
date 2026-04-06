@@ -501,9 +501,8 @@ export class NavigationConstant {
     //#endregion
 
     //#region OTHER TRANSACTION
-    public static OTH_TRX_PAGING = "/" + PathConstant.OTH_TRX + "/" + PathConstant.OTH_TRX_PAGING;
-    public static OTH_TRX_H_ADD_EDIT = "/" + PathConstant.OTH_TRX + "/" + PathConstant.OTH_TRX_H_ADD_EDIT;
-    public static OTH_TRX_D_ADD_EDIT = "/" + PathConstant.OTH_TRX + "/" + PathConstant.OTH_TRX_D_ADD_EDIT;
+    public static OTH_TRX_H_ADD = "/" + PathConstant.OTH_TRX + "/" + PathConstant.OTH_TRX_H_ADD;
+    public static OTH_TRX_D_ADD = "/" + PathConstant.OTH_TRX + "/" + PathConstant.OTH_TRX_D_ADD;
     //#endregion
 
 
