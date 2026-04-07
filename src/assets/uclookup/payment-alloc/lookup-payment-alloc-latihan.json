@@ -1,0 +1,68 @@
+{
+    "title": "LOOK UP - Payment Allocation",
+    "sectionTitle": "Search",
+    "component": [
+        {   
+            "type": "textbox",
+            "name": "payment_alloc_code",
+            "id": "AllocationCode",
+            "value": "",
+            "label": "Payment Allocation Code",
+            "placeholder": ""
+        },
+        {
+            "type": "textbox",
+            "name": "payment_allocation_name",
+            "id": "AllocationName",
+            "value": "",
+            "label": "Payment Allocation Name",
+            "placeholder": ""
+        }
+    ],
+    "querystring": {
+        "name": "SearchAllocation"
+    },
+    "headerList": [
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "Payment Allocation Code",
+            "name": "AllocationCode"
+        },
+        {
+            "type": "sort",
+            "position": "left",
+            "label": "Payment Allocation Name",
+            "name": "AllocationName"
+        },
+        {
+            "type": "label",
+            "position": "center",
+            "label": "Select"
+        }
+    ],
+    "bodyList": [
+        {
+            "type": "text",
+            "position": "center",
+            "property": "AllocationCode"
+        },
+        {
+            "type": "text",
+            "position": "left",
+            "property": "AllocationName"
+        },
+        {
+            "type": "action",
+            "position": "center",
+            "action": [
+                {
+                    "type": "select",
+                    "property": "AllocationId"
+                }
+            ]
+        }
+    ],
+    "propertyId": "AllocationId",
+    "propertyName": "AllocationName"
+}

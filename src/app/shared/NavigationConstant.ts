@@ -491,7 +491,7 @@ export class NavigationConstant {
 
     public static OBA_PAGING = "/" + PathConstant.OBA + "/" + PathConstant.PAGING;
     public static PA_PAGING = "/" + PathConstant.PA + "/" + PathConstant.PAGING;
-    public static OT_PAGING = "/" + PathConstant.OT + "/" + PathConstant.PAGING;
+    public static OT_PAGING = "/" + PathConstant.OT + "/" + PathConstant.ADD;
 
     public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
 }

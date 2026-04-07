@@ -2,7 +2,7 @@
   "losUrl": "https://r3app-server.ad-ins.com/LOS_CORE_DEV",
   "CashBankUrl": "https://r3app-server.ad-ins.com/CASHBANK",
   "NotifEngineURL": "https://r3app-server.ad-ins.com/NOTIFICATION_ENGINE",
-  "FoundationR3Url": "http://r3app-server.ad-ins.com/FOUNDATION_CORE_DEV",
+  "FoundationR3Url": "https://cnafsitphase2.ad-ins.com/api/fou",
   "DMSUrl": "https://sky.ad-ins.com/LITEDMS_POC/Integration/ViewDoc.aspx",
   "AMSUrl": "https://r3app-server.ad-ins.com/AMS_DEMO",
   "LMSUrl": "https://r3app-server.ad-ins.com/LMS_DEMO",
@@ -44,7 +44,7 @@
   "PayOutR3Web": "https://r3web-server.ad-ins.com/TMSPAYOUT",
   "TaxUrl": "https://r3app-server.ad-ins.com/TAX",
   "contractDocR3Web": "https://r3web-server.ad-ins.com/CONTRACT_DOC",
-  "FoundationR3Url_svc": "https://r3app-server.ad-ins.com/FOUNDATION_CORE_DEV",
+  "FoundationR3Url_svc": "http://fou-be",
   "ApprovalR3Url_svc": "https://r3app-server.ad-ins.com/Approval_R3_BE_SPRINGBOOT",
   "LocalHostBE": "http://localhost:5001/",
   "KeycloakUrl": "https://confinsr3.com:8443"

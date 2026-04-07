@@ -1,0 +1,241 @@
+<div class="card" style="background-color: #f8fcff">
+  <div
+    class="card-header header-title d-flex justify-content-between align-items-center"
+  >
+    <h1 class="card-title">Other Transaction</h1>
+    <div>
+      <button
+        type="submit"
+        class="btn btn-primary mr-4"
+        style="color: white !important"
+        form="Form1"
+        (click)="Add()"
+      >
+        Submit
+      </button>
+      <button
+        type="button"
+        class="btn btn-danger mr-4"
+        style="color: white !important"
+        (click)="PrevPage()"
+      >
+        Cancel
+      </button>
+    </div>
+  </div>
+
+  <div class="card-body py-3">
+    <lib-ucSubsection
+      [id]="'TransactionInfoId'"
+      [title]="'Transaction Info'"
+      [panel]="'TransactionInfo'"
+    ></lib-ucSubsection>
+    <div class="p-3" id="TransactionInfo">
+        <div class="row">
+            <div class="col-md-5 pr-5">
+                <div class="row">
+                    <label class="col-md-6">Transaction Type</label>
+                    <label class="col-md-6">{{this.PrevData?.TransactionType?.value ?? '-'}}</label>
+                </div>
+                <div class="row">
+                    <label class="col-md-6">Office Bank Account</label>
+                    <label class="col-md-6">{{this.PrevData?.OfficeBankAccount?.value ?? "-"}}</label>
+                </div>
+                <div class="row">
+                    <label class="col-md-6">Reference No</label>
+                    <label class="col-md-6">{{this.PrevData?.ReferenceNo ?? '-'}}</label>
+                </div>
+                <div class="row">
+                    <label class="col-md-6">Transaction Amount</label>
+                    <label class="col-md-6 text-right">{{(this.PrevData?.TransactionAmount | number:'1.0-0':'en-US') ?? '-'}}</label>
+                </div>
+            </div>
+            <div class="col-md-2"></div>
+            <div class="col-md-5 pl-5">
+                <div class="row">
+                    <label class="col-md-6">Way Of Payment</label>
+                    <label class="col-md-6">{{this.PrevData?.WayOfPayment?.value ?? '-'}}</label>
+                </div>
+                <div class="row">
+                    <label class="col-md-6">Value Date</label>
+                    <label class="col-md-6">{{(this.PrevData?.ValueDate | date:'dd/MM/yyyy') ?? '-'}}</label>
+                </div>
+                <div class="row">
+                    <label class="col-md-6">Value Date</label>
+                    <label class="col-md-6">{{this.PrevData?.Notes ?? '-'}}</label>
+                </div>
+            </div>
+        </div>
+    </div>
+    <form
+      class="form form-horizontal"
+      [formGroup]="Form2"
+      #enjiForm="ngForm"
+      (ngSubmit)="Add()"
+    >
+      <lib-ucSubsection
+        [id]="'TransactionDetailId'"
+        [title]="'Transaction Detail'"
+        [panel]="'TransactionDetail'"
+      ></lib-ucSubsection>
+
+      <!-- <div class="form-body p-3" id="TransactionDetail">
+        <div class="col-md-12">
+          <div class="form-group row">
+            <label class="col-md-6 adins-required-label"
+              >Transaction Type</label
+            >
+            <div class="col-md-6">
+              <select
+                class="form-control"
+                formControlName="TransactionType"
+                [ngClass]="{
+                  'is-invalid':
+                    enjiForm.submitted &&
+                    Form1.controls.TransactionType.invalid,
+                }"
+              >
+                <option value="">Select One</option>
+                <option *ngFor="let type of TransactionTypes" [ngValue]="type">
+                  {{ type.value }}
+                </option>
+              </select>
+              <lib-uc-show-errors
+                [control]="Form1.controls.TransactionType"
+                [submit]="enjiForm.submitted"
+              ></lib-uc-show-errors>
+            </div>
+          </div>
+
+          <div class="form-group row">
+            <label class="col-md-6 adins-required-label">Way of Payment</label>
+            <div class="col-md-6">
+              <select
+                class="form-control"
+                formControlName="WayOfPayment"
+                [ngClass]="{
+                  'is-invalid':
+                    enjiForm.submitted && Form1.controls.WayOfPayment.invalid,
+                }"
+              >
+                <option value="">Select One</option>
+                <option *ngFor="let way of WayPayments" [ngValue]="way">
+                  {{ way.value }}
+                </option>
+              </select>
+              <lib-uc-show-errors
+                [control]="Form1.controls.WayOfPayment"
+                [submit]="enjiForm.submitted"
+              ></lib-uc-show-errors>
+            </div>
+          </div>
+
+          <div class="form-group row">
+            <label class="col-md-6 adins-required-label"
+              >Office Bank Account</label
+            >
+            <div class="col-md-6">
+              <select
+                class="form-control"
+                formControlName="OfficeBankAccount"
+                [ngClass]="{
+                  'is-invalid':
+                    enjiForm.submitted &&
+                    Form1.controls.OfficeBankAccountinvalid,
+                }"
+              >
+                <option value="">Select One</option>
+                <option *ngFor="let acc of OfficeBankAccounts" [ngValue]="acc">
+                  {{ acc.Account }}
+                </option>
+              </select>
+              <lib-uc-show-errors
+                [control]="Form1.controls.WayOfPayment"
+                [submit]="enjiForm.submitted"
+              ></lib-uc-show-errors>
+            </div>
+          </div>
+
+          <div class="form-group row">
+            <label class="col-md-6 adins-required-label"
+              >Transaction Amount</label
+            >
+            <div class="col-md-6">
+              <input
+                type="number"
+                class="form-control"
+                formControlName="TransactionAmount"
+                name="TransactionAmount"
+                [ngClass]="{
+                  'is-invalid':
+                    enjiForm.submitted &&
+                    Form1.controls.TransactionAmount.invalid,
+                }"
+              />
+              <lib-uc-show-errors
+                [control]="Form1.controls.TransactionAmount"
+                [submit]="enjiForm.submitted"
+              ></lib-uc-show-errors>
+            </div>
+          </div>
+
+          <div class="form-group row">
+            <label class="col-md-6 adins-required-label">Value Date</label>
+            <div class="col-md-6">
+              <input
+                type="date"
+                class="form-control"
+                formControlName="ValueDate"
+                name="ValueDate"
+                [ngClass]="{
+                  'is-invalid':
+                    enjiForm.submitted && Form1.controls.ValueDate.invalid,
+                }"
+              />
+              <lib-uc-show-errors
+                [control]="Form1.controls.ValueDate"
+                [submit]="enjiForm.submitted"
+              ></lib-uc-show-errors>
+            </div>
+          </div>
+
+          <div class="form-group row">
+            <label class="col-md-6 adins-required-label">Reference No</label>
+            <div class="col-md-6">
+              <input
+                type="text"
+                class="form-control"
+                formControlName="ReferenceNo"
+                name="ReferenceNo"
+                [ngClass]="{
+                  'is-invalid':
+                    enjiForm.submitted && Form1.controls.ReferenceNo.invalid,
+                }"
+              />
+              <lib-uc-show-errors
+                [control]="Form1.controls.ReferenceNo"
+                [submit]="enjiForm.submitted"
+              ></lib-uc-show-errors>
+            </div>
+          </div>
+
+          <div class="form-group row">
+            <label class="col-md-6">Notes</label>
+            <div class="col-md-6">
+              <textarea
+                class="form-control"
+                formControlName="Notes"
+                name="Notes"
+                rows="4"
+                [ngClass]="{
+                  'is-invalid':
+                    enjiForm.submitted && Form1.controls.Notes.invalid,
+                }"
+              ></textarea>
+            </div>
+          </div>
+        </div>
+      </div> -->
+    </form>
+  </div>
+</div>

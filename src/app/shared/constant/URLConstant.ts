@@ -1349,4 +1349,9 @@ export class URLConstant {
 
     // MULTILANG
     public static GetMultiLangDictionary = this.env.FoundationR3Url + urlConstant.GetMultiLangDictionary;
+    
+
+    public static AddOtherTransaction = this.env.LocalHostBE + urlConstant.AddOtherTransaction;
+    public static GetRefOfficeDropdown = this.env.LocalHostBE + urlConstant.GetRefOfficeDropdown;
+    public static GetOfficeBankAccDropdown = this.env.LocalHostBE + urlConstant.GetOfficeBankAccDropdown;
 }
