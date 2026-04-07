@@ -5,6 +5,13 @@ import { OfficeBankAccountRoutingModule } from './office-bank-account-routing.mo
 import { OfficeBankAccountPagingComponent } from './office-bank-account-paging/office-bank-account-paging.component';
 import { OfficeBankAccountAddEditComponent } from './office-bank-account-add-edit/office-bank-account-add-edit.component';
 import { UcTemplateModule } from '@adins/uctemplate';
+import { UcpagingModule } from '@adins/ucpaging';
+import { UcformModule } from '@adins/ucform';
+import { FormsModule, ReactiveFormsModule } from '@angular/forms';
+import { UcviewgenericModule } from '@adins/ucviewgeneric';
+import { UcSubsectionModule } from '@adins/uc-subsection';
+import { UcShowErrorsModule } from '@adins/uc-show-errors';
+import { UclookupgenericModule } from '@adins/uclookupgeneric';
 
 
 @NgModule({
@@ -15,6 +22,14 @@ import { UcTemplateModule } from '@adins/uctemplate';
   imports: [
     CommonModule,
     OfficeBankAccountRoutingModule,
+    UcpagingModule,
+    UcformModule,
+    FormsModule,
+    ReactiveFormsModule,
+    UcviewgenericModule,
+    UcSubsectionModule,
+    UcShowErrorsModule,
+    UclookupgenericModule,
     UcTemplateModule
   ]
 })

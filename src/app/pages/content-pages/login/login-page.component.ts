@@ -191,7 +191,7 @@ export class LoginPageComponent implements OnInit {
     localStorage.setItem('AuthObj', JSON.stringify(requestObj));
     //this.rolePickService.openDialog(data.returnObject);
 
-    const loginUrl = this.iamOptions.enabled ? URLConstant.LoginV4 : URLConstant.LoginV2;
+    const loginUrl = this.iamOptions.enabled ? URLConstant.LoginV4 : URLConstant.Login;
     this.http.post(loginUrl, requestObj, AdInsConstant.SpinnerOptions).subscribe(
       async (response) => {
         if (response["StatusCode"] == CommonConstant.STATUS_CODE_USER_LOCKED) {

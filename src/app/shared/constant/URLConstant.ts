@@ -1347,6 +1347,15 @@ export class URLConstant {
     public static GetIdentityProviders = this.env.FoundationR3Url + urlConstant.GetIdentityProviders;
     //#endregion
 
+    //#region OFFICE BANK ACCOUNT
+    public static GetAllRefBank = this.env.LocalHostBE + urlConstant.GetAllRefBank;
+    public static GetAllRefCurr = this.env.LocalHostBE + urlConstant.GetAllRefCurr;
+    public static GetAllRefMaster = this.env.LocalHostBE + urlConstant.GetAllRefMaster;
+    public static GetAllRefOffices = this.env.LocalHostBE + urlConstant.GetAllRefOffices;
+    public static AddEditOffBankAcc = this.env.LocalHostBE + urlConstant.AddEditOfficeBankAccount;
+    public static GetEditOffBankAccObjabskandsad = this.env.LocalHostBE + urlConstant.GetEditOfficeBankAccountObj;
+    //#endregion
+
     // MULTILANG
     public static GetMultiLangDictionary = this.env.FoundationR3Url + urlConstant.GetMultiLangDictionary;
 }

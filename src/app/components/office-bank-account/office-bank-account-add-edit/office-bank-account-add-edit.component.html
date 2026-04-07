@@ -1,1 +1,117 @@
-<adins-uctemplate [pageName]="pageName" [handler]="handler"></adins-uctemplate>
+<div class="card" style="background-color: #f8fcff;">
+    <div class="card-header header-title">
+        <h1 class="card-title">{{ OfficeBankAccId > 0 ? 'Edit' : 'Add' }} Office Bank Account</h1>
+    </div>
+
+    <div class="card-body py-3">
+        <form class="form form-horizontal" [formGroup]="FormOffBankAcc" #enjiForm="ngForm" (ngSubmit)="FormOffBankAcc.valid && AddEditOffBankAcc()">
+            
+            <lib-ucSubsection [id]="'formOfficeBankAccId'" [title]="'Office Bank Account Information'" [panel]="'OfficeBankAccInfo'"></lib-ucSubsection>
+            
+            <div class="form-body p-3" id="OfficeBankAccInfo">
+                
+                <div class="form-group row">
+                    <label class="col-md-4 adins-required-label">Office Name</label>
+                    <div class="col-md-8">
+                        <select class="form-control" formControlName="RefOfficeId"
+                        [ngClass]="{'is-invalid' : enjiForm.submitted && FormOffBankAcc.controls.RefOfficeId.invalid}">
+                            <option value="">Select One</option>
+                            <option *ngFor="let item of ListRefOffice" [value]="item.RefOfficeId">{{item.OfficeName}}</option>
+                        </select>
+                        <lib-uc-show-errors [control]="FormOffBankAcc.controls.RefOfficeId" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <label class="col-md-4 adins-required-label">Bank Name</label>
+                    <div class="col-md-8">
+                        <select class="form-control" formControlName="RefBankId"
+                        [ngClass]="{'is-invalid' : enjiForm.submitted && FormOffBankAcc.controls.RefBankId.invalid}">
+                            <option value="">Select One</option>
+                            <option *ngFor="let item of ListRefBank" [value]="item.RefBankId">{{item.BankName}}</option>
+                        </select>
+                        <lib-uc-show-errors [control]="FormOffBankAcc.controls.RefBankId" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <label class="col-md-4 adins-required-label">Account Code</label>
+                    <div class="col-md-8">
+                        <input type="text" class="form-control" formControlName="OfficeBankAccCode"
+                        [ngClass]="{'is-invalid' : enjiForm.submitted && FormOffBankAcc.controls.OfficeBankAccCode.invalid}">
+                        <lib-uc-show-errors [control]="FormOffBankAcc.controls.OfficeBankAccCode" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <label class="col-md-4 adins-required-label">Account Number</label>
+                    <div class="col-md-8">
+                        <input type="text" class="form-control" formControlName="OfficeBankAccNo"
+                        [ngClass]="{'is-invalid' : enjiForm.submitted && FormOffBankAcc.controls.OfficeBankAccNo.invalid}">
+                        <lib-uc-show-errors [control]="FormOffBankAcc.controls.OfficeBankAccNo" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <label class="col-md-4 adins-required-label">Account Name</label>
+                    <div class="col-md-8">
+                        <input type="text" class="form-control" formControlName="OfficeBankAccName"
+                        [ngClass]="{'is-invalid' : enjiForm.submitted && FormOffBankAcc.controls.OfficeBankAccName.invalid}">
+                        <lib-uc-show-errors [control]="FormOffBankAcc.controls.OfficeBankAccName" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <label class="col-md-4 adins-required-label">Bank Branch</label>
+                    <div class="col-md-8">
+                        <input type="text" class="form-control" formControlName="OfficeBankAccBranch"
+                        [ngClass]="{'is-invalid' : enjiForm.submitted && FormOffBankAcc.controls.OfficeBankAccBranch.invalid}">
+                        <lib-uc-show-errors [control]="FormOffBankAcc.controls.OfficeBankAccBranch" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <label class="col-md-4 adins-required-label">Currency</label>
+                    <div class="col-md-8">
+                        <select class="form-control" formControlName="RefCurrId"
+                        [ngClass]="{'is-invalid' : enjiForm.submitted && FormOffBankAcc.controls.RefCurrId.invalid}">
+                            <option value="">Select One</option>
+                            <option *ngFor="let item of ListRefCurr" [value]="item.RefCurrId">{{item.CurrName}}</option>
+                        </select>
+                        <lib-uc-show-errors [control]="FormOffBankAcc.controls.RefCurrId" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <label class="col-md-4 adins-required-label">Account Type</label>
+                    <div class="col-md-8">
+                        <select class="form-control" formControlName="BankAccType"
+                        [ngClass]="{'is-invalid' : enjiForm.submitted && FormOffBankAcc.controls.BankAccType.invalid}">
+                            <option value="">Select One</option>
+                            <option value="BANK">BANK</option>
+                            <option value="CASH">CASH</option>
+                        </select>
+                        <lib-uc-show-errors [control]="FormOffBankAcc.controls.BankAccType" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <label class="col-md-4 adins-required-label">Account Purpose</label>
+                    <div class="col-md-8">
+                        <select class="form-control" formControlName="MrBankAccPurpose"
+                        [ngClass]="{'is-invalid' : enjiForm.submitted && FormOffBankAcc.controls.MrBankAccPurpose.invalid}">
+                            <option value="">Select One</option>
+                            <option *ngFor="let item of ListBankAccPurpose" [value]="item.MasterCode">{{item.MasterCode}}</option>
+                        </select>
+                        <lib-uc-show-errors [control]="FormOffBankAcc.controls.MrBankAccPurpose" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+                    </div>
+                </div>
+
+                <div class="form-action text-right pt-3">
+                    <button type="button" class="btn btn-raised btn-danger mr-1" (click)="BackToPaging()">Cancel</button>
+                    <button type="submit" class="btn btn-raised btn-primary">Save</button>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>

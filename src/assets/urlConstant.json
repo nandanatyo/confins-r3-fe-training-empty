@@ -992,5 +992,11 @@
     "AddVendorFundingCoy": "/v1/Vendor/AddFundingCompany",
     "EditVendorFundingCoy": "/v1/Vendor/EditFundingCompany",
     "GetTaxScheme": "/v1/TaxCalculation/GetTaxSchemeHByTaxKindAndNationality",
-    "GetMultiLangDictionary": "/v1/MultiLang/"
+    "GetMultiLangDictionary": "/v1/MultiLang/",
+    "GetAllRefBank": "x1/RefBank/GetAllRefBank",
+    "GetAllRefCurr": "x1/RefCurr/GetAllRefCurr",
+    "GetAllRefMaster": "x1/RefMaster/GetAllRefMaster",
+    "GetAllRefOffices": "x1/RefOffice/GetAllRefOffice",
+    "AddEditOfficeBankAccount": "x1/OfficeBankAccount/AddEditOfficeBankAccount",
+    "GetEditOfficeBankAccountObj": "x1/OfficeBankAccount/GetEditOfficeBankAccountObj"
 }
