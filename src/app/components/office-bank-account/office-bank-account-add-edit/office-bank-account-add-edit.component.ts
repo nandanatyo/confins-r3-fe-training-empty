@@ -67,7 +67,7 @@ export class OfficeBankAccountAddEditComponent implements OnInit {
     )
 
     if(this.OfficeBankAccId > 0){
-      this.http.post(URLConstant.GetEditOffBankAccObjabskandsad, {Id : this.OfficeBankAccId}).subscribe(
+      this.http.post(URLConstant.GetEditOffBankAccObj, {Id : this.OfficeBankAccId}).subscribe(
         (response: any) => {
           this.FormOffBankAcc.patchValue(
             {

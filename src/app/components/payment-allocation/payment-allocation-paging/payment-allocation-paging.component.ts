@@ -1,4 +1,8 @@
 import { Component, OnInit } from '@angular/core';
+import { Router } from '@angular/router';
+import { AdInsHelper } from 'app/shared/AdInsHelper';
+import { UcPagingObj } from 'app/shared/model/uc-paging-obj.model';
+import { NavigationConstant } from 'app/shared/NavigationConstant';
 
 @Component({
   selector: 'app-payment-allocation-paging',
@@ -6,21 +10,17 @@ import { Component, OnInit } from '@angular/core';
   styleUrls: ['./payment-allocation-paging.component.css']
 })
 export class PaymentAllocationPagingComponent implements OnInit {
-  pageName: string;
+  inputPagingObj: UcPagingObj = new UcPagingObj()
 
-  constructor() {
-    this.pageName = "";
-   }
+  constructor(private router: Router) { }
 
   ngOnInit(): void {
+    this.inputPagingObj._url = './assets/ucpaging/payment-allocation/searchPaymentAllocation.json',
+    this.inputPagingObj.pagingJson = './assets/ucpaging/payment-allocation/searchPaymentAllocation.json'
   }
 
-  handler = {
-    callback: ($event: any) => this.callback($event)
-  };
-
-  callback(ev: any){
-    console.log(ev)
+  Add(){
+    AdInsHelper.RedirectUrl(this.router, [NavigationConstant.PAYMENT_ALLOCATION_ADD_EDIT])
   }
 
 }

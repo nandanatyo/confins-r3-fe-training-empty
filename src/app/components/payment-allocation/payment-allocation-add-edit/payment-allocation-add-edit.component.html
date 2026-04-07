@@ -1,1 +1,66 @@
-<adins-uctemplate [pageName]="pageName" [handler]="handler"></adins-uctemplate>
+<div class="card" style="background-color: #f8fcff;">
+    <div class="card-header header-title">
+        <h1 class="card-title">{{ RefPaymentAllocId > 0 ? 'Edit' : 'Add' }} Payment Allocation</h1>
+    </div>
+
+    <div class="card-body py-3">
+        <form class="form form-horizontal" [formGroup]="FormPaymentAlloc" #enjiForm="ngForm" (ngSubmit)="FormPaymentAlloc.valid && SaveForm()">
+            
+            <lib-ucSubsection [id]="'paymentAllocId'" [title]="'Payment Allocation Information'" [panel]="'PaymentAllocInfo'"></lib-ucSubsection>
+            
+            <div class="form-body p-3" id="PaymentAllocInfo">
+                
+                <div class="form-group row">
+                    <label class="col-md-4 adins-required-label">Payment Allocation Code</label>
+                    <div class="col-md-8">
+                        <input type="text" class="form-control" formControlName="PaymentAllocCode"
+                        [ngClass]="{'is-invalid' : enjiForm.submitted && FormPaymentAlloc.controls.PaymentAllocCode.invalid}">
+                        <lib-uc-show-errors [control]="FormPaymentAlloc.controls.PaymentAllocCode" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <label class="col-md-4 adins-required-label">Payment Allocation Name</label>
+                    <div class="col-md-8">
+                        <input type="text" class="form-control" formControlName="PaymentAllocName"
+                        [ngClass]="{'is-invalid' : enjiForm.submitted && FormPaymentAlloc.controls.PaymentAllocName.invalid}">
+                        <lib-uc-show-errors [control]="FormPaymentAlloc.controls.PaymentAllocName" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <label class="col-md-4">Base COA</label>
+                    <div class="col-md-8">
+                        <input type="text" class="form-control" formControlName="BaseCoa">
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <label class="col-md-4">Is Payment Receive</label>
+                    <div class="col-md-8">
+                        <input type="checkbox" formControlName="IsPaymentReceive" class="border-primary">
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <label class="col-md-4">Is Petty Cash</label>
+                    <div class="col-md-8">
+                        <input type="checkbox" formControlName="IsPettyCash" class="border-primary">
+                    </div>
+                </div>
+
+                <div class="form-group row" *ngIf="RefPaymentAllocId > 0">
+                    <label class="col-md-4">Is Active</label>
+                    <div class="col-md-8">
+                        <input type="checkbox" formControlName="IsActive" class="border-primary">
+                    </div>
+                </div>
+
+                <div class="form-action text-right pt-3">
+                    <button type="button" class="btn btn-raised btn-danger mr-1" (click)="BackToPaging()">Cancel</button>
+                    <button type="submit" class="btn btn-raised btn-primary">Save</button>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>

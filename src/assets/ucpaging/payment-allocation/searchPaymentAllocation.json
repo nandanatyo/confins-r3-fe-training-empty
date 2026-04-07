@@ -1,0 +1,163 @@
+{
+    "title": "Payment Allocation Paging",
+    "sectioTitle": "Search Payment Allocation",
+    "exportExcel": "false",
+    "querystring": {
+        "name": "SearchPaymentAllocation"
+    },
+    "component": [
+        {
+            "type": "textbox",
+            "label": "Payment Allocation Code",
+            "name": "PAYMENT_ALLOC_CODE",
+            "id": "PaymentAllocCode",
+            "datatype": "text"
+        },
+        {
+            "type": "textbox",
+            "label": "Payment Allocation Name",
+            "name": "PAYMENT_ALLOC_NAME",
+            "id": "PaymentAllocName",
+            "datatype": "text"
+        },
+        {
+            "type": "textbox",
+            "label": "Base COA",
+            "name": "BASE_COA",
+            "id": "BaseCOA",
+            "datatype": "text"
+        },
+        {
+            "type": "dropdown",
+            "label": "Payment Receive",
+            "name": "IS_PAYMENT_RECEIVE",
+            "id": "IsPaymentReceive",
+            "datatype": "text",
+            "isSelectOne": "true",
+            "items": [
+                { "key": "Y", "value": "Yes" },
+                { "key": "N", "value": "No" }
+            ]
+        },
+        {
+            "type": "dropdown",
+            "label": "Petty Cash",
+            "name": "IS_PETTY_CASH",
+            "id": "IsPettyCash",
+            "datatype": "text",
+            "isSelectOne": "true",
+            "items": [
+                { "key": "Y", "value": "Yes" },
+                { "key": "N", "value": "No" }
+            ]
+        },
+        {
+            "type": "dropdown",
+            "label": "Is Active",
+            "name": "IS_ACTIVE",
+            "id": "IsActive",
+            "datatype": "text",
+            "isSelectOne": "true",
+            "items": [
+                { "key": "Y", "value": "Yes" },
+                { "key": "N", "value": "No" }
+            ]
+        }
+    ],
+    "headerList": [
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "PAYMENT ALLOC CODE",
+            "name": "PAYMENT_ALLOC_CODE"
+        },
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "PAYMENT ALLOC NAME",
+            "name": "PAYMENT_ALLOC_NAME"
+        },
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "BASE COA",
+            "name": "BASE_COA"
+        },
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "IS PAYMENT RECEIVE",
+            "name": "IS_PAYMENT_RECEIVE"
+        },
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "IS PETTY CASH",
+            "name": "IS_PETTY_CASH"
+        },
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "IS ACTIVE",
+            "name": "IS_ACTIVE"
+        },
+        {
+            "type": "text",
+            "position": "center",
+            "label": "ACTION",
+            "name": "Action"
+        }
+    ],
+    "bodyList": [
+        {
+            "type": "text",
+            "position": "center",
+            "property": "PaymentAllocCode"
+        },
+        {
+            "type": "text",
+            "position": "left",
+            "property": "PaymentAllocName"
+        },
+        {
+            "type": "text",
+            "position": "center",
+            "property": "BaseCOA"
+        },
+        {
+            "type": "boolean",
+            "position": "center",
+            "property": "IsPaymentReceive"
+        },
+        {
+            "type": "boolean",
+            "position": "center",
+            "property": "IsPettyCash"
+        },
+        {
+            "type": "boolean",
+            "position": "center",
+            "property": "IsActive"
+        },
+        {
+            "type": "action",
+            "position": "center",
+            "action": [
+                {
+                    "type": "edit",
+                    "path": "/payment-allocation/payment-allocation-add-edit",
+                    "param": [
+                        {
+                            "type": "PaymentAllocId",
+                            "property": "PaymentAllocId"
+                        },
+                        {
+                            "type": "mode",
+                            "property": "edit"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

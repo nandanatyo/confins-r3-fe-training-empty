@@ -998,5 +998,7 @@
     "GetAllRefMaster": "x1/RefMaster/GetAllRefMaster",
     "GetAllRefOffices": "x1/RefOffice/GetAllRefOffice",
     "AddEditOfficeBankAccount": "x1/OfficeBankAccount/AddEditOfficeBankAccount",
-    "GetEditOfficeBankAccountObj": "x1/OfficeBankAccount/GetEditOfficeBankAccountObj"
+    "GetEditOfficeBankAccountObj": "x1/OfficeBankAccount/GetEditOfficeBankAccountObj",
+    "AddEditRefPaymentAllocation": "x1/RefPaymentAllocation/AddEditRefPaymentAllocation",
+    "GetEditRefPaymentAllocation": "x1/RefPaymentAllocation/GetEditRefPaymentAllocationObj"
 }

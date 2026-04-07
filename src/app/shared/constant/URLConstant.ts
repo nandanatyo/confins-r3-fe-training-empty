@@ -1353,7 +1353,12 @@ export class URLConstant {
     public static GetAllRefMaster = this.env.LocalHostBE + urlConstant.GetAllRefMaster;
     public static GetAllRefOffices = this.env.LocalHostBE + urlConstant.GetAllRefOffices;
     public static AddEditOffBankAcc = this.env.LocalHostBE + urlConstant.AddEditOfficeBankAccount;
-    public static GetEditOffBankAccObjabskandsad = this.env.LocalHostBE + urlConstant.GetEditOfficeBankAccountObj;
+    public static GetEditOffBankAccObj = this.env.LocalHostBE + urlConstant.GetEditOfficeBankAccountObj;
+    //#endregion
+
+    //#region REF PAYMENT ALLOCATION
+    public static AddEditRefPaymentAlloc = this.env.LocalHostBE + urlConstant.AddEditRefPaymentAllocation;
+    public static GetEditRefPaymentAlloc = this.env.LocalHostBE + urlConstant.GetEditRefPaymentAllocation;
     //#endregion
 
     // MULTILANG
