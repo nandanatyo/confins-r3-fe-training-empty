@@ -9,7 +9,7 @@ import { NGXToastrService } from "app/shared/services/toastr.service";
 @Component({
   selector: "app-add-other-transaction",
   templateUrl: "./add-other-transaction.component.html",
-  styleUrls: ["./add-other-transaction.component.css"],
+  styleUrls: [],
 })
 export class AddOtherTransactionComponent implements OnInit {
   TransactionTypes: any[] = [
