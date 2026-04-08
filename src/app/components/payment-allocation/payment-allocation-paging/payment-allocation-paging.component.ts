@@ -22,13 +22,13 @@ export class PaymentAllocationPagingComponent implements OnInit {
       this.inputPagingObj.pagingJson = "./assets/ucpaging/payment-allocation/searchPaymentAllocation.json";
     }
   
-    // Handler = {
-    //   callback: ($event) => this.Callback($event),
-    // };
+    Handler = {
+      callback: ($event) => this.Callback($event),
+    };
   
-    // Callback(ev) {
-    //   console.log(this.PageName + " " + ev);
-    // }
+    Callback(ev) {
+      console.log(this.PageName + " " + ev);
+    }
   
     Add(){
       AdInsHelper.RedirectUrl(this.router, [NavigationConstant.PA_ADD_EDIT]);

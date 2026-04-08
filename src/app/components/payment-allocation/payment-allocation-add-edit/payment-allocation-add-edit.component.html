@@ -1,1 +1,139 @@
-<adins-uctemplate [pageName]="PageName" [handler]="Handler"></adins-uctemplate>
+<!-- <adins-uctemplate [pageName]="PageName" [handler]="Handler"></adins-uctemplate> -->
+<div class="card" style="background-color: #f8fcff">
+  <div
+    class="card-header header-title d-flex justify-content-between align-items-center"
+  >
+    <h1 class="card-title">
+      Payment Allocation {{ IsEdit == true ? "Edit" : "Add" }}
+    </h1>
+    <div>
+      <button
+        type="submit"
+        class="btn btn-primary mr-4"
+        style="color: white !important"
+        form="Form"
+        (click)="Add()"
+      >
+        Save
+      </button>
+      <button
+        type="button"
+        class="btn btn-danger mr-4"
+        style="color: white !important"
+        (click)="Return()"
+      >
+        Cancel
+      </button>
+    </div>
+  </div>
+
+  <div class="card-body py-3">
+    <form
+      class="form form-horizontal"
+      [formGroup]="Form"
+      #enjiForm="ngForm"
+      (ngSubmit)="Add()"
+    >
+      <lib-ucSubsection
+        [id]="'PaymentAllocationAddEditId'"
+        [title]="IsEdit == true ? 'Edit' : 'Add'"
+        [panel]="IsEdit == true ? 'Edit' : 'Add'"
+      ></lib-ucSubsection>
+
+      <div class="form-body p-3" id="Add">
+        <div class="col-md-12">
+          <div class="form-group row">
+            <label class="col-md-6 adins-required-label"
+              >Payment Allocation Code</label
+            >
+            <div class="col-md-6">
+              <input
+                type="text"
+                class="form-control"
+                formControlName="AllocationCode"
+                name="AllocationCode"
+                [ngClass]="{
+                  'is-invalid':
+                    enjiForm.submitted && Form.controls.AllocationCode.invalid
+                }"
+              />
+              <lib-uc-show-errors
+                [control]="Form.controls.AllocationCode"
+                [submit]="enjiForm.submitted"
+              ></lib-uc-show-errors>
+            </div>
+          </div>
+
+          <div class="form-group row">
+            <label class="col-md-6 adins-required-label">Allocation Name</label>
+            <div class="col-md-6">
+              <input
+                type="text"
+                class="form-control"
+                formControlName="AllocationName"
+                name="AllocationName"
+                [ngClass]="{
+                  'is-invalid':
+                    enjiForm.submitted && Form.controls.AllocationName.invalid
+                }"
+              />
+              <lib-uc-show-errors
+                [control]="Form.controls.AllocationName"
+                [submit]="enjiForm.submitted"
+              ></lib-uc-show-errors>
+            </div>
+          </div>
+
+          <div class="form-group row">
+            <label class="col-md-6">Base COA</label>
+            <div class="col-md-6">
+              <input
+                type="text"
+                class="form-control"
+                formControlName="BaseCoa"
+                name="ReferenceNo"
+                [ngClass]="{
+                  'is-invalid':
+                    enjiForm.submitted && Form.controls.BaseCoa.invalid
+                }"
+              />
+            </div>
+          </div>
+
+          <div class="form-group row">
+            <label class="col-md-6">Payment Receive</label>
+            <div class="col-md-6">
+              <input
+                type="checkbox"
+                formControlName="PaymentReceive"
+                class="border-primary"
+              />
+            </div>
+          </div>
+
+          <div class="form-group row">
+            <label class="col-md-6">Petty Cash</label>
+            <div class="col-md-6">
+              <input
+                type="checkbox"
+                formControlName="PettyCash"
+                class="border-primary"
+              />
+            </div>
+          </div>
+
+          <div class="form-group row" *ngIf="IsEdit == true">
+            <label class="col-md-6">Active</label>
+            <div class="col-md-6">
+              <input
+                type="checkbox"
+                formControlName="Active"
+                class="border-primary"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </form>
+  </div>
+</div>

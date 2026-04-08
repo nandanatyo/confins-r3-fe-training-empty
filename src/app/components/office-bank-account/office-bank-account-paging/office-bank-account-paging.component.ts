@@ -22,13 +22,13 @@ export class OfficeBankAccountPagingComponent implements OnInit {
     this.inputPagingObj.pagingJson = "./assets/ucpaging/office-bank-account/searchOfficeBankAccount.json";
   }
 
-  // Handler = {
-  //   callback: ($event) => this.Callback($event),
-  // };
+  Handler = {
+    callback: ($event) => this.Callback($event),
+  };
 
-  // Callback(ev) {
-  //   console.log(this.PageName + " " + ev);
-  // }
+  Callback(ev) {
+    console.log(this.PageName + " " + ev);
+  }
 
   Add(){
     AdInsHelper.RedirectUrl(this.router, [NavigationConstant.OBA_ADD_EDIT]);

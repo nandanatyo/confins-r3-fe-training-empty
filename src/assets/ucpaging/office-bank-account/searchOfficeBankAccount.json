@@ -53,6 +53,7 @@
             "name": "ref_bank_id",
             "id": "RefBank",
             "isSelectOne": "false",
+            "ddlType": "all",
             "value": "",
             "items": []
         },
@@ -62,6 +63,7 @@
             "name": "ref_curr_id",
             "id": "RefCurr",
             "isSelectOne": "false",
+            "ddlType": "all",
             "value": "",
             "items": []
         },
@@ -71,6 +73,7 @@
             "name": "master_code",
             "id": "AccountPurpose",
             "isSelectOne": "false",
+            "ddlType": "all",
             "value": "",
             "items": [],
             "datatype": "text"
@@ -81,6 +84,7 @@
             "name": "bank_acc_type",
             "id": "AccountType",
             "isSelectOne": "false",
+            "ddlType": "all",
             "value": "",
             "items": [
                 {

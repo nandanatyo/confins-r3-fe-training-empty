@@ -995,5 +995,7 @@
     "GetMultiLangDictionary": "/v1/MultiLang/",
     "AddOtherTransaction": "/v1/OthTrx/AddOtherTransaction",
     "GetRefOfficeDropdown": "/v1/RefOffice/GetRefOfficeDropdown",
-    "GetOfficeBankAccDropdown": "/v1/OfficeBankAcc/GetOfficeBankAccDropdown"
+    "GetOfficeBankAccDropdown": "/v1/OfficeBankAcc/GetOfficeBankAccDropdown",
+    "GetRefPaymentAlloc": "/v1/RefPaymentAlloc/GetRefPaymentAlloc",
+    "AddEditPaymentAlloc": "/v1/RefPaymentAlloc/AddEditRefPaymentAlloc"
 }

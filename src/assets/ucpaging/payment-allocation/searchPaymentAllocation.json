@@ -150,8 +150,8 @@
             "property": "PettyCash"
         },
         {
-            "type": "center",
-            "position": "left",
+            "type": "text",
+            "position": "center",
             "property": "IsActive"
         },
         {
