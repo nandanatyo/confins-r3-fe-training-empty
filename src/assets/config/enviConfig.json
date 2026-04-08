@@ -30,7 +30,7 @@
   "dmsURL": "https://kfx-svr/LITEDMS_POC/LiteDMS/pageconfins.aspx",
   "WFThingsToDoUrl": "https://r3impl-appsvr.ad-ins.com/WORKFLOW_OPL/",
   "IseUseNotification": "1",
-  "PagesURL": "http://template-editor.ad-ins.com:3590/",
+  "PagesURL": "http://192.168.4.97:8003/",
   "PDCUrl": "https://r3app-server.ad-ins.com/PDC",
   "amsR3Web": "https://r3web-server.ad-ins.com/AMS",
   "assetR3Web": "https://r3web-server.ad-ins.com/AMS_ASSET",
