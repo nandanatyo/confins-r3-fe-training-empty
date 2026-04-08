@@ -1361,6 +1361,11 @@ export class URLConstant {
     public static GetEditRefPaymentAlloc = this.env.LocalHostBE + urlConstant.GetEditRefPaymentAllocation;
     //#endregion
 
+    //#region OTH TRX
+    public static AddOthTrx = this.env.LocalHostBE + urlConstant.AddOthTrx;
+    public static GetAllOfficeBankAccountType = this.env.LocalHostBE + urlConstant.GetAllOfficeBankAccountType;
+    //#endregion
+
     // MULTILANG
     public static GetMultiLangDictionary = this.env.FoundationR3Url + urlConstant.GetMultiLangDictionary;
 }

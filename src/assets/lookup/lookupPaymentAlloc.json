@@ -1,0 +1,66 @@
+{
+    "title": "Lookup Payment Allocation",
+    "sectionTitle": "Search",
+    "component": [
+        {
+            "type": "textbox",
+            "name": "PAYMENT_ALLOC_CODE",
+            "id": "PaymentAllocCode",
+            "value": "",
+            "label": "Payment Allocation Code"
+        },
+        {
+            "type": "textbox",
+            "name": "PAYMENT_ALLOC_NAME",
+            "id": "PaymentAllocName",
+            "value": "",
+            "label": "Payment Allocation Name"
+        }
+    ],
+    "headerList": [
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "Payment Allocation Code",
+            "name": "PAYMENT_ALLOC_CODE"
+        },
+        {
+            "type": "sort",
+            "position": "left",
+            "label": "Payment Allocation Name",
+            "name": "PAYMENT_ALLOC_NAME"
+        },
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "select"
+        }
+    ],
+    "bodyList": [
+        {
+            "type": "text",
+            "position": "center",
+            "property": "PaymentAllocCode"
+        },
+        {
+            "type": "text",
+            "position": "left",
+            "property": "PaymentAllocName"
+        },
+        {
+            "type": "action",
+            "position": "center",
+            "action": [
+                {
+                    "type": "select",
+                    "property": "RefPaymentAllocId"
+                }
+            ]
+        }
+    ],
+    "querystring": {
+        "name" : "SearchPaymentAllocation"
+    },
+    "propertyId": "RefPaymentAllocId",
+    "propertyName": "PaymentAllocName"
+}

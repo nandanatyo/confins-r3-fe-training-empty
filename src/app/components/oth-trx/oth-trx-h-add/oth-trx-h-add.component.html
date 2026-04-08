@@ -1,1 +1,111 @@
-<adins-uctemplate [pageName]="pageName" [handler]="handler"></adins-uctemplate>
+<div class="card" style="background-color: #f8fcff;">
+    
+    <!-- HEADER -->
+    <div class="card-header header-title d-flex justify-content-between align-items-center">
+        <h1 class="card-title">OTHER TRANSACTION</h1>
+        <button type="button" class="btn btn-raised btn-danger mr-1" (click)="Next()">Next</button>
+    </div>
+
+    <div class="card-body py-3">
+        <form class="form form-horizontal"
+              [formGroup]="FormOthTrxH"
+              #enjiForm="ngForm"
+              (ngSubmit)="FormOthTrxH.valid && Next()">
+
+            <!-- SUBSECTION -->
+            <lib-ucSubsection 
+                [id]="'formOthTrxH'" 
+                [title]="'Transaction Info'" 
+                [panel]="'OthTrxHPanel'">
+            </lib-ucSubsection>
+
+            <div class="form-body p-3" id="OthTrxHPanel">
+
+                <!-- Transaction Type -->
+                <div class="form-group row">
+                    <label class="col-md-4 adins-required-label">Transaction Type</label>
+                    <div class="col-md-8">
+                        <select class="form-control" formControlName="OthTrxTypeCode"
+                        [ngClass]="{'is-invalid' : enjiForm.submitted && FormOthTrxH.controls.OthTrxTypeCode.invalid}">
+                            <option value="">Select One</option>
+                            <option value="OTH_DISB">Other Disburse</option>
+                            <option value="OTH_RCV">Other Receive</option>
+                        </select>
+                        <lib-uc-show-errors [control]="FormOthTrxH.controls.OthTrxTypeCode" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+                    </div>
+                </div>
+
+                <!-- Way of Payment -->
+                <div class="form-group row">
+                    <label class="col-md-4 adins-required-label">Way of Payment</label>
+                    <div class="col-md-8">
+                        <select class="form-control" formControlName="RefWopCode"
+                        [ngClass]="{'is-invalid' : enjiForm.submitted && FormOthTrxH.controls.RefWopCode.invalid}">
+                            <option value="">Select One</option>
+                            <option value="BANK">Bank</option>
+                            <option value="CASH">Cash</option>
+                        </select>
+                        <lib-uc-show-errors [control]="FormOthTrxH.controls.RefWopCode" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+                    </div>
+                </div>
+
+                <!-- Office Bank Account -->
+                <div class="form-group row">
+                    <label class="col-md-4 adins-required-label">Office Bank Account</label>
+                    <div class="col-md-8">
+                        <select class="form-control" formControlName="OfficeBankAccId"
+                        [ngClass]="{'is-invalid' : enjiForm.submitted && FormOthTrxH.controls.OfficeBankAccId.invalid}">
+                            <option value="">Select One</option>
+
+                            <option *ngFor="let item of filteredBankAccounts"
+                                    [value]="item.OfficeBankAccId">
+                                {{item.OfficeBankAccName}}
+                            </option>
+
+                        </select>
+                        <lib-uc-show-errors [control]="FormOthTrxH.controls.OfficeBankAccId" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+                    </div>
+                </div>
+
+                <!-- Amount -->
+                <div class="form-group row">
+                    <label class="col-md-4 adins-required-label">Transaction Amount</label>
+                    <div class="col-md-8">
+                        <input type="number" class="form-control" formControlName="OthTrxAmt"
+                        [ngClass]="{'is-invalid' : enjiForm.submitted && FormOthTrxH.controls.OthTrxAmt.invalid}">
+                        <lib-uc-show-errors [control]="FormOthTrxH.controls.OthTrxAmt" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+                    </div>
+                </div>
+
+                <!-- Value Date -->
+                <div class="form-group row">
+                    <label class="col-md-4 adins-required-label">Value Date</label>
+                    <div class="col-md-8">
+                        <input type="date" class="form-control" formControlName="ValueDate"
+                        [ngClass]="{'is-invalid' : enjiForm.submitted && FormOthTrxH.controls.ValueDate.invalid}">
+                        <lib-uc-show-errors [control]="FormOthTrxH.controls.ValueDate" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+                    </div>
+                </div>
+
+                <!-- Reference -->
+                <div class="form-group row">
+                    <label class="col-md-4 adins-required-label">Reference No</label>
+                    <div class="col-md-8">
+                        <input type="text" class="form-control" formControlName="RefNo"
+                        [ngClass]="{'is-invalid' : enjiForm.submitted && FormOthTrxH.controls.RefNo.invalid}">
+                        <lib-uc-show-errors [control]="FormOthTrxH.controls.RefNo" [submit]="enjiForm.submitted"></lib-uc-show-errors>
+                    </div>
+                </div>
+
+                <!-- Notes -->
+                <div class="form-group row">
+                    <label class="col-md-4">Notes</label>
+                    <div class="col-md-8">
+                        <textarea class="form-control" formControlName="Notes"></textarea>
+                    </div>
+                </div>
+
+            </div>
+        </form>
+    </div>
+</div>

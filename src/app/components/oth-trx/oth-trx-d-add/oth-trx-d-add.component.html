@@ -1,1 +1,119 @@
-<adins-uctemplate [pageName]="pageName" [handler]="handler"></adins-uctemplate>
+<div class="card" style="background-color: #f8fcff;">
+
+  <!-- HEADER -->
+  <div class="card-header header-title d-flex justify-content-between align-items-center">
+    <h1 class="card-title">OTHER TRANSACTION</h1>
+    <div>
+      <button type="button" class="btn btn-raised btn-danger mr-1" (click)="Submit()">Submit</button>
+      <button type="button" class="btn btn-raised btn-danger mr-1" (click)="Back()">Cancel</button>
+    </div>
+  </div>
+
+  <div class="card-body py-3">
+
+    <!-- TRANSACTION INFO (READ ONLY) -->
+    <lib-ucSubsection [id]="'info'" [title]="'Transaction Info'" [panel]="'panelInfo'"></lib-ucSubsection>
+
+    <div class="form-body p-3" id="panelInfo">
+      <div class="row">
+        <div class="col-md-6">
+          <p><b>Transaction Type:</b> {{model.OthTrxTypeCode}}</p>
+          <p><b>Office Bank Account:</b> {{model.OfficeBankAccId}}</p>
+          <p><b>Reference No:</b> {{model.RefNo}}</p>
+          <p><b>Transaction Amount:</b> {{model.OthTrxAmt | number}}</p>
+        </div>
+
+        <div class="col-md-6">
+          <p><b>Way of Payment:</b> {{model.RefWopCode}}</p>
+          <p><b>Value Date:</b> {{model.ValueDate | date}}</p>
+          <p><b>Notes:</b> {{model.Notes}}</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- DETAIL -->
+    <lib-ucSubsection [id]="'detail'" [title]="'Transaction Detail'" [panel]="'panelDetail'"></lib-ucSubsection>
+    <div class="form-body" p-3 id="panelDetail">
+      <!-- BUTTON ADD -->
+      <div class="form-action text-right pt-3">
+        <button type="button" class="btn btn-raised btn-primary" (click)="AddDetail()">
+          Add Detail
+        </button>
+      </div>
+
+      <div *ngIf="GetDetailList.length" [formGroup]="FormOthTrxD">
+        <table class="table table-striped">
+
+          <thead style="background-color: #EEF8FF;">
+            <tr>
+              <th class="col-md-2">Office Name</th>
+              <th class="col-md-2">Allocation</th>
+              <th class="col-md-3">Description</th>
+              <th class="col-md-2">Amount</th>
+              <th class="col-md-1">Action</th>
+            </tr>
+          </thead>
+
+          <tbody formArrayName="DetailList">
+            <tr *ngFor="let item of GetDetailList.controls; let i = index">
+              <ng-container [formGroupName]="i">
+
+                <!-- OFFICE -->
+                <td>
+                  <select class="form-control" formControlName="RefOfficeId">
+                    <option value="">Select One</option>
+                    <option *ngFor="let office of ListRefOffice" [value]="office.RefOfficeId">
+                      {{office.OfficeName}}
+                    </option>
+                  </select>
+                </td>
+
+                <!-- ALLOCATION -->
+                <td class="d-flex">
+                  <input type="text" class="form-control" formControlName="AllocationName" readonly>
+
+                  <!-- LOOKUP -->
+                  <lib-uclookupgeneric
+                    [lookupInput]="lookupInput"
+                    [parentForm]="FormOthTrxD"
+                    [identifier]="'lookupPaymentAlloc'"
+                    (lookup)="onSelectAllocation($event, i)"
+                    [enjiForm]="enjiForm">
+                  </lib-uclookupgeneric>
+                </td>
+
+                <!-- DESCRIPTION -->
+                <td>
+                  <input type="text" class="form-control" formControlName="Description">
+                </td>
+
+                <!-- AMOUNT -->
+                <td>
+                  <input type="number" class="form-control" formControlName="Amount"
+                        (change)="calculateTotal()">
+                </td>
+
+                <!-- DELETE -->
+                <td class="align-middle">
+                  <a class="danger" (click)="DeleteFormArray(i)">
+                    <i class="ft-medium-3 ft-trash-2"></i>
+                  </a>
+                </td>
+
+              </ng-container>
+            </tr>
+
+            <!-- TOTAL -->
+            <tr>
+              <td colspan="3" class="text-right"><b>Total</b></td>
+              <td><b>{{totalAmount | number}}</b></td>
+              <td></td>
+            </tr>
+
+          </tbody>
+
+        </table>
+      </div>
+    </div>
+  </div>
+</div>

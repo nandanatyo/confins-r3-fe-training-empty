@@ -1000,5 +1000,7 @@
     "AddEditOfficeBankAccount": "x1/OfficeBankAccount/AddEditOfficeBankAccount",
     "GetEditOfficeBankAccountObj": "x1/OfficeBankAccount/GetEditOfficeBankAccountObj",
     "AddEditRefPaymentAllocation": "x1/RefPaymentAllocation/AddEditRefPaymentAllocation",
-    "GetEditRefPaymentAllocation": "x1/RefPaymentAllocation/GetEditRefPaymentAllocationObj"
+    "GetEditRefPaymentAllocation": "x1/RefPaymentAllocation/GetEditRefPaymentAllocationObj",
+    "AddOthTrx": "x1/OthTrx/AddOthTrx",
+    "GetAllOfficeBankAccountType": "x1/OfficeBankAccount/GetAllOfficeBankAccountType"
 }
