@@ -490,8 +490,11 @@ export class NavigationConstant {
     //#endregiom
 
     public static OBA_PAGING = "/" + PathConstant.OBA + "/" + PathConstant.PAGING;
+    public static OBA_ADD_EDIT = "/" + PathConstant.OBA + "/" + PathConstant.ADD_EDIT;
     public static PA_PAGING = "/" + PathConstant.PA + "/" + PathConstant.PAGING;
+    public static PA_ADD_EDIT = "/" + PathConstant.PA + "/" + PathConstant.ADD_EDIT;
     public static OT_PAGING = "/" + PathConstant.OT + "/" + PathConstant.ADD;
 
     public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
+
 }

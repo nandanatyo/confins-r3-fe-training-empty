@@ -5,6 +5,7 @@ import { PaymentAllocationRoutingModule } from './payment-allocation-routing.mod
 import { PaymentAllocationPagingComponent } from './payment-allocation-paging/payment-allocation-paging.component';
 import { PaymentAllocationAddEditComponent } from './payment-allocation-add-edit/payment-allocation-add-edit.component';
 import { UcTemplateModule } from '@adins/uctemplate';
+import { UcpagingModule } from '@adins/ucpaging';
 
 
 @NgModule({
@@ -15,7 +16,8 @@ import { UcTemplateModule } from '@adins/uctemplate';
   imports: [
     CommonModule,
     PaymentAllocationRoutingModule,
-    UcTemplateModule
+    UcTemplateModule,
+    UcpagingModule
   ]
 })
 export class PaymentAllocationModule { }

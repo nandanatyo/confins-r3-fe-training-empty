@@ -1,0 +1,174 @@
+{
+    "title": "Search",
+    "component": [
+        {
+            "type": "textbox",
+            "label": "Payment Allocation Code",
+            "name": "payment_alloc_code",
+            "id": "AllocationCode",
+            "datatype": "text"
+        },
+        {
+            "type": "textbox",
+            "label": "Base COA",
+            "name": "base_coa",
+            "id": "BaseCoa",
+            "datatype": "text"
+        },
+        {
+            "type": "dropdown",
+            "label": "Petty Cash",
+            "name": "is_petty_cash",
+            "id": "",
+            "ddlType": "all",
+            "value": "",
+            "items": [
+                {
+                    "key": "Y",
+                    "value": "Yes"
+                },
+                {
+                    "key": "N",
+                    "value": "No"
+                }
+            ]
+        },
+        {
+            "type": "textbox",
+            "label": "Payment Allocation Name",
+            "name": "payment_allocation_name",
+            "id": "PaymentAllocationName",
+            "datatype": "text"
+        },
+        {
+            "type": "dropdown",
+            "label": "Payment Receive",
+            "name": "is_payment_receive",
+            "id": "",
+            "ddlType": "all",
+            "value": "",
+            "items": [
+                {
+                    "key": "Y",
+                    "value": "Yes"
+                },
+                {
+                    "key": "N",
+                    "value": "No"
+                }
+            ]
+        },
+        {
+            "type": "dropdown",
+            "label": "Active",
+            "name": "is_active",
+            "id": "",
+            "ddlType": "all",
+            "value": "",
+            "items": [
+                {
+                    "key": "Y",
+                    "value": "Yes"
+                },
+                {
+                    "key": "N",
+                    "value": "No"
+                }
+            ]
+        }
+    ],
+    "querystring": {
+        "name": "SearchPaymentAllocation"
+    },
+    "headerList": [
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "ALLOCATION CODE",
+            "name": "payment_alloc_code"
+        },
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "ALLOCATION NAME",
+            "name": "payment_allocation_name"
+        },
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "BASE COA",
+            "name": "base_coa"
+        },
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "PAYMENT_RECEIVE",
+            "name": "is_payment_receive"
+        },
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "PETTY CASH",
+            "name": "is_petty_cash"
+        },
+        {
+            "type": "label",
+            "position": "center",
+            "label": "ACTIVE",
+            "name": "is_active"
+        },
+        {
+            "type": "label",
+            "position": "center",
+            "label": "ACTION"
+        }
+    ],
+    "bodyList": [
+        {
+            "type": "text",
+            "position": "center",
+            "property": "AllocationCode"
+        },
+        {
+            "type": "text",
+            "position": "left",
+            "property": "AllocationName"
+        },
+        {
+            "type": "text",
+            "position": "left",
+            "property": "BaseCoa"
+        },
+        {
+            "type": "text",
+            "position": "center",
+            "property": "PaymentReceive"
+        },
+        {
+            "type": "text",
+            "position": "center",
+            "property": "PettyCash"
+        },
+        {
+            "type": "center",
+            "position": "left",
+            "property": "IsActive"
+        },
+        {
+            "type": "action",
+            "position": "center",
+            "action": [
+                {
+                    "type": "edit",
+                    "path": "/PaymentAllocation/AddEdit",
+                    "param": [
+                        {
+                            "type": "AllocationId",
+                            "property": "AllocationId"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

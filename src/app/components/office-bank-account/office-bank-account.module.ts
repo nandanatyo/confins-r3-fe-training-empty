@@ -4,6 +4,7 @@ import { OfficeBankAccountPagingComponent } from './office-bank-account-paging/o
 import { OfficeBankAccountAddEditComponent } from './office-bank-account-add-edit/office-bank-account-add-edit.component';
 import { UcTemplateModule } from '@adins/uctemplate';
 import { OfficeBankAccountRoutingModule } from './office-bank-account-routing.module';
+import { UcpagingModule } from '@adins/ucpaging';
 
 
 
@@ -15,7 +16,8 @@ import { OfficeBankAccountRoutingModule } from './office-bank-account-routing.mo
   imports: [
     OfficeBankAccountRoutingModule,
     CommonModule,
-    UcTemplateModule
+    UcTemplateModule,
+    UcpagingModule
   ]
 })
 export class OfficeBankAccountModule { }

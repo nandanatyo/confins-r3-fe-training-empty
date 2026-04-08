@@ -1,0 +1,213 @@
+{
+    "title": "Search",
+    "component": [
+        {
+            "type": "dropdown",
+            "label": "Office",
+            "name": "ref_office_id",
+            "id": "RefOfficeId",
+            "isSelectOne": "false",
+            "ddlType": "all",
+            "value": "",
+            "datatype": "text",
+            "items": [],
+            "isFromURL": true,
+            "url": "",
+            "path": "/v1/RefOffice/GetRefOfficeDropdown",
+            "itemsUrl": [],
+            "environment": "LocalHostBE",
+            "criteriaPropValue": "RefOfficeId",
+            "criteriaPropName": "OfficeName"
+        },
+        {
+            "type": "textbox",
+            "label": "Bank Account Code",
+            "name": "office_bank_acc_code",
+            "id": "AccountCode",
+            "datatype": "text"
+        },
+        {
+            "type": "textbox",
+            "label": "Bank Account Branch",
+            "name": "office_bank_acc_branch",
+            "id": "BankBranch",
+            "datatype": "text"
+        },
+        {
+            "type": "textbox",
+            "label": "Bank Account Name",
+            "name": "office_bank_acc_name",
+            "id": "AccountName",
+            "datatype": "text"
+        },
+        {
+            "type": "textbox",
+            "label": "Bank Account No",
+            "name": "office_bank_acc_no",
+            "id": "Account",
+            "datatype": "text"
+        },
+        {
+            "type": "dropdown",
+            "label": "Bank Name",
+            "name": "ref_bank_id",
+            "id": "RefBank",
+            "isSelectOne": "false",
+            "value": "",
+            "items": []
+        },
+        {
+            "type": "dropdown",
+            "label": "Currency",
+            "name": "ref_curr_id",
+            "id": "RefCurr",
+            "isSelectOne": "false",
+            "value": "",
+            "items": []
+        },
+        {
+            "type": "dropdown",
+            "label": "Bank Account Purpose",
+            "name": "master_code",
+            "id": "AccountPurpose",
+            "isSelectOne": "false",
+            "value": "",
+            "items": [],
+            "datatype": "text"
+        },
+        {
+            "type": "dropdown",
+            "label": "Bank Account Type",
+            "name": "bank_acc_type",
+            "id": "AccountType",
+            "isSelectOne": "false",
+            "value": "",
+            "items": [
+                {
+                    "key": "BANK",
+                    "value": "BANK"
+                },
+                {
+                    "key": "CASH",
+                    "value": "CASH"
+                }
+            ]
+        }
+    ],
+    "querystring": {
+        "name": "SearchOfficeBankAccount"
+    },
+    "headerList": [
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "OFFICE NAME",
+            "name": "office_name"
+        },
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "ACCOUNT CODE",
+            "name": "office_bank_acc_code"
+        },
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "ACCOUNT NO",
+            "name": "office_bank_acc_no"
+        },
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "ACCOUNT NAME",
+            "name": "office_bank_acc_name"
+        },
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "BANK BRANCH",
+            "name": "office_bank_acc_branch"
+        },
+        {
+            "type": "label",
+            "position": "center",
+            "label": "BANK NAME",
+            "name": "bank_name"
+        },
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "ACCOUNT PURPOSE",
+            "name": "master_code"
+        },
+        {
+            "type": "sort",
+            "position": "center",
+            "label": "ACCOUNT TYPE",
+            "name": "bank_acc_type"
+        },
+        {
+            "type": "label",
+            "position": "center",
+            "label": "ACTION"
+        }
+    ],
+    "bodyList": [
+        {
+            "type": "text",
+            "position": "left",
+            "property": "OfficeName"
+        },
+        {
+            "type": "text",
+            "position": "center",
+            "property": "AccountCode"
+        },
+        {
+            "type": "text",
+            "position": "center",
+            "property": "Account"
+        },
+        {
+            "type": "text",
+            "position": "center",
+            "property": "AccountName"
+        },
+        {
+            "type": "text",
+            "position": "left",
+            "property": "BankBranch"
+        },
+        {
+            "type": "text",
+            "position": "left",
+            "property": "BankName"
+        },
+        {
+            "type": "text",
+            "position": "left",
+            "property": "AccountPurpose"
+        },
+        {
+            "type": "text",
+            "position": "left",
+            "property": "AccountType"
+        },
+        {
+            "type": "action",
+            "position": "center",
+            "action": [
+                {
+                    "type": "edit",
+                    "path": "/OfficeBankAccount/AddEdit",
+                    "param": [
+                        {
+                            "type": "OfficeBankId",
+                            "property": "OfficeBankId"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
