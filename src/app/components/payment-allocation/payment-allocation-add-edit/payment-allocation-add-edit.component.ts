@@ -34,6 +34,7 @@ export class PaymentAllocationAddEditComponent implements OnInit {
   }
 
   ngOnInit(): void {
+    console.log("Id: " + this.RefPaymentAllocId)
     if (this.RefPaymentAllocId > 0) {
       this.http.post(URLConstant.GetEditRefPaymentAlloc, { Id: this.RefPaymentAllocId }).subscribe(
         (response: any) => {

@@ -102,10 +102,10 @@
             "name": "IS_ACTIVE"
         },
         {
-            "type": "text",
+            "type": "sort",
             "position": "center",
             "label": "ACTION",
-            "name": "Action"
+            "name": "Edit"
         }
     ],
     "bodyList": [
@@ -125,17 +125,17 @@
             "property": "BaseCOA"
         },
         {
-            "type": "boolean",
+            "type": "text",
             "position": "center",
             "property": "IsPaymentReceive"
         },
         {
-            "type": "boolean",
+            "type": "text",
             "position": "center",
             "property": "IsPettyCash"
         },
         {
-            "type": "boolean",
+            "type": "text",
             "position": "center",
             "property": "IsActive"
         },
@@ -148,8 +148,8 @@
                     "path": "/payment-allocation/payment-allocation-add-edit",
                     "param": [
                         {
-                            "type": "PaymentAllocId",
-                            "property": "PaymentAllocId"
+                            "type": "RefPaymentAllocId",
+                            "property": "RefPaymentAllocId"
                         },
                         {
                             "type": "mode",
