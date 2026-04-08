@@ -43,7 +43,7 @@ export class DetailAddOtherTransactionComponent implements OnInit {
     this.http
       .post(URLConstant.GetRefOfficeDropdown, null)
       .subscribe((res: any) => {
-        this.Offices = res.DropdownRefOffice;
+        this.Offices = res;
       });
     const nav = this.router.getCurrentNavigation();
     this.PrevData = nav?.extras.state?.data;

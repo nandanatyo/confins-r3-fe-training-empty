@@ -997,5 +997,10 @@
     "GetRefOfficeDropdown": "/v1/RefOffice/GetRefOfficeDropdown",
     "GetOfficeBankAccDropdown": "/v1/OfficeBankAcc/GetOfficeBankAccDropdown",
     "GetRefPaymentAlloc": "/v1/RefPaymentAlloc/GetRefPaymentAlloc",
-    "AddEditPaymentAlloc": "/v1/RefPaymentAlloc/AddEditRefPaymentAlloc"
+    "AddEditPaymentAlloc": "/v1/RefPaymentAlloc/AddEditRefPaymentAlloc",
+    "GetRefBankDropdown": "/v1/RefBank/GetRefBankDropdown",
+    "GetRefCurrDropdown": "/v1/RefCurr/GetRefCurrDropdown",
+    "GetRefMasterDropdown": "/v1/RefMaster/GetRefMasterDropdown",
+    "GetOfficeBankAcc": "/v1/OfficeBankAcc/GetOfficeBankAcc",
+    "AddEditOfficeBankAcc": "/v1/OfficeBankAcc/AddEditOfficeBankAcc"
 }

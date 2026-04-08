@@ -1355,5 +1355,10 @@ export class URLConstant {
     public static AddEditPaymentAlloc = this.env.LocalHostBE + urlConstant.AddEditPaymentAlloc;
     public static AddOtherTransaction = this.env.LocalHostBE + urlConstant.AddOtherTransaction;
     public static GetRefOfficeDropdown = this.env.LocalHostBE + urlConstant.GetRefOfficeDropdown;
+    public static GetRefCurrDropdown = this.env.LocalHostBE + urlConstant.GetRefCurrDropdown;
+    public static GetRefBankDropdown = this.env.LocalHostBE + urlConstant.GetRefBankDropdown;
+    public static GetRefMasterDropdown = this.env.LocalHostBE + urlConstant.GetRefMasterDropdown;
     public static GetOfficeBankAccDropdown = this.env.LocalHostBE + urlConstant.GetOfficeBankAccDropdown;
+    public static GetOfficeBankAcc = this.env.LocalHostBE + urlConstant.GetOfficeBankAcc;
+    public static AddEditOfficeBankAcc = this.env.LocalHostBE + urlConstant.AddEditOfficeBankAcc;
 }
