@@ -33,87 +33,87 @@
 
     <!-- DETAIL -->
     <lib-ucSubsection [id]="'detail'" [title]="'Transaction Detail'" [panel]="'panelDetail'"></lib-ucSubsection>
-    <div class="form-body" p-3 id="panelDetail">
-      <!-- BUTTON ADD -->
-      <div class="form-action text-right pt-3">
-        <button type="button" class="btn btn-raised btn-primary" (click)="AddDetail()">
-          Add Detail
-        </button>
-      </div>
 
-      <div *ngIf="GetDetailList.length" [formGroup]="FormOthTrxD">
-        <table class="table table-striped">
+    <div class="form-body p-3" id="panelDetail">
 
-          <thead style="background-color: #EEF8FF;">
-            <tr>
-              <th class="col-md-2">Office Name</th>
-              <th class="col-md-2">Allocation</th>
-              <th class="col-md-3">Description</th>
-              <th class="col-md-2">Amount</th>
-              <th class="col-md-1">Action</th>
-            </tr>
-          </thead>
+      <form [formGroup]="formDetail" #enjiForm="ngForm">
 
-          <tbody formArrayName="DetailList">
-            <tr *ngFor="let item of GetDetailList.controls; let i = index">
-              <ng-container [formGroupName]="i">
-
-                <!-- OFFICE -->
-                <td>
-                  <select class="form-control" formControlName="RefOfficeId">
-                    <option value="">Select One</option>
-                    <option *ngFor="let office of ListRefOffice" [value]="office.RefOfficeId">
-                      {{office.OfficeName}}
-                    </option>
-                  </select>
-                </td>
-
-                <!-- ALLOCATION -->
-                <td class="d-flex">
-                  <input type="text" class="form-control" formControlName="AllocationName" readonly>
-
-                  <!-- LOOKUP -->
-                  <lib-uclookupgeneric
+        <div class="form-group row">
+          <label class="col-md-2 adins-required-label">Allocation</label>
+          <div class="col-md-3 d-flex">
+            
+            <input type="text" class="form-control" formControlName="AllocationName" readonly>
+            <!-- TODO: MASUKIN COMPONENT LOOKUP DISINI -->
+              <lib-uclookupgeneric
                     [lookupInput]="lookupInput"
-                    [parentForm]="FormOthTrxD"
+                    [parentForm]="formDetail"
                     [identifier]="'lookupPaymentAlloc'"
-                    (lookup)="onSelectAllocation($event, i)"
+                    (lookup)="onSelectAllocation($event)"
                     [enjiForm]="enjiForm">
-                  </lib-uclookupgeneric>
-                </td>
+              </lib-uclookupgeneric>
+            <!-- <lib-lookup (select)="onSelectAllocation($event)"></lib-lookup> -->
+          </div>
 
-                <!-- DESCRIPTION -->
-                <td>
-                  <input type="text" class="form-control" formControlName="Description">
-                </td>
+          <label class="col-md-2 adins-required-label">Office Name</label>
+          <div class="col-md-3">
+            <select class="form-control" formControlName="RefOfficeId">
+              <option value="">Select One</option>
+              <option *ngFor="let item of ListRefOffice" [value]="item.RefOfficeId">
+                {{item.OfficeName}}
+              </option>
+            </select>
+          </div>
+        </div>
 
-                <!-- AMOUNT -->
-                <td>
-                  <input type="number" class="form-control" formControlName="Amount"
-                        (change)="calculateTotal()">
-                </td>
+        <div class="form-group row">
+          <label class="col-md-2 adins-required-label">Transaction Amount</label>
+          <div class="col-md-3">
+            <input type="number" class="form-control" formControlName="Amount">
+          </div>
 
-                <!-- DELETE -->
-                <td class="align-middle">
-                  <a class="danger" (click)="DeleteFormArray(i)">
-                    <i class="ft-medium-3 ft-trash-2"></i>
-                  </a>
-                </td>
+          <label class="col-md-2">Description</label>
+          <div class="col-md-5">
+            <textarea class="form-control" formControlName="Description"></textarea>
+          </div>
+        </div>
 
-              </ng-container>
-            </tr>
+        <div class="text-right mb-3">
+          <button type="button" class="btn btn-raised btn-danger mr-1" (click)="AddDetail()">ADD</button>
+        </div>
 
-            <!-- TOTAL -->
-            <tr>
-              <td colspan="3" class="text-right"><b>Total</b></td>
-              <td><b>{{totalAmount | number}}</b></td>
-              <td></td>
-            </tr>
+      </form>
 
-          </tbody>
+      <!-- GRID -->
+      <table class="table table-bordered">
+        <thead style="background-color: #76c79c; color: white;">
+          <tr>
+            <th>Office Name</th>
+            <th>Allocation</th>
+            <th>Description</th>
+            <th class="text-right">Amount</th>
+            <th>Delete</th>
+          </tr>
+        </thead>
 
-        </table>
-      </div>
+        <tbody>
+          <tr *ngFor="let item of listDetail; let i = index">
+            <td>{{item.OfficeName}}</td>
+            <td>{{item.AllocationName}}</td>
+            <td>{{item.Description}}</td>
+            <td class="text-right">{{item.Amount | number}}</td>
+            <td>
+              <button class="btn btn-danger btn-sm" (click)="Delete(i)">Delete</button>
+            </td>
+          </tr>
+
+          <tr>
+            <td colspan="3" class="text-right"><b>Total</b></td>
+            <td class="text-right"><b>{{totalAmount | number}}</b></td>
+            <td></td>
+          </tr>
+        </tbody>
+      </table>
+
     </div>
   </div>
 </div>

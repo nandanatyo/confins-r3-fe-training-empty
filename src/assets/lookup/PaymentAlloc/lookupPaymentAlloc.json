@@ -61,6 +61,7 @@
     "querystring": {
         "name" : "SearchPaymentAllocation"
     },
+    "listProperty": "data",
     "propertyId": "RefPaymentAllocId",
     "propertyName": "PaymentAllocName"
 }

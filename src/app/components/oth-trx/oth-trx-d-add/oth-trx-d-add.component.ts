@@ -4,13 +4,11 @@ import { Router } from '@angular/router';
 import { HttpClient } from '@angular/common/http';
 import { URLConstant } from 'app/shared/constant/URLConstant';
 import { OthTrxService } from '../oth-trx.service';
-import { AdInsConstant } from 'app/shared/AdInstConstant';
 import { NGXToastrService } from 'app/shared/services/toastr.service';
 import { AdInsHelper } from 'app/shared/AdInsHelper';
 import { NavigationConstant } from 'app/shared/NavigationConstant';
 import { InputLookupObj } from 'app/shared/model/input-lookup-obj.model';
 import { ReqAddOthTrxDObj } from 'app/shared/model/oth-trx/req-add-oth-trx-d-obj.model';
-import { ReqAddOthTrxHObj } from 'app/shared/model/oth-trx/req-add-oth-trx-h-obj.model';
 
 @Component({
   selector: 'app-oth-trx-d-add',
@@ -24,8 +22,12 @@ export class OthTrxDAddComponent implements OnInit {
   lookupInput: InputLookupObj = new InputLookupObj();
   totalAmount = 0;
 
-  FormOthTrxD = this.fb.group({
-    DetailList: this.fb.array([])
+  formDetail = this.fb.group({
+    AllocationId: ['', Validators.required],
+    AllocationName: ['', Validators.required],
+    RefOfficeId: ['', Validators.required],
+    Amount: [0, Validators.required],
+    Description: ['']
   });
 
   constructor(
@@ -39,9 +41,9 @@ export class OthTrxDAddComponent implements OnInit {
   ngOnInit(): void {
     this.model = this.service.getOthTrxH();
 
-    this.lookupInput.urlJson = "./assets/lookup/lookupPaymentAlloc.json";
-    this.lookupInput.genericJson = "./assets/lookup/lookupPaymentAlloc.json";
-    this.lookupInput.pagingJson = "./assets/lookup/lookupPaymentAlloc.json";
+    this.lookupInput.urlJson = "./assets/lookup/PaymentAlloc/lookupPaymentAlloc.json";
+    this.lookupInput.genericJson = "./assets/lookup/PaymentAlloc/lookupPaymentAlloc.json";
+    this.lookupInput.pagingJson = "./assets/lookup/PaymentAlloc/lookupPaymentAlloc.json";
 
     // get office
     this.http.post(URLConstant.GetAllRefOffices, {}).subscribe((res: any) => {
@@ -50,56 +52,60 @@ export class OthTrxDAddComponent implements OnInit {
   }
 
   // 🔥 LOOKUP RESULT MASUK SINI
-  onSelectAllocation(event: any, index: number) {
-    const row = this.GetDetailList.at(index);
-    row.patchValue({
+  onSelectAllocation(event: any) {
+    this.formDetail.patchValue({
       AllocationId: event.RefPaymentAllocId,
       AllocationName: event.PaymentAllocName
     });
-
-    console.log('ROW:', index);
     console.log('DATA:', event);
   }
 
   AddDetail(){
-    const fg = this.fb.group({
-      lookupPaymentAlloc: [''],
-      AllocationId: ['', Validators.required],
-      AllocationName: ['', Validators.required],
-      RefOfficeId: ['', Validators.required],
-      Amount: [0, Validators.required],
-      Description: ['']
-    });
+    if(this.formDetail.invalid){
+      return;
+    }
 
-    this.GetDetailList.push(fg);
+    const val = this.formDetail.value;
 
+    const office = this.ListRefOffice.find(x => x.RefOfficeId == val.RefOfficeId);
+
+    const newData = {
+      AllocationId: val.AllocationId,
+      AllocationName: val.AllocationName,
+      RefOfficeId: val.RefOfficeId,
+      OfficeName: office?.OfficeName,
+      Amount: val.Amount,
+      Description: val.Description
+    };
+
+    const tempTotal = this.totalAmount + Number(val.Amount);
+    if(tempTotal > this.model.OthTrxAmt){
+      alert('Total detail tidak boleh melebihi Transaction Amount');
+      return;
+    }
+
+    this.listDetail.push(newData);
     this.calculateTotal();
+
+    this.formDetail.reset();
   }
 
-  get GetDetailList(): FormArray{
-    return this.FormOthTrxD.get('DetailList') as FormArray;
-  }
-
-  DeleteFormArray(index: number){
-    this.GetDetailList.removeAt(index);
+  Delete(index: number){
+    this.listDetail.splice(index, 1);
     this.calculateTotal();
   }
 
   calculateTotal(){
-    this.totalAmount = this.GetDetailList.controls
-      .reduce((sum: number, x:any) => sum + Number(x.value.Amount), 0);
+    this.totalAmount = this.listDetail.reduce((sum, x) => sum + Number(x.Amount), 0);
   }
 
   Submit() {
-    if (this.totalAmount !== this.model.OthTrxAmt) {
+    if (this.totalAmount > this.model.OthTrxAmt) {
       this.toastr.warningMessage('Total detail harus sama dengan Transaction Amount');
       return;
     }
-
-    // Ambil data dari FormArray, bukan listDetail yang kosong
-    const rawData = this.GetDetailList.value;
     
-    this.model.ListOthTrxD = rawData.map(e => {
+    this.model.ListOthTrxD = this.listDetail.map(e => {
       const dt = new ReqAddOthTrxDObj();
       dt.RefOfficeId = e.RefOfficeId;
       dt.RefPaymentAllocId = e.AllocationId;
