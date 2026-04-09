@@ -22,6 +22,11 @@ export class OthTrxDAddComponent implements OnInit {
   lookupInput: InputLookupObj = new InputLookupObj();
   totalAmount = 0;
 
+  transactionTypeMap: any = {
+    'OTH_DISB': 'Other Disburse',
+    'OTH_RCV': 'Other Receive'
+  };
+
   formDetail = this.fb.group({
     AllocationId: ['', Validators.required],
     AllocationName: ['', Validators.required],

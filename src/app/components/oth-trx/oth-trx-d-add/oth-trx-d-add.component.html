@@ -17,7 +17,7 @@
     <div class="form-body p-3" id="panelInfo">
       <div class="row">
         <div class="col-md-6">
-          <p><b>Transaction Type:</b> {{model.OthTrxTypeCode}}</p>
+          <p><b>Transaction Type:</b> {{ transactionTypeMap[model.OthTrxTypeCode] || model.OthTrxTypeCode }}</p>
           <p><b>Office Bank Account:</b> {{model.OfficeBankAccId}}</p>
           <p><b>Reference No:</b> {{model.RefNo}}</p>
           <p><b>Transaction Amount:</b> {{model.OthTrxAmt | number}}</p>
@@ -102,7 +102,7 @@
             <td>{{item.Description}}</td>
             <td class="text-right">{{item.Amount | number}}</td>
             <td>
-              <button class="btn btn-danger btn-sm" (click)="Delete(i)">Delete</button>
+              <button type="button" class="btn btn-raised btn-danger mr-1" (click)="Delete(i)">Delete</button>
             </td>
           </tr>
 
