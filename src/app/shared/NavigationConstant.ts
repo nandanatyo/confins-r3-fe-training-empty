@@ -55,7 +55,7 @@ export class NavigationConstant {
     public static CUSTOM_ASSET_MASTER_PAGING = "/" + PathConstant.LR_ASSET + "/" + PathConstant.CUSTOM_ASSET_MASTER_PAGING; //'/Asset/SelfCustom/AssetMaster/Paging'
     public static CUSTOM_ASSET_MASTER_UPLOAD = "/" + PathConstant.LR_ASSET + "/" + PathConstant.CUSTOM_ASSET_MASTER_UPLOAD; //'/Asset/SelfCustom/AssetMaster/Upload'
     public static CUSTOM_ASSET_MASTER_RVW_UPLOAD_PAGING = "/" + PathConstant.LR_ASSET + "/" + PathConstant.CUSTOM_ASSET_MASTER_RVW_UPLOAD_PAGING; //'/Asset/SelfCustom/AssetMaster/ReviewUploadPaging'
-    
+
     //#endregion
 
     //#region Common Setting
@@ -489,6 +489,7 @@ export class NavigationConstant {
 
     //#endregiom
 
+    public static CUSTOMER_MANAGEMENT = PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_PAGING;
 
     public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
 }
