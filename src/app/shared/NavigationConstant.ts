@@ -490,6 +490,7 @@ export class NavigationConstant {
     //#endregiom
 
     public static CUSTOMER_MANAGEMENT = PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_PAGING;
+    public static ORDER_MANAGEMENT = PathConstant.ORDER + "/" + PathConstant.ORDER_PAGING;
 
     public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
 }

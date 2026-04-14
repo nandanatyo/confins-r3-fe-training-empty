@@ -1,0 +1,122 @@
+{
+  "title": "Customer View",
+  "subsection": [
+    {
+      "subSectionId": "OrderNo",
+      "subSectionTitle": "Order View",
+      "mainInfoPath": "/Generic/GetDataViewBySQL",
+      "mainInfo": [
+        {
+          "type": "text",
+          "label": "Customer Full Name",
+          "position": "left",
+          "property": "CustFullName"
+        },
+        {
+          "type": "text",
+          "label": "Order Number",
+          "position": "left",
+          "property": "OrderNo"
+        },
+        {
+          "type": "text",
+          "label": "Order Status",
+          "position": "left",
+          "property": "OrderStat"
+        },
+        {
+          "type": "text",
+          "label": "Order Date",
+          "position": "left",
+          "property": "OrderDt"
+        },
+        {
+          "type": "text",
+          "label": "Total Amount",
+          "position": "left",
+          "property": "TotalAmount"
+        }
+      ],
+      "gridViews": [
+        {
+          "getData": {
+            "environment": "LocalHostBE",
+            "apiPath": "v1/Order/GetOrderDetailsByOrderNo",
+            "customerObjName": "OrderDs",
+            "ReqObj": [
+              {
+                "propName": "Id",
+                "propValue": "CustId"
+              }
+            ]
+          },
+          "tableInput": {
+            "isSeq": false,
+            "headerList": [
+              {
+                "type": "sort",
+                "label": "Product",
+                "position": "left",
+                "name": "ProductName"
+              },
+              {
+                "type": "sort",
+                "label": "Price",
+                "position": "left",
+                "name": "Price"
+              },
+              {
+                "type": "sort",
+                "label": "QTY",
+                "position": "left",
+                "name": "Qty"
+              },
+              {
+                "type": "sort",
+                "label": "SUBTOTAL",
+                "position": "left",
+                "name": "SubTotal"
+              },
+              {
+                "type": "sort",
+                "label": "NOTES",
+                "position": "left",
+                "name": "Notes"
+              }
+            ],
+            "bodyList": [
+              {
+                "type": "text",
+                "position": "left",
+                "name": "ProductName"
+              },
+              {
+                "type": "text",
+                "position": "left",
+                "name": "Price"
+              },
+              {
+                "type": "text",
+                "position": "left",
+                "name": "Qty"
+              },
+              {
+                "type": "text",
+                "position": "left",
+                "name": "SubTotal"
+              },
+              {
+                "type": "text",
+                "position": "left",
+                "name": "Notes"
+              }
+            ]
+          }
+        }
+      ],
+      "querystring": {
+        "name": "ViewOrder"
+      }
+    }
+  ]
+}

@@ -100,7 +100,7 @@
         }
       ],
       "querystring": {
-        "name": "viewCustomer"
+        "name": "ViewCustomer"
       }
     }
   ]

@@ -36,6 +36,10 @@ export const Full_ROUTES: Routes = [
   {
     path: PathConstant.CUSTOMER,
     loadChildren: () => import('app/components/customer/customer.module').then(m => m.CustomerModule)
+  },
+  {
+    path: PathConstant.ORDER,
+    loadChildren: () => import('app/components/order/order.module').then(m => m.OrderModule)
   }
 
 

@@ -833,4 +833,12 @@ export class PathConstant {
     public static CUSTOMER_VIEW   = "customer-view";
     public static CUSTOMER_ADD    = "customer-add";
     public static CUSTOMER_EDIT   = "customer-edit";
+
+    //order
+    public static ORDER = "order";
+    //Paging, View, Add, Edit
+    public static ORDER_PAGING = "order-paging";
+    public static ORDER_VIEW = "order-view";
+    public static ORDER_ADD = "order-add";
+    public static ORDER_EDIT = "order-edit";
 }
