@@ -59,7 +59,7 @@
         {
           "getData": {
             "environment": "LocalHostBE",
-            "apiPath": "v1/Cust/GetAllCustAddrByCustId",
+            "apiPath": "/v1/Cust/GetAllCustAddrListByCustId",
             "customerObjName": "RefAddrs",
             "ReqObj": [
               {

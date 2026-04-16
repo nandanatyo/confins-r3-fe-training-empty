@@ -9,12 +9,20 @@ import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { CustomerViewComponent } from './customer-view/customer-view.component';
 import { AdInsModule } from "app/components/adins-module/adins.module";
 import { UcviewgenericModule } from '@adins/ucviewgeneric';
+import { CustomerAddComponent } from './customer-add/customer-add.component';
+import { UcSubsectionModule } from '@adins/uc-subsection';
+import { UcShowErrorsModule } from '@adins/uc-show-errors';
+import { UclookupgenericModule } from '@adins/uclookupgeneric';
+import { CustomerPagingTeComponent } from './customer-paging-te/customer-paging-te.component';
+import { UcTemplateModule } from '@adins/uctemplate';
 
 
 @NgModule({
   declarations: [
     CustomerPagingComponent,
-    CustomerViewComponent
+    CustomerViewComponent,
+    CustomerAddComponent,
+    CustomerPagingTeComponent
   ],
   imports: [
     CommonModule,
@@ -24,7 +32,11 @@ import { UcviewgenericModule } from '@adins/ucviewgeneric';
     FormsModule,
     ReactiveFormsModule,
     AdInsModule,
-    UcviewgenericModule
+    UcviewgenericModule,
+    UcSubsectionModule,
+    UcShowErrorsModule,
+    UclookupgenericModule,
+    UcTemplateModule
 ]
 })
 export class CustomerModule { }

@@ -547,7 +547,7 @@ export class URLConstant {
     public static GetListKvpVendorObjByCategoryCode = this.env.FoundationR3Url + urlConstant.GetListKvpVendorObjByCategoryCode;
     public static GetListVendorContactPersonWithoutJobPositionByVendorId = this.env.FoundationR3Url + urlConstant.GetListVendorContactPersonWithoutJobPositionByVendorId;
     public static GetVendorAddrByVendorIdOnly = this.env.FoundationR3Url + urlConstant.GetVendorAddrByVendorIdOnly;
-    
+
     //VENDOR FUNDING COY
     public static AddVendorFundingCoy = this.env.FoundationR3Url + urlConstant.AddVendorFundingCoy;
     public static EditVendorFundingCoy = this.env.FoundationR3Url + urlConstant.EditVendorFundingCoy;
@@ -1339,14 +1339,21 @@ export class URLConstant {
     public static UploadBouwheerCompanyIndustryDoc = this.env.FoundationR3Url + urlConstant.UploadBouwheerCompanyIndustryDoc;
     public static DeleteBouwheerCompanyIndustryInfo = this.env.FoundationR3Url + urlConstant.DeleteBouwheerCompanyIndustryInfo;
 
-    //OCR 
+    //OCR
     public static GetOCRKTPData = this.env.FoundationR3Url + urlConstant.GetOCRKTPData;
     public static GetOCRNPWPData = this.env.FoundationR3Url + urlConstant.GetOCRNPWPData;
-    
+
     //#region IDENTITY PROVIDER
     public static GetIdentityProviders = this.env.FoundationR3Url + urlConstant.GetIdentityProviders;
     //#endregion
 
     // MULTILANG
     public static GetMultiLangDictionary = this.env.FoundationR3Url + urlConstant.GetMultiLangDictionary;
+
+    // Customer
+    public static AddEditCustomer = this.env.LocalHostBE + urlConstant.AddEditCustomer;
+    public static GetAllIdentityTypes = this.env.LocalHostBE + urlConstant.GetAllIdentityTypes;
+    public static GetCustByCustIdLocalhost = this.env.LocalHostBE + urlConstant.GetCustByCustId;
+    public static GetCustAndCustAddrByCustIdLocalhost = this.env.LocalHostBE + urlConstant.GetCustByCustId;
+    public static GetListKeyValueRefAddressKeyValue = this.env.LocalHostBE + urlConstant.GetListKeyValueRefAddressKeyValue
 }

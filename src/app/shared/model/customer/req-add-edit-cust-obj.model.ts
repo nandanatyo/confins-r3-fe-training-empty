@@ -1,0 +1,27 @@
+import { ReqAddEditCustAddrObj } from './req-add-edit-cust-addr-obj.model';
+
+export class ReqAddEditCustObj {
+  CustId: number;
+  CustFullName: string;
+  Dob: Date;
+  BankName: string;
+  BankBranch: string;
+  BankAccountNo: string;
+  IdNo: string;
+  Gender: string;
+  IsMarried: boolean;
+  RefIdentityTypeId: number;
+
+  constructor() {
+    this.CustId = 0;
+    this.CustFullName = "";
+    this.Dob = new Date();
+    this.BankName = "";
+    this.BankBranch = "";
+    this.BankAccountNo = "";
+    this.IdNo = "";
+    this.Gender = "";
+    this.IsMarried = false;
+    this.RefIdentityTypeId = 0;
+  }
+}
