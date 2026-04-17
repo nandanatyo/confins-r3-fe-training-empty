@@ -44,6 +44,7 @@ export class CustomerAddComponent implements OnInit {
         this.CustId = params["CustId"]
       }
     })
+    this.ListIdentityTypes = [];
   }
 
   ngOnInit(): void {

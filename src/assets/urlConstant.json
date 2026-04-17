@@ -995,5 +995,6 @@
     "GetMultiLangDictionary": "/v1/MultiLang/",
     "AddEditCustomer": "/v1/Cust/AddEditCustomer",
     "GetAllIdentityTypes": "/v1/RefIdentityType/GetAllRefIdentityType",
-    "GetListKeyValueRefAddressKeyValue": "/v1/RefAddr/GetListKeyValueRefAddressKeyValue"
+    "GetListKeyValueRefAddressKeyValue": "/v1/RefAddr/GetListKeyValueRefAddressKeyValue",
+    "GetAllRefAddrList": "/v1/RefAddr/GetAllRefAddrList"
 }

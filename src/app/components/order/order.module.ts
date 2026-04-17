@@ -9,12 +9,15 @@ import { UcpagingModule } from '@adins/ucpaging';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { UcviewgenericModule } from '@adins/ucviewgeneric';
 import { OrderViewComponent } from './order-view/order-view.component';
+import { OrderPagingTeComponent } from './order-paging-te/order-paging-te.component';
+import { UcTemplateModule } from '@adins/uctemplate';
 
 
 @NgModule({
   declarations: [
     OrderPagingComponent,
-    OrderViewComponent
+    OrderViewComponent,
+    OrderPagingTeComponent
   ],
   imports: [
     CommonModule,
@@ -24,7 +27,8 @@ import { OrderViewComponent } from './order-view/order-view.component';
     UcpagingModule,
     FormsModule,
     ReactiveFormsModule,
-    UcviewgenericModule
+    UcviewgenericModule,
+    UcTemplateModule
   ]
 })
 export class OrderModule { }

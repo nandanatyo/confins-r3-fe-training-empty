@@ -1355,5 +1355,6 @@ export class URLConstant {
     public static GetAllIdentityTypes = this.env.LocalHostBE + urlConstant.GetAllIdentityTypes;
     public static GetCustByCustIdLocalhost = this.env.LocalHostBE + urlConstant.GetCustByCustId;
     public static GetCustAndCustAddrByCustIdLocalhost = this.env.LocalHostBE + urlConstant.GetCustByCustId;
-    public static GetListKeyValueRefAddressKeyValue = this.env.LocalHostBE + urlConstant.GetListKeyValueRefAddressKeyValue
+    public static GetListKeyValueRefAddressKeyValue = this.env.LocalHostBE + urlConstant.GetListKeyValueRefAddressKeyValue;
+    public static GetRefAddrList = this.env.LocalHostBE + urlConstant.GetAllRefAddrList;
 }

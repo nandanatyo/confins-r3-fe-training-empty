@@ -492,15 +492,20 @@ export class NavigationConstant {
     public static CUSTOMER_MANAGEMENT = PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_PAGING;
     public static CUSTOMER_PAGING = PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_PAGING;
     public static CUSTOMER_ADD = PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_ADD;
-    public static CUSTOMER_ADD_TE = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_ADD;
     public static CUSTOMER_VIEW = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_VIEW;
 
     public static CUSTOMER_MANAGEMENT_TE = PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_PAGING_TE;
     public static CUSTOMER_PAGING_TE = PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_PAGING_TE;
     public static CUSTOMER_VIEW_TE = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_VIEW_TE;
+    public static CUSTOMER_ADD_TE = "/" + PathConstant.CUSTOMER + "/" + PathConstant.CUSTOMER_ADD;
 
 
     public static ORDER_MANAGEMENT = PathConstant.ORDER + "/" + PathConstant.ORDER_PAGING;
+
+    public static ORDER_MANAGEMENT_TE = PathConstant.ORDER + "/" + PathConstant.ORDER_PAGING_TE;
+    public static ORDER_PAGING_TE = PathConstant.ORDER + "/" + PathConstant.ORDER_PAGING_TE;
+    public static ORDER_VIEW_TE = "/" + PathConstant.ORDER + "/" + PathConstant.ORDER_VIEW_TE;
+    public static ORDER_ADD_TE = "/" + PathConstant.ORDER + "/" + PathConstant.ORDER_ADD_TE;
 
     public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
 }
