@@ -244,7 +244,7 @@ export class PathConstant {
     public static CS_REF_INS_CLAIM_DOC = "RefInsClaimDoc";
     public static CS_REF_INS_CLAIM_DOC_PAGING = PathConstant.CS_REF_INS_CLAIM_DOC + "/" + PathConstant.PAGING;
     public static CS_REF_INS_CLAIM_DOC_DETAIL = PathConstant.CS_REF_INS_CLAIM_DOC + "/" + PathConstant.DETAIL;
-    
+
     public static CS_SELF_CUSTOM_HOLIDAY = PathConstant.SELF_CUSTOM + "/" + PathConstant.CS_HOLIDAY;
     public static CS_SELF_CUSTOM_HOLIDAY_ADD_EDIT = PathConstant.SELF_CUSTOM + "/" + PathConstant.CS_HOLIDAY + "/" + PathConstant.ADD_EDIT;
     public static CS_SELF_CUSTOM_HOLIDAY_DETAIL = PathConstant.SELF_CUSTOM + "/" + PathConstant.CS_HOLIDAY + "/" + PathConstant.DETAIL;
@@ -267,7 +267,7 @@ export class PathConstant {
     public static CS_CUSTOM_PROFESSION_DETAIL = PathConstant.SELF_CUSTOM + "/" + PathConstant.CS_PROFESSION + "/" + PathConstant.DETAIL;
     public static CS_CUSTOM_PAYMENT_ALLOC_PAGING = PathConstant.SELF_CUSTOM + "/" + PathConstant.CS_PAYMENT_ALLOC + "/" + PathConstant.PAGING;
     public static CS_CUSTOM_PAYMENT_ALLOC_DETAIL = PathConstant.SELF_CUSTOM + "/" + PathConstant.CS_PAYMENT_ALLOC + "/" + PathConstant.DETAIL;
-    
+
     public static CS_REF_AMRTZ_ITEM = "RefAmrtzItem";
     public static CS_REF_AMRTZ_ITEM_PAGING = PathConstant.CS_REF_AMRTZ_ITEM + "/" + PathConstant.PAGING;
     public static CS_REF_AMRTZ_ITEM_DETAIL = PathConstant.CS_REF_AMRTZ_ITEM + "/" + PathConstant.DETAIL;
@@ -277,7 +277,7 @@ export class PathConstant {
 
     public static CS_MASKING = "MaskingData";
     public static CS_MASKING_PAGING = PathConstant.CS_MASKING + "/" + PathConstant.PAGING;
-    public static CS_MASKING_DETAIL = PathConstant.CS_MASKING + "/" + PathConstant.DETAIL;    
+    public static CS_MASKING_DETAIL = PathConstant.CS_MASKING + "/" + PathConstant.DETAIL;
     public static CS_MASKING_WHITELIST = PathConstant.CS_MASKING + "/WhitelistRole";
     public static CS_MASKING_WHITELIST_DETAIL = PathConstant.CS_MASKING + "/WhitelistRoleDetail";
     public static CS_MASKING_WHITELIST_EDIT = PathConstant.CS_MASKING + "/WhitelistRoleEdit";
@@ -306,7 +306,7 @@ export class PathConstant {
     public static CUSTOM_CS_COA_SCHM_DETAIL = PathConstant.SELF_CUSTOM + "/" + PathConstant.CS_COA_SCHM + "/" + PathConstant.DETAIL;
 
     //#endregion
-    
+
     //#region Cust
     public static CUST_COY = "CustomerCompany";
     public static CUST_PERSONAL = "CustomerPersonal";
@@ -382,12 +382,12 @@ export class PathConstant {
     public static SELF_CUSTOM_BENEFICIARY_OWNER_PERSONAL_DUPLICATE_CHECK = PathConstant.SELF_CUSTOM + "/" + "BeneficiaryOwnerPersonalDuplicateChecking";
     public static SELF_CUSTOM_BENEFICIARY_OWNER_COMPANY_DUPLICATE_CHECK = PathConstant.SELF_CUSTOM + "/" + "BeneficiaryOwnerCompanyDuplicateChecking";
     //#endregion
-    
+
     //#region Dashboard-Module
     public static DASHBOARD = "Dash-Board";
     public static DASHEMPTY = "Dash-Empty";
     //#endregion
-    
+
     //#region Document-Management-Module
     public static CABINET = "Cabinet";
     public static CABINET_PAGING = PathConstant.CABINET + "/" + PathConstant.PAGING;
@@ -825,4 +825,12 @@ export class PathConstant {
     // staff claim
     public static STAFF_CLAIM = "staff-claim";
     public static STAFF_CLAIM_VIEW = PathConstant.STAFF_CLAIM + "/" + PathConstant.VIEW;
+
+    //customer
+    public static EMPLOYEE = "employee";
+    //Paging, View, Add, Edit
+    public static EMPLOYEE_PAGING = "employee-paging";
+    public static EMPLOYEE_VIEW   = "employee-view";
+    public static EMPLOYEE_ADD    = "employee-add";
+    public static EMPLOYEE_EDIT   = "employee-edit";
 }

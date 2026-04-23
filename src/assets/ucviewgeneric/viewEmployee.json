@@ -1,0 +1,105 @@
+{
+  "title": "Employee View",
+  "subsection": [
+    {
+      "subSectionId": "EmployeeCode",
+      "subSectionTitle": "Employee Information",
+      "mainInfoPath": "/Generic/GetDataViewBySQL",
+      "mainInfo": [
+        {
+          "type": "text",
+          "label": "Employee No.",
+          "position": "left",
+          "property": "EmployeeCode"
+        },
+        {
+          "type": "text",
+          "label": "Employee Name",
+          "position": "left",
+          "property": "EmployeeName"
+        },
+        {
+          "type": "text",
+          "label": "Identity Number",
+          "position": "left",
+          "property": "KtpNo"
+        },
+        {
+          "type": "text",
+          "label": "Married?",
+          "position": "left",
+          "property": "IsMarried"
+        },
+        {
+          "type": "text",
+          "label": "Gender",
+          "position": "left",
+          "property": "Gender"
+        },
+        {
+          "type": "text",
+          "label": "Join Date",
+          "position": "left",
+          "property": "JoinDt"
+        },
+        {
+          "type": "text",
+          "label": "Address",
+          "position": "left",
+          "property": "EmployeeAddress"
+        },
+        {
+          "type": "text",
+          "label": "Zipcode",
+          "position": "left",
+          "property": "Zipcode"
+        },
+        {
+          "type": "text",
+          "label": "Kecamatan",
+          "position": "left",
+          "property": "Kecamatan"
+        },
+        {
+          "type": "text",
+          "label": "Kelurahan",
+          "position": "left",
+          "property": "Kelurahan"
+        },
+        {
+          "type": "text",
+          "label": "Kota",
+          "position": "left",
+          "property": "Kota"
+        },
+        {
+          "type": "text",
+          "label": "Employee Status",
+          "position": "left",
+          "property": "EmployeeStatus"
+        },
+        {
+          "type": "text",
+          "label": "Contract Status",
+          "position": "left",
+          "property": "ContractStatus"
+        },
+        {
+          "type": "text",
+          "label": "Assigned Status",
+          "position": "left",
+          "property": "AssignedStatus"
+        },
+        {
+          "type": "text",
+          "label": "Office Placement",
+          "position": "left",
+          "property": "OfficeName"
+        }
+      ],
+      "querystring": {
+        "name": "ViewEmployee"
+      }
+    }
+  ]
+}

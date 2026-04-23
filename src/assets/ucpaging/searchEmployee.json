@@ -1,0 +1,164 @@
+{
+  "title": "Employee",
+  "sectionTitle": "Employee Paging",
+  "exportExcel": false,
+  "querystring": {
+    "name": "SearchEmployee"
+  },
+  "component": [
+    {
+      "type": "textbox",
+      "label": "Search Employee Code",
+      "name": "EMPLOYEE_CODE",
+      "id": "EmployeeCode",
+      "placeholder": "Input Employee Code",
+      "datatype": "text"
+    },
+    {
+      "type": "textbox",
+      "label": "Search Employee Name",
+      "name": "EMPLOYEE_NAME",
+      "id": "EmployeeName",
+      "placeholder": "Input Employee Name",
+      "datatype": "text"
+    },
+    {
+      "type": "textbox",
+      "label": "Search KTP No.",
+      "name": "KTP_NO",
+      "id": "KtpNo",
+      "placeholder": "Input Identity Number",
+      "datatype": "text"
+    },
+    {
+      "type": "textbox",
+      "label": "Search Address",
+      "name": "EMPLOYEE_ADDRESS",
+      "id": "EmployeeAddress",
+      "placeholder": "Input Employee Address",
+      "datatype": "text"
+    },
+    {
+      "type": "dropdown",
+      "label": "Gender",
+      "name": "GENDER",
+      "id": "Gender",
+      "isSelectOne": "false",
+      "ddlType": "all",
+      "value": "M",
+      "items": [
+        {
+          "key": "M",
+          "value": "Male"
+        },
+        {
+          "key": "F",
+          "value": "Female"
+        }
+      ]
+    }
+  ],
+  "headerList": [
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Employee Code",
+      "name": "EMPLOYEE_CODE"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Employee Name",
+      "name": "EMPLOYEE_NAME"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "KTP No",
+      "name": "KTP_NO"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Address",
+      "name": "EMPLOYEE_ADDRESS"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Is Married",
+      "name": "IS_MARRIED"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Gender",
+      "name": "GENDER"
+    },
+    {
+      "type": "label",
+      "position": "center",
+      "label": "Edit"
+    }
+  ],
+  "bodyList": [
+    {
+      "type": "link",
+      "position": "center",
+      "property": "EmployeeCode",
+      "target": "_self",
+      "path": "/employee/employee-view",
+      "param": [
+        {
+          "type": "EmployeeCode",
+          "property": "EmployeeCode"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "EmployeeName"
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "KtpNo"
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "EmployeeAddress"
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "IsMarried"
+    },
+    {
+      "type": "text",
+      "position": "center",
+      "property": "Gender"
+    },
+    {
+      "type": "action",
+      "position": "center",
+      "action": [
+        {
+          "type": "edit",
+          "path": "/employee/employee-add",
+          "param": [
+            {
+              "type": "EmployeeCode",
+              "property": "EmployeeCode"
+            },
+            {
+              "type": "mode",
+              "property": "edit"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

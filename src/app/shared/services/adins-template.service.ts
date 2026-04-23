@@ -7,6 +7,7 @@ import { AdInsHelper } from "../AdInsHelper";
 //import * as Module from '../../form-template';
 import { URLConstant } from '../constant/URLConstant';
 import { NavigationConstant } from '../NavigationConstant';
+import { url } from 'inspector';
 
 @Injectable({
   providedIn: 'root'
@@ -32,6 +33,7 @@ export class AdinsTemplateService extends UcTemplateService {
       { environment: 'LOS', url: envi.losUrl },
       { environment: 'CashBankUrl', url: envi.CashBankUrl },
       { environment: 'TAX', url: envi.TaxUrl},
+      { environment: "LocalHostBe", url: envi.LocalHostBe }
     ];
     this.environment  = environment;
     this.envConfig    = envi;
