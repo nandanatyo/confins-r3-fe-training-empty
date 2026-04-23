@@ -20,12 +20,6 @@
         },
         {
           "type": "text",
-          "label": "Order Status",
-          "position": "left",
-          "property": "OrderStat"
-        },
-        {
-          "type": "text",
           "label": "Order Date",
           "position": "left",
           "property": "OrderDt"

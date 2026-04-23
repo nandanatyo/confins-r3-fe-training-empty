@@ -25,6 +25,14 @@ const routes: Routes = [
       page: 'Order_view_selflearn_akmal'
     }
   },
+  {
+    path: PathConstant.ORDER_DETAIL_TE,
+    component: UcTemplateComponent,
+    data: {
+      title: 'Order Detail TE',
+      page: 'Order_detail_selflearn_akmal'
+    }
+  },
 ];
 
 @NgModule({

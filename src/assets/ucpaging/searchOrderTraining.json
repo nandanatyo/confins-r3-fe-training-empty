@@ -15,40 +15,6 @@
       "datatype": "text"
     },
     {
-      "type": "dropdown",
-      "label": "Order Status",
-      "name": "o.ORDER_STAT",
-      "id": "OrderStat",
-      "isSelectOne": "false",
-      "value": "PNDNG",
-      "items": [
-        {
-          "key": "PNDNG",
-          "value": "Pending"
-        },
-        {
-          "key": "PRCS",
-          "value": "Processing"
-        },
-        {
-          "key": "SHIP",
-          "value": "Shipped"
-        },
-        {
-          "key": "DLVRD",
-          "value": "Delivered"
-        },
-        {
-          "key": "CNCLD",
-          "value": "Cancelled"
-        },
-        {
-          "key": "RTRND",
-          "value": "Returned"
-        }
-      ]
-    },
-    {
       "type": "textbox",
       "label": "Order Number",
       "name": "o.ORDER_NO",
