@@ -27,6 +27,14 @@ const routes: Routes = [
       page: 'Customer_view_selflearn_akmal'
     }
   },
+  {
+    path: PathConstant.CUSTOMER_DETAIL_TE,
+    component: UcTemplateComponent,
+    data: {
+      title: 'Customer Detail TE',
+      page: 'Customer_detail_selflearn_akmal'
+    }
+  },
 ];
 
 @NgModule({
