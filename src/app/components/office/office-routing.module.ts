@@ -20,6 +20,14 @@ const routes: Routes = [
       page: 'Officeview_akmal'
     }
   },
+  {
+    path: PathConstant.OFFICE_DETAIL_TE,
+    component: UcTemplateComponent,
+    data: {
+      title: 'Office Detail TE',
+      page: 'Officedetail_akmal'
+    }
+  },
 ];
 
 @NgModule({

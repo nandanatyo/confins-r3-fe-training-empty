@@ -1357,4 +1357,5 @@ export class URLConstant {
     public static GetAllRefTaxScheme = this.env.LocalHostBE + urlConstant.GetAllRefTaxScheme;
     public static GetEmployeeByOfficeCode = this.env.LocalHostBE + urlConstant.GetEmployeeByOfficeCode;
     public static GetOfficeByOfficeParentCode = this.env.LocalHostBE + urlConstant.GetOfficeByOfficeParentCode;
+    public static ResignEmployee = this.env.LocalHostBE + urlConstant.ResignEmployee;
 }

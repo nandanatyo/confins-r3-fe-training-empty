@@ -998,5 +998,6 @@
     "GetAllRefFamilyRelation": "/v1/RefFamilyRelation/GetAllRefFamilyRelation",
     "GetAllRefTaxScheme": "/v1/RefTaxScheme/GetAllRefTaxScheme",
     "GetEmployeeByOfficeCode": "/v1/Employee/GetEmployeeByOfficeCode",
-    "GetOfficeByOfficeParentCode": "/v1/Office/GetOfficeByOfficeParentCode"
+    "GetOfficeByOfficeParentCode": "/v1/Office/GetOfficeByOfficeParentCode",
+    "ResignEmployee": "/v1/Employee/ResignEmployee"
 }

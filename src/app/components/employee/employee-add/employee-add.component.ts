@@ -100,6 +100,8 @@ export class EmployeeAddComponent implements OnInit {
           })
           this.lookupInput.nameSelect = response.Zipcode;
 
+          this.syncFormAvailability();
+
           let familyArray = this.GetFormFamilyList;
           familyArray.clear(); // Hapus baris kosong gawaan
           if (response.ListEmployeeFamilyObj && response.ListEmployeeFamilyObj.length > 0) {
@@ -200,6 +202,26 @@ export class EmployeeAddComponent implements OnInit {
     this.GetFormFamilyList.push(familyForm);
 
     console.log(this.FormEmployee)
+  }
+
+  syncFormAvailability() {
+    if (this.FormEmployee.controls.EmployeeStatus.value == "Inactive") {
+      this.FormEmployee.disable();
+    }
+  }
+
+  Resign() {
+    if (confirm("Resign this Employee?")) {
+    this.http.post(URLConstant.ResignEmployee, { Code: this.EmployeeCode }).subscribe(
+      (response: any) => {
+        this.toastr.successMessage(response.Message);
+        this.BackToPaging();
+      },
+      (error) => {
+        this.toastr.errorMessage("An error has occurred");
+      }
+    );
+    }
   }
 
   DeleteFormArray(index) {
