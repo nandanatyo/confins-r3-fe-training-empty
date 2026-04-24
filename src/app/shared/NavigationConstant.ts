@@ -494,5 +494,10 @@ export class NavigationConstant {
     public static EMPLOYEE_ADD = PathConstant.EMPLOYEE + "/" + PathConstant.EMPLOYEE_ADD;
     public static EMPLOYEE_VIEW = "/" + PathConstant.EMPLOYEE + "/" + PathConstant.EMPLOYEE_VIEW;
 
+    public static OFFICE_MANAGEMENT_TE = PathConstant.OFFICE + "/" + PathConstant.OFFICE_PAGING_TE;
+    public static OFFICE_PAGING_TE = PathConstant.OFFICE + "/" + PathConstant.OFFICE_PAGING_TE;
+    public static OFFICE_VIEW_TE = "/" + PathConstant.OFFICE + "/" + PathConstant.OFFICE_VIEW_TE;
+    public static OFFICE_DETAIL_TE = "/" + PathConstant.OFFICE + "/" + PathConstant.OFFICE_DETAIL_TE;
+
     public static OFFICE_MEMBER_PAGING_TEST = "/BREAD/Officeareamember";
 }

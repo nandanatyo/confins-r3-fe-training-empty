@@ -6,6 +6,7 @@ import { NavigationConstant } from '../NavigationConstant';
 export const ROUTES: RouteInfo[] = [
 
   { Path: NavigationConstant.EMPLOYEE_MANAGEMENT, Title: 'Employee management', Icon: 'ft-user', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] },
+  { Path: NavigationConstant.OFFICE_MANAGEMENT_TE, Title: 'Office management', Icon: 'ft-user', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] },
   // { Path: NavigationConstant.DASHBOARD, Title: 'Menu', Icon: 'ft-home', Class: '', Badge: '', BadgeClass: '', IsExternalLink: false, Submenu: [], Params: [] },
   // {
   //   Path: '', Title: 'Organization', Icon: 'ft-bar-chart-2', Class: 'has-sub', Badge: '', BadgeClass: '', IsExternalLink: false,

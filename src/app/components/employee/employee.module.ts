@@ -9,12 +9,14 @@ import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { AdInsModule } from "app/components/adins-module/adins.module";
 import { UcviewgenericModule } from '@adins/ucviewgeneric';
 import { EmployeeViewComponent } from './employee-view/employee-view.component';
+import { EmployeeAddComponent } from './employee-add/employee-add.component';
 
 
 @NgModule({
   declarations: [
     EmployeePagingComponent,
-    EmployeeViewComponent
+    EmployeeViewComponent,
+    EmployeeAddComponent
   ],
   imports: [
     CommonModule,

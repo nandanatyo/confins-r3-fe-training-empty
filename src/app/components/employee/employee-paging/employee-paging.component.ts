@@ -1,6 +1,8 @@
 import { Component, OnInit } from '@angular/core';
 import { Router } from '@angular/router';
+import { AdInsHelper } from 'app/shared/AdInsHelper';
 import { UcPagingObj } from 'app/shared/model/uc-paging-obj.model';
+import { NavigationConstant } from 'app/shared/NavigationConstant';
 
 @Component({
   selector: 'app-employee-paging',
@@ -15,6 +17,10 @@ export class EmployeePagingComponent implements OnInit {
   ngOnInit(): void {
     this.inputPagingObj._url = './assets/ucpaging/searchEmployee.json'
     this.inputPagingObj.pagingJson = './assets/ucpaging/searchEmployee.json'
+  }
+
+  Add() {
+    AdInsHelper.RedirectUrl(this.router, [NavigationConstant.EMPLOYEE_ADD])
   }
 
 }

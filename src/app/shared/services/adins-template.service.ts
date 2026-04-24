@@ -33,7 +33,7 @@ export class AdinsTemplateService extends UcTemplateService {
       { environment: 'LOS', url: envi.losUrl },
       { environment: 'CashBankUrl', url: envi.CashBankUrl },
       { environment: 'TAX', url: envi.TaxUrl},
-      { environment: "LocalHostBe", url: envi.LocalHostBe }
+      { environment: "LocalHostBE", url: envi.LocalHostBE }
     ];
     this.environment  = environment;
     this.envConfig    = envi;

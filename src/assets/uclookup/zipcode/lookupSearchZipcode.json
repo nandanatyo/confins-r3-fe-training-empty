@@ -1,0 +1,106 @@
+{
+  "title": "Lookup - Zip Code",
+  "sectionTitle": "Search",
+  "component": [
+    {
+      "type": "textbox",
+      "name": "ZIPCODE",
+      "id": "ZipCode",
+      "value": "",
+      "label": "Zipcode",
+      "placeholder": "Input Zipcode"
+    },
+    {
+      "type": "textbox",
+      "name": "KOTA",
+      "id": "Kota",
+      "value": "",
+      "label": "Kota",
+      "placeholder": "Input Kota"
+    },
+    {
+      "type": "textbox",
+      "name": "KECAMATAN",
+      "id": "Kecamatan",
+      "value": "",
+      "label": "Kecamatan",
+      "placeholder": "Input Kecamatan"
+    },
+    {
+      "type": "textbox",
+      "name": "KELURAHAN",
+      "id": "Kelurahan",
+      "value": "",
+      "label": "Kelurahan",
+      "placeholder": "Input Kelurahan"
+    }
+  ],
+  "querystring": {
+    "name": "SearchZipcodeLookup"
+  },
+  "headerList": [
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Zipcode",
+      "name": "ZIPCODE"
+    },
+    {
+      "type": "sort",
+      "position": "center",
+      "label": "Kota",
+      "name": "KOTA"
+    },
+    {
+      "type": "sort",
+      "position": "left",
+      "label": "Kelurahan",
+      "name": "KELURAHAN"
+    },
+    {
+      "type": "sort",
+      "position": "left",
+      "label": "Kecamatan",
+      "name": "KECAMATAN"
+    },
+    {
+      "type": "label",
+      "position": "center",
+      "label": "Action"
+    }
+  ],
+  "bodyList": [
+    {
+      "type": "text",
+      "position": "center",
+      "property": "Zipcode"
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "Kota"
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "Kecamatan"
+    },
+    {
+      "type": "text",
+      "position": "left",
+      "property": "Kelurahan"
+    },
+    {
+      "type": "action",
+      "position": "center",
+      "action": [
+        {
+          "type": "select",
+          "property": "Zipcode"
+        }
+      ]
+    }
+  ],
+  "propertyId": "Zipcode",
+  "propertyName": "Zipcode"
+}

@@ -547,7 +547,7 @@ export class URLConstant {
     public static GetListKvpVendorObjByCategoryCode = this.env.FoundationR3Url + urlConstant.GetListKvpVendorObjByCategoryCode;
     public static GetListVendorContactPersonWithoutJobPositionByVendorId = this.env.FoundationR3Url + urlConstant.GetListVendorContactPersonWithoutJobPositionByVendorId;
     public static GetVendorAddrByVendorIdOnly = this.env.FoundationR3Url + urlConstant.GetVendorAddrByVendorIdOnly;
-    
+
     //VENDOR FUNDING COY
     public static AddVendorFundingCoy = this.env.FoundationR3Url + urlConstant.AddVendorFundingCoy;
     public static EditVendorFundingCoy = this.env.FoundationR3Url + urlConstant.EditVendorFundingCoy;
@@ -1339,14 +1339,22 @@ export class URLConstant {
     public static UploadBouwheerCompanyIndustryDoc = this.env.FoundationR3Url + urlConstant.UploadBouwheerCompanyIndustryDoc;
     public static DeleteBouwheerCompanyIndustryInfo = this.env.FoundationR3Url + urlConstant.DeleteBouwheerCompanyIndustryInfo;
 
-    //OCR 
+    //OCR
     public static GetOCRKTPData = this.env.FoundationR3Url + urlConstant.GetOCRKTPData;
     public static GetOCRNPWPData = this.env.FoundationR3Url + urlConstant.GetOCRNPWPData;
-    
+
     //#region IDENTITY PROVIDER
     public static GetIdentityProviders = this.env.FoundationR3Url + urlConstant.GetIdentityProviders;
     //#endregion
 
     // MULTILANG
     public static GetMultiLangDictionary = this.env.FoundationR3Url + urlConstant.GetMultiLangDictionary;
+
+    // Employee and Office
+    public static AddEditEmployee = this.env.LocalHostBE + urlConstant.AddEditEmployeeAndEmployeeFamily;
+    public static GetEmployeeByEmployeeCode = this.env.LocalHostBE + urlConstant.GetEmployeeByEmployeeCode;
+    public static GetAllRefFamilyRelation = this.env.LocalHostBE + urlConstant.GetAllRefFamilyRelation;
+    public static GetAllRefTaxScheme = this.env.LocalHostBE + urlConstant.GetAllRefTaxScheme;
+    public static GetEmployeeByOfficeCode = this.env.LocalHostBE + urlConstant.GetEmployeeByOfficeCode;
+    public static GetOfficeByOfficeParentCode = this.env.LocalHostBE + urlConstant.GetOfficeByOfficeParentCode;
 }
